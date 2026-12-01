@@ -1,6 +1,6 @@
 # MedRAX 实验结果汇总 · 2026 年 12 月 1 日
 
-[完整 Word 成绩表](reports/MedRAX_R56_Results_20261201_Qwen37_M4_Full848.docx) · [机器可读表格](reports/tables.json) · [M4 单页 Word 三线表](reports/Qwen37_M4_Full848_Table.docx) · [热图下载](https://github.com/cw462/MedRAX-experiment-archives/releases/tag/results-20261201)
+[最新 Word 成绩表](reports/MedRAX_R55_R56_Results_Rescored.docx) · [最新表格数据（CSV）](reports/tables-rescored.csv) · [历史表格（JSON）](reports/tables.json) · [M4 单页 Word 三线表](reports/Qwen37_M4_Full848_Table.docx) · [热图下载](https://github.com/cw462/MedRAX-experiment-archives/releases/tag/results-20261201)
 
 ![Qwen3.7-Plus M4 扩展组](reports/Qwen37_M4_Full848_Table.png)
 
@@ -36,4 +36,4 @@ DeepSeek V4.1 Flash 的 M4 扩展组已保存 346/848 题。CheXBench 完成 116
 
 ## 接口与判分说明
 
-七工具实际调用为零的 DeepSeek M10 Ark 运行收录在[排除组](audit/deepseek-m10-ark)，正式比较使用[官方接口复验](deepseek-m10-official)。M5 的接口切换发生在断点后，原始切换批次与正式复验的适用范围见[逐题接口审计](r55-official)。CXRAgent 原始评分与终答重评均保留，正式汇总采用 Word 表中标注的判分口径。
+七工具实际调用为零的 DeepSeek M10 Ark 运行收录在[排除组](audit/deepseek-m10-ark)，正式比较使用[官方接口复验](deepseek-m10-official)。M5 的接口切换发生在断点后，原始切换批次与正式复验的适用范围见[逐题接口审计](r55-official)。最新 Word 表纳入短答等义改判。Qwen3.7-Plus 七工具 CXRAgent 为 639/848（75.35%），Direct 为 600/848（70.75%）。DeepSeek V4.1 Flash 七工具 CXRAgent 为 588/848（69.34%）。[原评分和逐题改判记录](cxragent)提供各评分口径的对照。
