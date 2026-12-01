@@ -1,0 +1,44 @@
+{
+  "chexbench": {
+    "score": [
+      447,
+      618
+    ],
+    "main_calls": 1935,
+    "tool_calls": 1720,
+    "subsets": {
+      "openi": [
+        252,
+        380
+      ],
+      "rad_restruct": [
+        80,
+        115
+      ],
+      "slake": [
+        115,
+        123
+      ]
+    }
+  },
+  "slake": {
+    "score": [
+      105,
+      114
+    ],
+    "main_calls": 245,
+    "tool_calls": 163
+  },
+  "vqarad": {
+    "score": [
+      94,
+      116
+    ],
+    "main_calls": 281,
+    "tool_calls": 239
+  },
+  "overall": [
+    646,
+    848
+  ]
+}

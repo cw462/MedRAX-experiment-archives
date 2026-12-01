@@ -1,0 +1,134 @@
+{
+  "M2": {
+    "chexbench": {
+      "score": [
+        432,
+        618
+      ],
+      "main_calls": 1908,
+      "tool_calls": 1569,
+      "subsets": {
+        "openi": [
+          243,
+          380
+        ],
+        "rad_restruct": [
+          76,
+          115
+        ],
+        "slake": [
+          113,
+          123
+        ]
+      }
+    },
+    "slake": {
+      "score": [
+        105,
+        114
+      ],
+      "main_calls": 213,
+      "tool_calls": 90
+    },
+    "vqarad": {
+      "score": [
+        90,
+        116
+      ],
+      "main_calls": 299,
+      "tool_calls": 185
+    },
+    "overall": [
+      627,
+      848
+    ]
+  },
+  "M4": {
+    "chexbench": {
+      "score": [
+        447,
+        618
+      ],
+      "main_calls": 1935,
+      "tool_calls": 1720,
+      "subsets": {
+        "openi": [
+          252,
+          380
+        ],
+        "rad_restruct": [
+          80,
+          115
+        ],
+        "slake": [
+          115,
+          123
+        ]
+      }
+    },
+    "slake": {
+      "score": [
+        105,
+        114
+      ],
+      "main_calls": 245,
+      "tool_calls": 163
+    },
+    "vqarad": {
+      "score": [
+        94,
+        116
+      ],
+      "main_calls": 281,
+      "tool_calls": 239
+    },
+    "overall": [
+      646,
+      848
+    ]
+  },
+  "M11": {
+    "chexbench": {
+      "score": [
+        365,
+        618
+      ],
+      "main_calls": 2118,
+      "tool_calls": 1517,
+      "subsets": {
+        "openi": [
+          209,
+          380
+        ],
+        "rad_restruct": [
+          67,
+          115
+        ],
+        "slake": [
+          89,
+          123
+        ]
+      }
+    },
+    "slake": {
+      "score": [
+        80,
+        114
+      ],
+      "main_calls": 222,
+      "tool_calls": 103
+    },
+    "vqarad": {
+      "score": [
+        83,
+        116
+      ],
+      "main_calls": 291,
+      "tool_calls": 189
+    },
+    "overall": [
+      528,
+      848
+    ]
+  }
+}

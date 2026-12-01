@@ -1,0 +1,43 @@
+{
+  "joint": {
+    "chexbench": {
+      "score": [
+        430,
+        618
+      ],
+      "verify_calls": 351,
+      "subsets": {
+        "openi": [
+          238,
+          380
+        ],
+        "rad_restruct": [
+          77,
+          115
+        ],
+        "slake": [
+          115,
+          123
+        ]
+      }
+    },
+    "slake": {
+      "score": [
+        105,
+        114
+      ],
+      "verify_calls": 7
+    },
+    "vqarad": {
+      "score": [
+        95,
+        116
+      ],
+      "verify_calls": 34
+    },
+    "overall": [
+      630,
+      848
+    ]
+  }
+}

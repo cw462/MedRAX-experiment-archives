@@ -1,0 +1,43 @@
+{
+  "xraydar": {
+    "chexbench": {
+      "score": [
+        441,
+        618
+      ],
+      "verify_calls": 386,
+      "subsets": {
+        "openi": [
+          242,
+          380
+        ],
+        "rad_restruct": [
+          83,
+          115
+        ],
+        "slake": [
+          116,
+          123
+        ]
+      }
+    },
+    "slake": {
+      "score": [
+        107,
+        114
+      ],
+      "verify_calls": 16
+    },
+    "vqarad": {
+      "score": [
+        92,
+        116
+      ],
+      "verify_calls": 34
+    },
+    "overall": [
+      640,
+      848
+    ]
+  }
+}
