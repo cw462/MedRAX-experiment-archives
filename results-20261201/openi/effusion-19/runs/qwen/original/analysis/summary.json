@@ -1,0 +1,33 @@
+{
+  "dataset": "chexbench",
+  "arm": "R55-M5",
+  "questions": 19,
+  "correct": 17,
+  "accuracy_pct": 89.47368421052632,
+  "main_calls": 50,
+  "tool_calls": 19,
+  "tools_by_name": {
+    "maira2_grounded_report": 12,
+    "xray_phrase_grounding": 7
+  },
+  "failed_tool_calls": 1,
+  "model_usage_by_role": {
+    "R49-AGENT": {
+      "requests": 50,
+      "returned_models": [
+        "qwen3.6-flash"
+      ],
+      "prompt_tokens": 308046,
+      "completion_tokens": 7976,
+      "cached_tokens": 0,
+      "usage_cost_cny_proxy_known": "0.4270824",
+      "cost_unknown_count": 0,
+      "elapsed_seconds_known": 166.35394236817956,
+      "elapsed_unknown_count": 0,
+      "provider_invoice": false,
+      "received": 50,
+      "failed": 0
+    }
+  },
+  "saved_prefix_questions": 0
+}

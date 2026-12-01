@@ -1,0 +1,72 @@
+{
+  "backbone": "Qwen3.7-Plus",
+  "cohort_size": 848,
+  "scoring": {
+    "CheXBench": "Recorded Direct option scores and CXRAgent terminal-option scores.",
+    "explicit_yes_no": "Extract an explicit leading Yes or No for a binary-answer item. Explanatory text does not change the score.",
+    "equivalent_laterality": "Accept Left, Right, or Both with an optional side/sides suffix.",
+    "other_short_answers": "Use the original exact-match score."
+  },
+  "results": {
+    "CXRAgent": {
+      "CheXBench": {
+        "questions": 618,
+        "previous_correct": 439,
+        "correct": 439,
+        "accuracy_pct": 71.0356,
+        "corrected_cases": 0
+      },
+      "SLAKE": {
+        "questions": 114,
+        "previous_correct": 81,
+        "correct": 103,
+        "accuracy_pct": 90.3509,
+        "corrected_cases": 22
+      },
+      "VQA-RAD": {
+        "questions": 116,
+        "previous_correct": 72,
+        "correct": 97,
+        "accuracy_pct": 83.6207,
+        "corrected_cases": 25
+      },
+      "Overall": {
+        "questions": 848,
+        "previous_correct": 592,
+        "correct": 639,
+        "accuracy_pct": 75.3538,
+        "corrected_cases": 47
+      }
+    },
+    "Direct": {
+      "CheXBench": {
+        "questions": 618,
+        "previous_correct": 409,
+        "correct": 409,
+        "accuracy_pct": 66.1812,
+        "corrected_cases": 0
+      },
+      "SLAKE": {
+        "questions": 114,
+        "previous_correct": 102,
+        "correct": 102,
+        "accuracy_pct": 89.4737,
+        "corrected_cases": 0
+      },
+      "VQA-RAD": {
+        "questions": 116,
+        "previous_correct": 88,
+        "correct": 89,
+        "accuracy_pct": 76.7241,
+        "corrected_cases": 1
+      },
+      "Overall": {
+        "questions": 848,
+        "previous_correct": 599,
+        "correct": 600,
+        "accuracy_pct": 70.7547,
+        "corrected_cases": 1
+      }
+    }
+  }
+}

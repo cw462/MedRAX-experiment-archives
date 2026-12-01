@@ -1,0 +1,38 @@
+{
+  "dataset": "vqarad",
+  "arm": "R55-M10",
+  "questions": 116,
+  "correct": 99,
+  "accuracy_pct": 85.34482758620689,
+  "main_calls": 209,
+  "tool_calls": 207,
+  "tools_by_name": {
+    "chest_xray_expert": 55,
+    "llava_rad": 27,
+    "medvlm_r1": 12,
+    "maira2_grounded_report": 22,
+    "xray_phrase_grounding": 16,
+    "roi_crop": 64,
+    "llava_med_qa": 11
+  },
+  "failed_tool_calls": 6,
+  "model_usage_by_role": {
+    "R49-AGENT": {
+      "requests": 209,
+      "returned_models": [
+        "deepseek-flash"
+      ],
+      "prompt_tokens": 963409,
+      "completion_tokens": 88385,
+      "cached_tokens": 421760,
+      "usage_cost_cny_proxy_known": "2.633898",
+      "cost_unknown_count": 0,
+      "elapsed_seconds_known": 645.8008476607502,
+      "elapsed_unknown_count": 0,
+      "provider_invoice": false,
+      "received": 209,
+      "failed": 0
+    }
+  },
+  "saved_prefix_questions": 0
+}

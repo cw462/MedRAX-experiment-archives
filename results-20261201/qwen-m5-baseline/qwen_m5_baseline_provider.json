@@ -1,0 +1,17 @@
+[
+  {
+    "dataset": "chexbench",
+    "baseline_first_ark_memory": {
+      "ordinal": 508,
+      "question_id": "chexbench_openi_0269"
+    }
+  },
+  {
+    "dataset": "slake",
+    "baseline_first_ark_memory": null
+  },
+  {
+    "dataset": "vqarad",
+    "baseline_first_ark_memory": null
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "dataset": "vqarad",
+  "arm": "R55-M5",
+  "questions": 116,
+  "correct": 92,
+  "accuracy_pct": 79.3103448275862,
+  "main_calls": 320,
+  "tool_calls": 130,
+  "tools_by_name": {
+    "maira2_grounded_report": 59,
+    "xray_phrase_grounding": 51,
+    "chest_xray_expert": 10,
+    "roi_crop": 10
+  },
+  "failed_tool_calls": 5,
+  "model_usage_by_role": {
+    "R49-AGENT": {
+      "requests": 320,
+      "returned_models": [
+        "qwen3.6-flash"
+      ],
+      "prompt_tokens": 1410693,
+      "completion_tokens": 33579,
+      "cached_tokens": 0,
+      "usage_cost_cny_proxy_known": "1.9346004",
+      "cost_unknown_count": 0,
+      "elapsed_seconds_known": 608.899800424464,
+      "elapsed_unknown_count": 0,
+      "provider_invoice": false,
+      "received": 320,
+      "failed": 0
+    }
+  },
+  "saved_prefix_questions": 0
+}

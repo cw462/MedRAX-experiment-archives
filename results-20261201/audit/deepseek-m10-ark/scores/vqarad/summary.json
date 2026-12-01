@@ -1,0 +1,30 @@
+{
+  "dataset": "vqarad",
+  "arm": "R55-M10",
+  "questions": 116,
+  "correct": 95,
+  "accuracy_pct": 81.89655172413794,
+  "main_calls": 116,
+  "tool_calls": 0,
+  "tools_by_name": {},
+  "failed_tool_calls": 0,
+  "model_usage_by_role": {
+    "R49-AGENT": {
+      "requests": 116,
+      "returned_models": [
+        "deepseek-v4-1-flash-261017"
+      ],
+      "prompt_tokens": 203961,
+      "completion_tokens": 3844,
+      "cached_tokens": 16384,
+      "usage_cost_cny_proxy_known": "0",
+      "cost_unknown_count": 116,
+      "elapsed_seconds_known": 153.77419009897858,
+      "elapsed_unknown_count": 0,
+      "provider_invoice": false,
+      "received": 116,
+      "failed": 0
+    }
+  },
+  "saved_prefix_questions": 0
+}

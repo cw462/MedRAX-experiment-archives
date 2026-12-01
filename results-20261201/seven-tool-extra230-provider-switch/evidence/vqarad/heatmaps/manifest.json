@@ -1,0 +1,158 @@
+[
+  {
+    "question_id": "map0000",
+    "view": "frontal",
+    "phrase": "pneumothorax",
+    "path": "map0000.png",
+    "size": [
+      805,
+      1024
+    ],
+    "p05": -0.32520418614149094,
+    "p95": 0.4573472812771797,
+    "fraction_scored": 0.6012422360248447
+  },
+  {
+    "question_id": "map0001",
+    "view": "frontal",
+    "phrase": "pneumothorax",
+    "path": "map0001.png",
+    "size": [
+      1056,
+      1024
+    ],
+    "p05": -0.09065046347677708,
+    "p95": 0.22860873490571976,
+    "fraction_scored": 0.7424242424242424
+  },
+  {
+    "question_id": "map0002",
+    "view": "frontal",
+    "phrase": "pneumothorax",
+    "path": "map0002.png",
+    "size": [
+      1200,
+      987
+    ],
+    "p05": -0.12455128431320191,
+    "p95": 0.36872574687004084,
+    "fraction_scored": 0.6288154339750085
+  },
+  {
+    "question_id": "map0003",
+    "view": "frontal",
+    "phrase": "cardiomegaly",
+    "path": "map0003.png",
+    "size": [
+      842,
+      1024
+    ],
+    "p05": -0.07911460101604462,
+    "p95": 0.6507710367441177,
+    "fraction_scored": 0.6282660332541568
+  },
+  {
+    "question_id": "map0004",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0004.png",
+    "size": [
+      1159,
+      1024
+    ],
+    "p05": -0.12498546577990055,
+    "p95": 0.289667971432209,
+    "fraction_scored": 0.6764452113891286
+  },
+  {
+    "question_id": "map0005",
+    "view": "frontal",
+    "phrase": "pneumothorax",
+    "path": "map0005.png",
+    "size": [
+      1310,
+      1024
+    ],
+    "p05": -0.17982909455895424,
+    "p95": 0.14895353466272354,
+    "fraction_scored": 0.5984732824427481
+  },
+  {
+    "question_id": "map0006",
+    "view": "frontal",
+    "phrase": "pneumothorax",
+    "path": "map0006.png",
+    "size": [
+      870,
+      1024
+    ],
+    "p05": 0.05746159702539444,
+    "p95": 0.4047136902809143,
+    "fraction_scored": 0.650055001795977
+  },
+  {
+    "question_id": "map0007",
+    "view": "frontal",
+    "phrase": "pneumothorax",
+    "path": "map0007.png",
+    "size": [
+      1245,
+      1024
+    ],
+    "p05": -0.19332390278577805,
+    "p95": 0.2302379012107849,
+    "fraction_scored": 0.629718875502008
+  },
+  {
+    "question_id": "map0008",
+    "view": "frontal",
+    "phrase": "cardiomegaly",
+    "path": "map0008.png",
+    "size": [
+      840,
+      1024
+    ],
+    "p05": -0.25403123497962954,
+    "p95": 0.17358305156230927,
+    "fraction_scored": 0.6280517578125
+  },
+  {
+    "question_id": "map0009",
+    "view": "frontal",
+    "phrase": "nodule",
+    "path": "map0009.png",
+    "size": [
+      877,
+      800
+    ],
+    "p05": 0.06023344900459051,
+    "p95": 0.3630983278155327,
+    "fraction_scored": 0.6984036488027366
+  },
+  {
+    "question_id": "map0010",
+    "view": "frontal",
+    "phrase": "nodule",
+    "path": "map0010.png",
+    "size": [
+      1022,
+      1024
+    ],
+    "p05": -0.03907409776002169,
+    "p95": 0.23451721668243408,
+    "fraction_scored": 0.7637024522994129
+  },
+  {
+    "question_id": "map0011",
+    "view": "frontal",
+    "phrase": "cardiomegaly",
+    "path": "map0011.png",
+    "size": [
+      907,
+      800
+    ],
+    "p05": -0.20087391138076782,
+    "p95": 0.14287700057029723,
+    "fraction_scored": 0.675303197353914
+  }
+]

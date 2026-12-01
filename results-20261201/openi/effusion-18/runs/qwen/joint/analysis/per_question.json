@@ -1,0 +1,308 @@
+[
+  {
+    "ordinal": 1,
+    "question_id": "chexbench_openi_0007",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right pleural effusion",
+      "B": "left pleural effusion"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 2,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 2,
+    "question_id": "chexbench_openi_0027",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left pleural effusion",
+      "B": "right pleural effusion"
+    },
+    "reference": "A",
+    "answer": "B",
+    "choice": "B",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 3,
+    "tool_calls": 1,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 3,
+    "question_id": "chexbench_openi_0043",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "small left pleural effusion",
+      "B": "small right pleural effusion"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 3,
+    "tool_calls": 1,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 4,
+    "question_id": "chexbench_openi_0120",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "small left pleural effusion",
+      "B": "small right pleural effusion"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 2,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 5,
+    "question_id": "chexbench_openi_0146",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right pleural effusion",
+      "B": "left pleural effusion"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 2,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 6,
+    "question_id": "chexbench_openi_0149",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right pleural effusion",
+      "B": "left pleural effusion"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 2,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 7,
+    "question_id": "chexbench_openi_0155",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "small left pleural effusion",
+      "B": "small right pleural effusion"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 3,
+    "tool_calls": 2,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 8,
+    "question_id": "chexbench_openi_0171",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "moderate right pleural effusion",
+      "B": "moderate left pleural effusion"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 2,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 9,
+    "question_id": "chexbench_openi_0179",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "small left pleural effusion",
+      "B": "small right pleural effusion"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 2,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 10,
+    "question_id": "chexbench_openi_0201",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "small right pleural effusion",
+      "B": "small left pleural effusion"
+    },
+    "reference": "A",
+    "answer": "B",
+    "choice": "B",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 3,
+    "tool_calls": 1,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 11,
+    "question_id": "chexbench_openi_0202",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "large right pleural effusion",
+      "B": "large left pleural effusion"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 2,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 12,
+    "question_id": "chexbench_openi_0206",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left base pleural effusion",
+      "B": "right base pleural effusion"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 2,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 13,
+    "question_id": "chexbench_openi_0208",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "small left pleural effusion",
+      "B": "small right pleural effusion"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 4,
+    "tool_calls": 2,
+    "failed_tool_calls": 1
+  },
+  {
+    "ordinal": 14,
+    "question_id": "chexbench_openi_0217",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left pleural effusion",
+      "B": "right pleural effusion"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 3,
+    "tool_calls": 2,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 15,
+    "question_id": "chexbench_openi_0243",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "large right pleural effusion",
+      "B": "large left pleural effusion"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 2,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 16,
+    "question_id": "chexbench_openi_0254",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "small right pleural effusion",
+      "B": "small left pleural effusion"
+    },
+    "reference": "B",
+    "answer": "A",
+    "choice": "A",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 3,
+    "tool_calls": 2,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 17,
+    "question_id": "chexbench_openi_0264",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "small right pleural effusion",
+      "B": "small left pleural effusion"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 2,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 18,
+    "question_id": "chexbench_openi_0289",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "small right pleural effusion",
+      "B": "small left pleural effusion"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 3,
+    "tool_calls": 1,
+    "failed_tool_calls": 0
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "probe": "memory-text",
+    "endpoint": "https://ark.cn-beijing.volces.com/api/v3/chat/completions",
+    "model": "deepseek-v4-1-flash-261017",
+    "usage": {
+      "completion_tokens": 1,
+      "prompt_tokens": 8,
+      "total_tokens": 9,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "thinking": "disabled"
+  },
+  {
+    "probe": "vision",
+    "endpoint": "https://ark.cn-beijing.volces.com/api/v3/chat/completions",
+    "model": "deepseek-v4-1-flash-261017",
+    "usage": {
+      "completion_tokens": 1,
+      "prompt_tokens": 1972,
+      "total_tokens": 1973,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "thinking": "disabled"
+  }
+]

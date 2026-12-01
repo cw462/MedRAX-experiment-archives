@@ -1,0 +1,236 @@
+[
+  {
+    "question_id": "chexbench_openi_0007",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "chexbench_openi_0007.png",
+    "size": [
+      498,
+      512
+    ],
+    "p05": -0.047791169583797456,
+    "p95": 0.3021983206272125,
+    "fraction_scored": 0.7421286709337349
+  },
+  {
+    "question_id": "chexbench_openi_0027",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "chexbench_openi_0027.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.20253574550151826,
+    "p95": 0.07516174316406235,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "chexbench_openi_0043",
+    "view": "frontal",
+    "phrase": "small pleural effusion",
+    "path": "chexbench_openi_0043.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.10033029019832611,
+    "p95": 0.33080238103866577,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "chexbench_openi_0120",
+    "view": "frontal",
+    "phrase": "small pleural effusion",
+    "path": "chexbench_openi_0120.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.03503315225243568,
+    "p95": 0.3510167717933654,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "chexbench_openi_0146",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "chexbench_openi_0146.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.10582337751984597,
+    "p95": 0.29034032076597144,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "chexbench_openi_0149",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "chexbench_openi_0149.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.16326030492782592,
+    "p95": 0.196974954009056,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "chexbench_openi_0155",
+    "view": "frontal",
+    "phrase": "small pleural effusion",
+    "path": "chexbench_openi_0155.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.08629224747419358,
+    "p95": 0.18925082385540004,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "chexbench_openi_0171",
+    "view": "frontal",
+    "phrase": "moderate pleural effusion",
+    "path": "chexbench_openi_0171.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.08269224166870118,
+    "p95": 0.46607552766799903,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "chexbench_openi_0179",
+    "view": "frontal",
+    "phrase": "small pleural effusion",
+    "path": "chexbench_openi_0179.png",
+    "size": [
+      511,
+      512
+    ],
+    "p05": -0.17410159409046172,
+    "p95": 0.21885430216789223,
+    "fraction_scored": 0.7637024522994129
+  },
+  {
+    "question_id": "chexbench_openi_0201",
+    "view": "frontal",
+    "phrase": "small pleural effusion",
+    "path": "chexbench_openi_0201.png",
+    "size": [
+      423,
+      512
+    ],
+    "p05": -0.034363964945077895,
+    "p95": 0.26294037103652956,
+    "fraction_scored": 0.6321106678486997
+  },
+  {
+    "question_id": "chexbench_openi_0202",
+    "view": "frontal",
+    "phrase": "large pleural effusion",
+    "path": "chexbench_openi_0202.png",
+    "size": [
+      493,
+      512
+    ],
+    "p05": -0.12073122709989548,
+    "p95": 0.4817430078983307,
+    "fraction_scored": 0.7359319536004056
+  },
+  {
+    "question_id": "chexbench_openi_0206",
+    "view": "frontal",
+    "phrase": "base pleural effusion",
+    "path": "chexbench_openi_0206.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.20275913774967194,
+    "p95": 0.12502341270446776,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "chexbench_openi_0208",
+    "view": "frontal",
+    "phrase": "small pleural effusion",
+    "path": "chexbench_openi_0208.png",
+    "size": [
+      423,
+      512
+    ],
+    "p05": -0.11361979357898236,
+    "p95": 0.2642833665013313,
+    "fraction_scored": 0.6321106678486997
+  },
+  {
+    "question_id": "chexbench_openi_0217",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "chexbench_openi_0217.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.13065390288829803,
+    "p95": 0.13016482889652248,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "chexbench_openi_0243",
+    "view": "frontal",
+    "phrase": "large pleural effusion",
+    "path": "chexbench_openi_0243.png",
+    "size": [
+      491,
+      512
+    ],
+    "p05": -0.10123242437839508,
+    "p95": 0.5650578141212463,
+    "fraction_scored": 0.7320877354887984
+  },
+  {
+    "question_id": "chexbench_openi_0254",
+    "view": "frontal",
+    "phrase": "small pleural effusion",
+    "path": "chexbench_openi_0254.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.2400861144065857,
+    "p95": 0.057183467596769316,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "chexbench_openi_0264",
+    "view": "frontal",
+    "phrase": "small pleural effusion",
+    "path": "chexbench_openi_0264.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.11766454130411148,
+    "p95": 0.38759782910346985,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "chexbench_openi_0289",
+    "view": "frontal",
+    "phrase": "small pleural effusion",
+    "path": "chexbench_openi_0289.png",
+    "size": [
+      464,
+      512
+    ],
+    "p05": -0.10629905946552753,
+    "p95": 0.30264757573604584,
+    "fraction_scored": 0.69384765625
+  }
+]

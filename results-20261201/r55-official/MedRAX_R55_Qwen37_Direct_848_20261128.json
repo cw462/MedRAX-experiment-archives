@@ -1,0 +1,63 @@
+{
+  "model": "qwen3.7-plus",
+  "method": "Direct",
+  "datasets": {
+    "slake": {
+      "arm": "direct",
+      "dataset": "slake",
+      "questions": 114,
+      "correct": 102,
+      "accuracy_pct": 89.47368421052632,
+      "explicit_scorable": 114,
+      "qwen_calls": 114,
+      "tool_calls": 0,
+      "failed_tool_calls": 0,
+      "elapsed_case_seconds": 121.72
+    },
+    "vqarad": {
+      "arm": "direct",
+      "dataset": "vqarad",
+      "questions": 116,
+      "correct": 88,
+      "accuracy_pct": 75.86206896551724,
+      "explicit_scorable": 116,
+      "qwen_calls": 116,
+      "tool_calls": 0,
+      "failed_tool_calls": 0,
+      "elapsed_case_seconds": 129.29
+    },
+    "chexbench": {
+      "arm": "direct",
+      "dataset": "chexbench",
+      "questions": 618,
+      "correct": 409,
+      "accuracy_pct": 66.18122977346279,
+      "explicit_scorable": 618,
+      "qwen_calls": 618,
+      "tool_calls": 0,
+      "failed_tool_calls": 0,
+      "elapsed_case_seconds": 700.13
+    }
+  },
+  "chexbench_subsets": {
+    "openi": {
+      "questions": 380,
+      "correct": 221
+    },
+    "rad_restruct": {
+      "questions": 115,
+      "correct": 77
+    },
+    "slake": {
+      "questions": 123,
+      "correct": 111
+    }
+  },
+  "overall": {
+    "questions": 848,
+    "correct": 599,
+    "tool_calls": 0,
+    "qwen_calls": 848,
+    "accuracy_pct": 70.63679245283019
+  }
+}

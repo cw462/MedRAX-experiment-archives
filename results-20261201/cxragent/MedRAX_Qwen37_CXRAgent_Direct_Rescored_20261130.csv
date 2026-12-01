@@ -1,0 +1,49 @@
+﻿method,dataset,question_id,question,reference_answer,saved_answer,accepted_answer,rule,old_correct,new_correct
+CXRAgent,SLAKE,slake_11986,Does the lung look healthy?,No,"No. The chest X-ray shows significant pathology, specifically a dense opacity in the left lower lung zone that obscures the left hemidiaphragm and heart border (silhouette sign), which is indicative of consolidation, atelectasis, or pleural effusion. Additionally, there appears to be blunting of the left costophrenic angle. These findings contradict a healthy assessment.",no,explicit_yes_no,0,1
+CXRAgent,SLAKE,slake_11989,Are there abnormalities in this image?,Yes,"Yes, there is cardiomegaly.",yes,explicit_yes_no,0,1
+CXRAgent,SLAKE,slake_11996,Are there abnormalities in this image?,Yes,"Yes, there is cardiomegaly.",yes,explicit_yes_no,0,1
+CXRAgent,SLAKE,slake_12007,Is the lung healthy?,No,"No, the lungs are not healthy. The X-ray shows diffuse bilateral opacities (whiteness) throughout both lung fields, which is abnormal and suggests a significant pathological process such as pulmonary edema, pneumonia, or acute respiratory distress syndrome (ARDS). Additionally, there appears to be some blunting of the costophrenic angles, possibly indicating pleural effusions. The presence of medical devices (ECG leads, central line) also suggests the patient is critically ill.",no,explicit_yes_no,0,1
+CXRAgent,SLAKE,slake_12018,Are there abnormalities in this image?,Yes,"Yes, there is cardiomegaly (enlarged heart).",yes,explicit_yes_no,0,1
+CXRAgent,SLAKE,slake_12025,Does this image look normal?,No,"No, there is a left-sided vascular catheter present and a small calcified nodule in the left lung.",no,explicit_yes_no,0,1
+CXRAgent,SLAKE,slake_12029,Is the lung healthy?,No,"No, there is a pulmonary nodule in the left lung.",no,explicit_yes_no,0,1
+CXRAgent,SLAKE,slake_12036,Does this image look normal?,No,"No, the image is not normal; it shows intact median sternotomy wires indicating prior cardiac surgery.",no,explicit_yes_no,0,1
+CXRAgent,SLAKE,slake_12037,Is the lung healthy?,No,"No, the lung is not entirely healthy; while there are no acute consolidations or pneumothorax, the presence of median sternotomy wires indicates prior cardiac surgery, and there are subtle increased interstitial markings and mild basal haziness that suggest minor chronic changes or post-surgical sequelae rather than a perfectly normal state.",no,explicit_yes_no,0,1
+CXRAgent,SLAKE,slake_12045,Is the lung healthy?,No,"No, the lung is not healthy. There is evidence of right basilar opacity with blunting of the right costophrenic angle and elevation of the right hemidiaphragm, suggestive of atelectasis and/or pleural effusion. Additionally, a PICC line is present. The upper and mid-lung fields appear clear.",no,explicit_yes_no,0,1
+CXRAgent,SLAKE,slake_12053,Are there abnormalities in this image?,Yes,"Yes, there are abnormalities in this image. The chest X-ray shows a left-sided PICC line with its tip overlying the superior vena cava and bilateral lower lobe infiltrates. Additionally, there is evidence of pleural effusion, particularly on the left side, characterized by dense opacity obscuring the left hemidiaphragm and heart border.",yes,explicit_yes_no,0,1
+CXRAgent,SLAKE,slake_12316,Does the patient have any abnormalities?,Yes,"Yes, the chest X-ray demonstrates significant abnormalities, including a dense opacity in the left lower lung zone consistent with a moderate-to-large pleural effusion and compressive atelectasis, blunting of the right costophrenic angle suggestive of a small right pleural effusion, and apparent cardiomegaly.",yes,explicit_yes_no,0,1
+CXRAgent,SLAKE,slake_12332,Does the lung look abnormal?,Yes,"Yes, the lung looks abnormal.",yes,explicit_yes_no,0,1
+CXRAgent,SLAKE,slake_12347,Is this image normal?,No,"No, the image is not strictly normal due to the presence of a left-sided central venous catheter, although there are no acute parenchymal abnormalities.",no,explicit_yes_no,0,1
+CXRAgent,SLAKE,slake_12377,Is this image normal?,No,"No, the image is not normal. There is a pulmonary nodule in the left lower lung and surgical sutures visible in the right upper lung.",no,explicit_yes_no,0,1
+CXRAgent,SLAKE,slake_12378,Can nodule be observed on the lower left lung in this picture?,Yes,"Yes, a nodule can be observed in the lower left lung.",yes,explicit_yes_no,0,1
+CXRAgent,SLAKE,slake_12391,Does the patient have any abnormalities?,Yes,"Yes, there are surgical staples in the right axillary area and absence of the right breast shadow.",yes,explicit_yes_no,0,1
+CXRAgent,SLAKE,slake_12392,Is the lung healthy?,No,"No, the lung is not entirely healthy. While there are no acute abnormalities like pneumonia or pleural effusion, there is a focal pulmonary nodule in the right upper zone and evidence of prior right mastectomy (surgical clips and absent breast shadow), which precludes classifying the chest as completely normal.",no,explicit_yes_no,0,1
+CXRAgent,SLAKE,slake_12393,Can nodule be observed on the upper right lung in this picture?,Yes,"Yes, a nodule can be observed in the upper right lung.",yes,explicit_yes_no,0,1
+CXRAgent,SLAKE,slake_12452,Is the lung healthy?,No,"No, the lung is not healthy.",no,explicit_yes_no,0,1
+CXRAgent,SLAKE,slake_12453,Can pneumonia be observed on the upper right lung in this picture?,No,"No, the opacity in the right upper lung zone appears more characteristic of a pulmonary nodule or metastatic lesion rather than pneumonia.",no,explicit_yes_no,0,1
+CXRAgent,SLAKE,slake_12511,Does the patient have any abnormalities?,Yes,"Yes, the patient has a small left pleural effusion and adjacent left basilar atelectasis.",yes,explicit_yes_no,0,1
+CXRAgent,VQA-RAD,vqarad_32,does this represent adequate inspiratory effort?,Yes,"Yes, the inspiratory effort appears to be adequate.",yes,explicit_yes_no,0,1
+CXRAgent,VQA-RAD,vqarad_41,was the patient positioned appropriately 	without tilting?,yes,"Yes, the patient appears to be positioned appropriately without tilting, and the clavicles are symmetric.",yes,explicit_yes_no,0,1
+CXRAgent,VQA-RAD,vqarad_113,is the cardiac silhouette small/stretched,Yes,"Yes, the cardiac silhouette appears small and vertically oriented (stretched).",yes,explicit_yes_no,0,1
+CXRAgent,VQA-RAD,vqarad_116,is there evidence of pulmonary edema?,no,"No, there is no evidence of pulmonary edema.",no,explicit_yes_no,0,1
+CXRAgent,VQA-RAD,vqarad_123,Is the cardiac contour normal?,Yes,"Yes, the cardiac contour is normal.",yes,explicit_yes_no,0,1
+CXRAgent,VQA-RAD,vqarad_258,Are the lungs normal?,No,"No, the lungs are not normal. There is a significant opacity in the right lung field, suggesting pathology such as consolidation, mass, or pleural effusion. The left lung appears relatively clear.",no,explicit_yes_no,0,1
+CXRAgent,VQA-RAD,vqarad_298,Is this a normal x ray?,No,"No, this is not a normal X-ray. There is free air under the right hemidiaphragm (pneumoperitoneum), which indicates a perforated hollow viscus.",no,explicit_yes_no,0,1
+CXRAgent,VQA-RAD,vqarad_654,is the heart enlarged?,yes,"Yes, the heart is enlarged.",yes,explicit_yes_no,0,1
+CXRAgent,VQA-RAD,vqarad_664,Is there fluid in the lung?,yes,"Yes, there is fluid in the pleural space (hydropneumothorax), visible as a horizontal air-fluid level in the left hemithorax.",yes,explicit_yes_no,0,1
+CXRAgent,VQA-RAD,vqarad_665,Is this a pleural effusion,yes,"Yes, the image demonstrates a hydropneumothorax, which is a specific type of pleural effusion characterized by the presence of both air and fluid in the pleural space.",yes,explicit_yes_no,0,1
+CXRAgent,VQA-RAD,vqarad_923,Is the trachea located normally?,Yes,"Yes, the trachea is located normally.",yes,explicit_yes_no,0,1
+CXRAgent,VQA-RAD,vqarad_924,Is the trachea midline?,Yes,"Yes, the trachea is midline.",yes,explicit_yes_no,0,1
+CXRAgent,VQA-RAD,vqarad_1131,Is the trachea midline?,Yes,"Yes, the trachea is midline.",yes,explicit_yes_no,0,1
+CXRAgent,VQA-RAD,vqarad_1395,Is there free air underneath the diaphragm?,no,"No, there is no free air underneath the diaphragm.",no,explicit_yes_no,0,1
+CXRAgent,VQA-RAD,vqarad_1505,Is there free air under the diaphragm?,No,"No, there is no free air under the diaphragm.",no,explicit_yes_no,0,1
+CXRAgent,VQA-RAD,vqarad_1547,Are the clavicles fractured?,No,"No, the clavicles are not fractured.",no,explicit_yes_no,0,1
+CXRAgent,VQA-RAD,vqarad_1628,Are there EKG leads on this patient?,Yes,"Yes, there are EKG leads on this patient.",yes,explicit_yes_no,0,1
+CXRAgent,VQA-RAD,vqarad_1641,Is there air present under the diaphragm?,No,"No, there is no air present under the diaphragm.",no,explicit_yes_no,0,1
+CXRAgent,VQA-RAD,vqarad_1677,Is there any adenopathy?,No,"No, there is no adenopathy visible in the chest X-ray.",no,explicit_yes_no,0,1
+CXRAgent,VQA-RAD,vqarad_1714,Are the costophrenic angles preserved?,Yes,"Yes, the costophrenic angles are preserved.",yes,explicit_yes_no,0,1
+CXRAgent,VQA-RAD,vqarad_1717,Is the right diaphragm visualized?,no,"No, the right hemidiaphragm is not clearly visualized due to a dense opacity in the right lower lung zone that obscures its contour (silhouette sign), consistent with a pleural effusion.",no,explicit_yes_no,0,1
+CXRAgent,VQA-RAD,vqarad_1722,Is there hilar lymphadenopathy?,No,"No, there is no hilar lymphadenopathy.",no,explicit_yes_no,0,1
+Direct,VQA-RAD,vqarad_1724,Is the gastric bubble shown on the left or right side of the patient?,Right side,right,right,equivalent_laterality,0,1
+CXRAgent,VQA-RAD,vqarad_1729,Is there evidence of rib fracture?,No,"No, there is no evidence of rib fracture.",no,explicit_yes_no,0,1
+CXRAgent,VQA-RAD,vqarad_1747,"Are pleural opacities located on the left, right, or both sides of the lung?",Both,Both sides,both,equivalent_laterality,0,1
+CXRAgent,VQA-RAD,vqarad_1947,Is there any tracheal deviation present?,No,"No, there is no tracheal deviation present.",no,explicit_yes_no,0,1

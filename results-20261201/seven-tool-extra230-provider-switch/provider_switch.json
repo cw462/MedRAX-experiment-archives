@@ -1,0 +1,12 @@
+{
+  "endpoint": "https://ark.cn-beijing.volces.com/api/v3/chat/completions",
+  "model": "deepseek-v4-1-flash-261017",
+  "thinking": "disabled",
+  "platform_tools": [],
+  "arms": {
+    "deepseek-slake": {"saved_answers": 28, "old_memory_ingests": 28, "next_case": "slake_12072", "switched": ["main", "M5 memory"]},
+    "deepseek-vqarad": {"saved_answers": 11, "old_memory_ingests": 10, "pending_ingest": "vqarad_104", "switched": ["main", "M5 memory"]},
+    "flash-slake": {"saved_answers": 53, "old_memory_ingests": 52, "pending_ingest": "slake_12327", "switched": ["M5 memory"]},
+    "flash-vqarad": {"saved_answers": 26, "old_memory_ingests": 25, "pending_ingest": "vqarad_258", "switched": ["M5 memory"]}
+  }
+}

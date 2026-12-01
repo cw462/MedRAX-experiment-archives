@@ -1,0 +1,30 @@
+{
+  "dataset": "chexbench",
+  "arm": "R55-M5",
+  "questions": 18,
+  "correct": 11,
+  "accuracy_pct": 61.111111111111114,
+  "main_calls": 18,
+  "tool_calls": 0,
+  "tools_by_name": {},
+  "failed_tool_calls": 0,
+  "model_usage_by_role": {
+    "R49-AGENT": {
+      "requests": 18,
+      "returned_models": [
+        "deepseek-flash"
+      ],
+      "prompt_tokens": 17613,
+      "completion_tokens": 737,
+      "cached_tokens": 4352,
+      "usage_cost_cny_proxy_known": "0.041122",
+      "cost_unknown_count": 0,
+      "elapsed_seconds_known": 23.44498952291906,
+      "elapsed_unknown_count": 0,
+      "provider_invoice": false,
+      "received": 18,
+      "failed": 0
+    }
+  },
+  "saved_prefix_questions": 0
+}

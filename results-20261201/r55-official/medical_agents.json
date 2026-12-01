@@ -1,0 +1,241 @@
+[
+  {
+    "implementation": "CXR-adapted implementation",
+    "questions": 848,
+    "correct": 628,
+    "accuracy": 0.7405660377358491,
+    "datasets": {
+      "Rad-ReStruct": {
+        "questions": 115,
+        "correct": 77
+      },
+      "SLAKE-123": {
+        "questions": 123,
+        "correct": 112
+      },
+      "OpenI": {
+        "questions": 380,
+        "correct": 244
+      },
+      "SLAKE-114": {
+        "questions": 114,
+        "correct": 103
+      },
+      "VQA-RAD": {
+        "questions": 116,
+        "correct": 92
+      }
+    },
+    "complexity": {},
+    "consensus_rate": 0.9893238434163701,
+    "mean_discussion_rounds": 1.0901542111506524,
+    "invalid_answers": 5,
+    "invalid_answer_rate": 0.00589622641509434,
+    "case_errors": {
+      "Model returned invalid JSON": 4,
+      "Repeated role in roster completion": 1
+    },
+    "mean_model_calls": 9.507075471698114,
+    "tokens": {
+      "completion_tokens": 1520069,
+      "prompt_tokens": 9823251,
+      "total_tokens": 11343320
+    },
+    "mean_total_tokens": 13376.556603773584,
+    "mean_latency_seconds": 17.618691482520795,
+    "mean_provider_seconds_per_case": 17.6684719398453,
+    "tool_calls": 0,
+    "model_calls_without_response_receipt": 0,
+    "model_calls_without_usage": 0,
+    "model_calls_without_cost_proxy": 0,
+    "cost_proxy_cny": "22.7323980",
+    "rag_enabled": false,
+    "model": "flash",
+    "method": "MedAgents"
+  },
+  {
+    "implementation": "CXR-adapted implementation",
+    "questions": 848,
+    "correct": 611,
+    "accuracy": 0.7205188679245284,
+    "datasets": {
+      "Rad-ReStruct": {
+        "questions": 115,
+        "correct": 73
+      },
+      "SLAKE-123": {
+        "questions": 123,
+        "correct": 113
+      },
+      "OpenI": {
+        "questions": 380,
+        "correct": 242
+      },
+      "SLAKE-114": {
+        "questions": 114,
+        "correct": 95
+      },
+      "VQA-RAD": {
+        "questions": 116,
+        "correct": 88
+      }
+    },
+    "complexity": {
+      "basic": {
+        "questions": 621,
+        "correct": 428
+      },
+      "intermediate": {
+        "questions": 188,
+        "correct": 156
+      },
+      "advanced": {
+        "questions": 29,
+        "correct": 27
+      }
+    },
+    "consensus_rate": null,
+    "mean_discussion_rounds": null,
+    "invalid_answers": 13,
+    "invalid_answer_rate": 0.015330188679245283,
+    "case_errors": {
+      "Invalid ICT team": 9,
+      "Model returned invalid JSON": 1
+    },
+    "mean_model_calls": 3.5766509433962264,
+    "tokens": {
+      "completion_tokens": 471806,
+      "prompt_tokens": 3288527,
+      "total_tokens": 3760333
+    },
+    "mean_total_tokens": 4434.354952830188,
+    "mean_latency_seconds": 5.403030058489849,
+    "mean_provider_seconds_per_case": 5.393280416095568,
+    "tool_calls": 0,
+    "model_calls_without_response_receipt": 0,
+    "model_calls_without_usage": 0,
+    "model_calls_without_cost_proxy": 0,
+    "cost_proxy_cny": "7.3432356",
+    "rag_enabled": false,
+    "model": "flash",
+    "method": "MDAgents"
+  },
+  {
+    "implementation": "CXR-adapted implementation",
+    "questions": 848,
+    "correct": 561,
+    "accuracy": 0.6615566037735849,
+    "datasets": {
+      "Rad-ReStruct": {
+        "questions": 115,
+        "correct": 79
+      },
+      "SLAKE-123": {
+        "questions": 123,
+        "correct": 99
+      },
+      "OpenI": {
+        "questions": 380,
+        "correct": 207
+      },
+      "SLAKE-114": {
+        "questions": 114,
+        "correct": 86
+      },
+      "VQA-RAD": {
+        "questions": 116,
+        "correct": 90
+      }
+    },
+    "complexity": {},
+    "consensus_rate": 0.9940119760479041,
+    "mean_discussion_rounds": 1.0347305389221557,
+    "invalid_answers": 13,
+    "invalid_answer_rate": 0.015330188679245283,
+    "case_errors": {
+      "Invalid expert roster": 10,
+      "Model returned invalid JSON": 3
+    },
+    "mean_model_calls": 12.140330188679245,
+    "tokens": {
+      "completion_tokens": 1730785,
+      "prompt_tokens": 12463405,
+      "total_tokens": 14194190,
+      "prompt_cache_hit_tokens": 1564008,
+      "prompt_cache_miss_tokens": 10899397
+    },
+    "mean_total_tokens": 16738.431603773584,
+    "mean_latency_seconds": 19.541328508867046,
+    "mean_provider_seconds_per_case": 19.447843854268353,
+    "tool_calls": 0,
+    "model_calls_without_response_receipt": 0,
+    "model_calls_without_usage": 0,
+    "model_calls_without_cost_proxy": 0,
+    "cost_proxy_cny": "38.773090",
+    "rag_enabled": false,
+    "model": "deepseek",
+    "method": "MedAgents"
+  },
+  {
+    "implementation": "CXR-adapted implementation",
+    "questions": 848,
+    "correct": 576,
+    "accuracy": 0.6792452830188679,
+    "datasets": {
+      "Rad-ReStruct": {
+        "questions": 115,
+        "correct": 79
+      },
+      "SLAKE-123": {
+        "questions": 123,
+        "correct": 100
+      },
+      "OpenI": {
+        "questions": 380,
+        "correct": 216
+      },
+      "SLAKE-114": {
+        "questions": 114,
+        "correct": 87
+      },
+      "VQA-RAD": {
+        "questions": 116,
+        "correct": 94
+      }
+    },
+    "complexity": {
+      "basic": {
+        "questions": 831,
+        "correct": 562
+      },
+      "intermediate": {
+        "questions": 17,
+        "correct": 14
+      }
+    },
+    "consensus_rate": null,
+    "mean_discussion_rounds": null,
+    "invalid_answers": 0,
+    "invalid_answer_rate": 0.0,
+    "case_errors": {},
+    "mean_model_calls": 2.170990566037736,
+    "tokens": {
+      "completion_tokens": 151842,
+      "prompt_tokens": 1133020,
+      "total_tokens": 1284862,
+      "prompt_cache_hit_tokens": 26496,
+      "prompt_cache_miss_tokens": 1106524
+    },
+    "mean_total_tokens": 1515.1674528301887,
+    "mean_latency_seconds": 2.7824002629835687,
+    "mean_provider_seconds_per_case": 2.7660417251853398,
+    "tool_calls": 0,
+    "model_calls_without_response_receipt": 0,
+    "model_calls_without_usage": 0,
+    "model_calls_without_cost_proxy": 0,
+    "cost_proxy_cny": "3.480776",
+    "rag_enabled": false,
+    "model": "deepseek",
+    "method": "MDAgents"
+  }
+]

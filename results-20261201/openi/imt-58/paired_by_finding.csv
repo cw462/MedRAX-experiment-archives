@@ -1,0 +1,5 @@
+﻿model,stratum,n,original_correct,box_correct,corrected,regressed,net,difference_pp
+qwen,atelectasis,40,28,29,6,5,1,2.5
+qwen,effusion,18,13,15,3,1,2,11.11
+deepseek,atelectasis,40,25,26,7,6,1,2.5
+deepseek,effusion,18,11,14,5,2,3,16.67

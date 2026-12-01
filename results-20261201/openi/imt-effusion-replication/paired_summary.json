@@ -1,0 +1,24 @@
+[
+  {
+    "model": "qwen",
+    "stratum": "all",
+    "n": 19,
+    "original_correct": 16,
+    "box_correct": 16,
+    "corrected": 1,
+    "regressed": 1,
+    "net": 0,
+    "difference_pp": 0.0
+  },
+  {
+    "model": "deepseek",
+    "stratum": "all",
+    "n": 19,
+    "original_correct": 15,
+    "box_correct": 15,
+    "corrected": 3,
+    "regressed": 3,
+    "net": 0,
+    "difference_pp": 0.0
+  }
+]

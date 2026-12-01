@@ -1,0 +1,91 @@
+{
+  "backbone": "DeepSeek V4.1 Flash",
+  "method": "CXRAgent EDV to final",
+  "tools": 7,
+  "results": {
+    "chexbench": {
+      "questions": 618,
+      "previous_correct": 421,
+      "correct": 421,
+      "subsets": {
+        "openi": {
+          "questions": 380,
+          "correct": 242
+        },
+        "rad_restruct": {
+          "questions": 115,
+          "correct": 74
+        },
+        "slake": {
+          "questions": 123,
+          "correct": 105
+        }
+      },
+      "accuracy_pct": 68.12297734627832
+    },
+    "slake": {
+      "questions": 114,
+      "previous_correct": 75,
+      "correct": 78,
+      "accuracy_pct": 68.42105263157895
+    },
+    "vqarad": {
+      "questions": 116,
+      "previous_correct": 88,
+      "correct": 89,
+      "accuracy_pct": 76.72413793103448
+    },
+    "overall": {
+      "questions": 848,
+      "previous_correct": 584,
+      "correct": 588,
+      "accuracy_pct": 69.33962264150944
+    }
+  },
+  "changed_cases": [
+    {
+      "dataset": "slake",
+      "question_id": "slake_12018",
+      "question": "Are there abnormalities in this image?",
+      "reference_answer": "Yes",
+      "saved_answer": "Yes, there are abnormalities, including a focal right mid-to-lower lung opacity that may represent pneumonia or atelectasis, along with external monitoring leads, a necklace, and a right-sided central venous catheter.",
+      "accepted_answer": "yes",
+      "rule": "explicit_leading_yes_no",
+      "old_correct": 0,
+      "new_correct": 1
+    },
+    {
+      "dataset": "slake",
+      "question_id": "slake_12316",
+      "question": "Does the patient have any abnormalities?",
+      "reference_answer": "Yes",
+      "saved_answer": "Yes, the patient has multiple abnormalities.",
+      "accepted_answer": "yes",
+      "rule": "explicit_leading_yes_no",
+      "old_correct": 0,
+      "new_correct": 1
+    },
+    {
+      "dataset": "slake",
+      "question_id": "slake_12452",
+      "question": "Is the lung healthy?",
+      "reference_answer": "No",
+      "saved_answer": "Based on the provided chest radiograph and the clinical assessments:\n\n*   **Lung Fields:** There are no focal opacities or consolidations to suggest active infection or pneumonia. The lungs are clear.\n*   **Cardiac Silhouette:** The heart appears enlarged (cardiomegaly) with a tortuous, calcified aortic knob. There is also a cardiac device (pacemaker lead) present.\n*   **Pleural Spaces:** No pleural effusions or pneumothorax are identified. \n\n**Conclusion:** While there is no active lung infection, the lungs are not entirely \"healthy\" due to the presence of cardiomegaly and cardiovascular devices. However, the lung fields themselves are clear of active disease.\n\n**Short Answer:** No, the lungs are clear of active infection or focal opacities, but the radiograph shows cardiomegaly and a cardiac device.",
+      "accepted_answer": "no",
+      "rule": "explicit_short_answer",
+      "old_correct": 0,
+      "new_correct": 1
+    },
+    {
+      "dataset": "vqarad",
+      "question_id": "vqarad_1747",
+      "question": "Are pleural opacities located on the left, right, or both sides of the lung?",
+      "reference_answer": "Both",
+      "saved_answer": "Bilaterally",
+      "accepted_answer": "both",
+      "rule": "equivalent_laterality",
+      "old_correct": 0,
+      "new_correct": 1
+    }
+  ]
+}

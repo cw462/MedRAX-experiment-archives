@@ -1,0 +1,7 @@
+﻿model,stratum,n,original_correct,heatmap_correct,corrected,regressed,net,difference_pp
+qwen,frontal,61,46,45,11,12,-1,-1.64
+qwen,lateral,59,30,31,8,7,1,1.69
+qwen,all,120,76,76,19,19,0,0.0
+deepseek,frontal,61,33,38,15,10,5,8.2
+deepseek,lateral,59,27,27,8,8,0,0.0
+deepseek,all,120,60,65,23,18,5,4.17

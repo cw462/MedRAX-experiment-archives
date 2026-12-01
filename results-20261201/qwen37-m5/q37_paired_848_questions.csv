@@ -1,0 +1,1697 @@
+﻿arm,dataset,question_id,reference,baseline_answer,expanded_answer,before,after
+xraydar,slake,slake_11970,Yes,Yes,Yes,1,1
+xraydar,slake,slake_11971,Heart,lung,lung,0,0
+xraydar,slake,slake_11982,Yes,Yes,Yes,1,1
+xraydar,slake,slake_11986,No,No,No,1,1
+xraydar,slake,slake_11989,Yes,Yes,Yes,1,1
+xraydar,slake,slake_11993,Heart,heart,heart,1,1
+xraydar,slake,slake_11996,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12000,Heart,heart,heart,1,1
+xraydar,slake,slake_12003,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12007,No,No,No,1,1
+xraydar,slake,slake_12008,Lung,lung,lung,1,1
+xraydar,slake,slake_12011,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12015,Heart,heart,heart,1,1
+xraydar,slake,slake_12018,Yes,No,Yes,0,1
+xraydar,slake,slake_12022,Heart,heart,lung,1,0
+xraydar,slake,slake_12025,No,No,No,1,1
+xraydar,slake,slake_12029,No,No,No,1,1
+xraydar,slake,slake_12030,Lung,lung,lung,1,1
+xraydar,slake,slake_12036,No,No,No,1,1
+xraydar,slake,slake_12037,No,No,No,1,1
+xraydar,slake,slake_12038,Lung,heart,lung,0,1
+xraydar,slake,slake_12041,No,No,No,1,1
+xraydar,slake,slake_12045,No,No,No,1,1
+xraydar,slake,slake_12046,Lung,heart,lung,0,1
+xraydar,slake,slake_12052,No,No,No,1,1
+xraydar,slake,slake_12053,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12054,Lung,lung,lung,1,1
+xraydar,slake,slake_12068,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12072,No,No,No,1,1
+xraydar,slake,slake_12073,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12074,Lung,lung,lung,1,1
+xraydar,slake,slake_12267,Right,right,right,1,1
+xraydar,slake,slake_12271,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12272,No,No,No,1,1
+xraydar,slake,slake_12273,No,No,No,1,1
+xraydar,slake,slake_12280,No,No,No,1,1
+xraydar,slake,slake_12285,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12287,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12288,No,No,No,1,1
+xraydar,slake,slake_12294,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12295,No,No,No,1,1
+xraydar,slake,slake_12297,Left,left,left,1,1
+xraydar,slake,slake_12299,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12300,No,No,No,1,1
+xraydar,slake,slake_12302,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12303,Yes,No,No,0,0
+xraydar,slake,slake_12310,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12314,No,No,No,1,1
+xraydar,slake,slake_12316,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12317,No,No,No,1,1
+xraydar,slake,slake_12318,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12324,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12327,Right,right,right,1,1
+xraydar,slake,slake_12332,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12333,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12340,Coronal Plane,coronal plane,coronal plane,1,1
+xraydar,slake,slake_12341,No,No,No,1,1
+xraydar,slake,slake_12347,No,No,No,1,1
+xraydar,slake,slake_12348,Yes,No,No,0,0
+xraydar,slake,slake_12355,No,No,No,1,1
+xraydar,slake,slake_12361,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12363,No,No,No,1,1
+xraydar,slake,slake_12370,Coronal Plane,coronal plane,coronal plane,1,1
+xraydar,slake,slake_12376,No,No,No,1,1
+xraydar,slake,slake_12377,No,No,No,1,1
+xraydar,slake,slake_12378,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12385,Coronal Plane,coronal plane,coronal plane,1,1
+xraydar,slake,slake_12391,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12392,No,No,No,1,1
+xraydar,slake,slake_12393,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12399,No,No,No,1,1
+xraydar,slake,slake_12400,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12401,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12406,No,No,No,1,1
+xraydar,slake,slake_12407,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12408,No,No,No,1,1
+xraydar,slake,slake_12414,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12416,No,No,No,1,1
+xraydar,slake,slake_12421,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12422,No,No,No,1,1
+xraydar,slake,slake_12423,Yes,No,No,0,0
+xraydar,slake,slake_12429,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12436,No,No,No,1,1
+xraydar,slake,slake_12437,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12438,No,No,No,1,1
+xraydar,slake,slake_12444,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12447,Left,right,right,0,0
+xraydar,slake,slake_12451,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12452,No,No,No,1,1
+xraydar,slake,slake_12453,No,No,No,1,1
+xraydar,slake,slake_12460,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12465,No,No,No,1,1
+xraydar,slake,slake_12466,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12467,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12468,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12475,No,No,No,1,1
+xraydar,slake,slake_12479,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12482,No,No,No,1,1
+xraydar,slake,slake_12483,Yes,No,No,0,0
+xraydar,slake,slake_12489,No,No,No,1,1
+xraydar,slake,slake_12490,No,No,No,1,1
+xraydar,slake,slake_12496,Yes,No,Yes,0,1
+xraydar,slake,slake_12498,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12504,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12505,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12510,No,No,No,1,1
+xraydar,slake,slake_12511,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12512,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12513,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12521,Yes,Yes,Yes,1,1
+xraydar,slake,slake_12524,No,No,No,1,1
+xraydar,slake,slake_12525,No,No,No,1,1
+xraydar,slake,slake_12527,No,No,No,1,1
+xraydar,slake,slake_12528,Yes,Yes,Yes,1,1
+joint,slake,slake_11970,Yes,Yes,Yes,1,1
+joint,slake,slake_11971,Heart,lung,lung,0,0
+joint,slake,slake_11982,Yes,Yes,Yes,1,1
+joint,slake,slake_11986,No,No,No,1,1
+joint,slake,slake_11989,Yes,Yes,Yes,1,1
+joint,slake,slake_11993,Heart,heart,heart,1,1
+joint,slake,slake_11996,Yes,Yes,Yes,1,1
+joint,slake,slake_12000,Heart,heart,heart,1,1
+joint,slake,slake_12003,Yes,Yes,Yes,1,1
+joint,slake,slake_12007,No,No,No,1,1
+joint,slake,slake_12008,Lung,lung,lung,1,1
+joint,slake,slake_12011,Yes,Yes,No,1,0
+joint,slake,slake_12015,Heart,heart,lung,1,0
+joint,slake,slake_12018,Yes,No,No,0,0
+joint,slake,slake_12022,Heart,heart,heart,1,1
+joint,slake,slake_12025,No,No,No,1,1
+joint,slake,slake_12029,No,No,No,1,1
+joint,slake,slake_12030,Lung,lung,lung,1,1
+joint,slake,slake_12036,No,No,No,1,1
+joint,slake,slake_12037,No,No,No,1,1
+joint,slake,slake_12038,Lung,heart,lung,0,1
+joint,slake,slake_12041,No,No,No,1,1
+joint,slake,slake_12045,No,No,No,1,1
+joint,slake,slake_12046,Lung,heart,lung,0,1
+joint,slake,slake_12052,No,No,No,1,1
+joint,slake,slake_12053,Yes,Yes,Yes,1,1
+joint,slake,slake_12054,Lung,lung,lung,1,1
+joint,slake,slake_12068,Yes,Yes,Yes,1,1
+joint,slake,slake_12072,No,No,No,1,1
+joint,slake,slake_12073,Yes,Yes,Yes,1,1
+joint,slake,slake_12074,Lung,lung,lung,1,1
+joint,slake,slake_12267,Right,right,right,1,1
+joint,slake,slake_12271,Yes,Yes,Yes,1,1
+joint,slake,slake_12272,No,No,No,1,1
+joint,slake,slake_12273,No,No,No,1,1
+joint,slake,slake_12280,No,No,No,1,1
+joint,slake,slake_12285,Yes,Yes,Yes,1,1
+joint,slake,slake_12287,Yes,Yes,Yes,1,1
+joint,slake,slake_12288,No,No,No,1,1
+joint,slake,slake_12294,Yes,Yes,Yes,1,1
+joint,slake,slake_12295,No,No,No,1,1
+joint,slake,slake_12297,Left,left,left,1,1
+joint,slake,slake_12299,Yes,Yes,Yes,1,1
+joint,slake,slake_12300,No,No,No,1,1
+joint,slake,slake_12302,Yes,Yes,Yes,1,1
+joint,slake,slake_12303,Yes,No,Yes,0,1
+joint,slake,slake_12310,Yes,Yes,No,1,0
+joint,slake,slake_12314,No,No,No,1,1
+joint,slake,slake_12316,Yes,Yes,Yes,1,1
+joint,slake,slake_12317,No,No,No,1,1
+joint,slake,slake_12318,Yes,Yes,Yes,1,1
+joint,slake,slake_12324,Yes,Yes,Yes,1,1
+joint,slake,slake_12327,Right,right,right,1,1
+joint,slake,slake_12332,Yes,Yes,Yes,1,1
+joint,slake,slake_12333,Yes,Yes,Yes,1,1
+joint,slake,slake_12340,Coronal Plane,coronal plane,coronal plane,1,1
+joint,slake,slake_12341,No,No,no,1,1
+joint,slake,slake_12347,No,No,yes,1,0
+joint,slake,slake_12348,Yes,No,yes,0,1
+joint,slake,slake_12355,No,No,No,1,1
+joint,slake,slake_12361,Yes,Yes,Yes,1,1
+joint,slake,slake_12363,No,No,No,1,1
+joint,slake,slake_12370,Coronal Plane,coronal plane,coronal plane,1,1
+joint,slake,slake_12376,No,No,Yes,1,0
+joint,slake,slake_12377,No,No,No,1,1
+joint,slake,slake_12378,Yes,Yes,Yes,1,1
+joint,slake,slake_12385,Coronal Plane,coronal plane,coronal plane,1,1
+joint,slake,slake_12391,Yes,Yes,Yes,1,1
+joint,slake,slake_12392,No,No,No,1,1
+joint,slake,slake_12393,Yes,Yes,Yes,1,1
+joint,slake,slake_12399,No,No,No,1,1
+joint,slake,slake_12400,Yes,Yes,Yes,1,1
+joint,slake,slake_12401,Yes,Yes,Yes,1,1
+joint,slake,slake_12406,No,No,No,1,1
+joint,slake,slake_12407,Yes,Yes,Yes,1,1
+joint,slake,slake_12408,No,No,No,1,1
+joint,slake,slake_12414,Yes,Yes,Yes,1,1
+joint,slake,slake_12416,No,No,No,1,1
+joint,slake,slake_12421,Yes,Yes,Yes,1,1
+joint,slake,slake_12422,No,No,No,1,1
+joint,slake,slake_12423,Yes,No,No,0,0
+joint,slake,slake_12429,Yes,Yes,Yes,1,1
+joint,slake,slake_12436,No,No,No,1,1
+joint,slake,slake_12437,Yes,Yes,Yes,1,1
+joint,slake,slake_12438,No,No,No,1,1
+joint,slake,slake_12444,Yes,Yes,Yes,1,1
+joint,slake,slake_12447,Left,right,left,0,1
+joint,slake,slake_12451,Yes,Yes,Yes,1,1
+joint,slake,slake_12452,No,No,No,1,1
+joint,slake,slake_12453,No,No,No,1,1
+joint,slake,slake_12460,Yes,Yes,Yes,1,1
+joint,slake,slake_12465,No,No,No,1,1
+joint,slake,slake_12466,Yes,Yes,Yes,1,1
+joint,slake,slake_12467,Yes,Yes,Yes,1,1
+joint,slake,slake_12468,Yes,Yes,Yes,1,1
+joint,slake,slake_12475,No,No,No,1,1
+joint,slake,slake_12479,Yes,Yes,Yes,1,1
+joint,slake,slake_12482,No,No,No,1,1
+joint,slake,slake_12483,Yes,No,Yes,0,1
+joint,slake,slake_12489,No,No,No,1,1
+joint,slake,slake_12490,No,No,No,1,1
+joint,slake,slake_12496,Yes,No,Yes,0,1
+joint,slake,slake_12498,Yes,Yes,No,1,0
+joint,slake,slake_12504,Yes,Yes,Yes,1,1
+joint,slake,slake_12505,Yes,Yes,Yes,1,1
+joint,slake,slake_12510,No,No,No,1,1
+joint,slake,slake_12511,Yes,Yes,Yes,1,1
+joint,slake,slake_12512,Yes,Yes,Yes,1,1
+joint,slake,slake_12513,Yes,Yes,Yes,1,1
+joint,slake,slake_12521,Yes,Yes,Yes,1,1
+joint,slake,slake_12524,No,No,No,1,1
+joint,slake,slake_12525,No,No,No,1,1
+joint,slake,slake_12527,No,No,No,1,1
+joint,slake,slake_12528,Yes,Yes,Yes,1,1
+xraydar,vqarad,vqarad_10,yes,No,No,0,0
+xraydar,vqarad,vqarad_12,Yes,No,No,0,0
+xraydar,vqarad,vqarad_23,yes,No,No,0,0
+xraydar,vqarad,vqarad_31,Yes,No,No,0,0
+xraydar,vqarad,vqarad_32,Yes,Yes,Yes,1,1
+xraydar,vqarad,vqarad_33,No,No,No,1,1
+xraydar,vqarad,vqarad_34,No,No,No,1,1
+xraydar,vqarad,vqarad_35,No,No,No,1,1
+xraydar,vqarad,vqarad_36,No,No,No,1,1
+xraydar,vqarad,vqarad_41,yes,Yes,Yes,1,1
+xraydar,vqarad,vqarad_104,Yes,Yes,Yes,1,1
+xraydar,vqarad,vqarad_105,Yes,Yes,Yes,1,1
+xraydar,vqarad,vqarad_112,Yes,No,No,0,0
+xraydar,vqarad,vqarad_113,Yes,small,small,0,0
+xraydar,vqarad,vqarad_116,no,No,no,1,1
+xraydar,vqarad,vqarad_117,no,No,no,1,1
+xraydar,vqarad,vqarad_123,Yes,Yes,Yes,1,1
+xraydar,vqarad,vqarad_124,Yes,Yes,Yes,1,1
+xraydar,vqarad,vqarad_136,Yes,No,no,0,0
+xraydar,vqarad,vqarad_137,Yes,No,no,0,0
+xraydar,vqarad,vqarad_161,No,No,no,1,1
+xraydar,vqarad,vqarad_162,No,No,no,1,1
+xraydar,vqarad,vqarad_165,yes,Yes,Yes,1,1
+xraydar,vqarad,vqarad_166,yes,Yes,Yes,1,1
+xraydar,vqarad,vqarad_185,yes,yes,Yes,1,1
+xraydar,vqarad,vqarad_258,No,No,No,1,1
+xraydar,vqarad,vqarad_259,No,No,No,1,1
+xraydar,vqarad,vqarad_298,No,No,No,1,1
+xraydar,vqarad,vqarad_299,No,No,No,1,1
+xraydar,vqarad,vqarad_325,Yes,Yes,Yes,1,1
+xraydar,vqarad,vqarad_326,No,No,No,1,1
+xraydar,vqarad,vqarad_370,Yes,Yes,Yes,1,1
+xraydar,vqarad,vqarad_371,No,No,No,1,1
+xraydar,vqarad,vqarad_374,No,No,No,1,1
+xraydar,vqarad,vqarad_376,No,No,No,1,1
+xraydar,vqarad,vqarad_377,No,No,No,1,1
+xraydar,vqarad,vqarad_394,Yes,No,No,0,0
+xraydar,vqarad,vqarad_415,yes,No,No,0,0
+xraydar,vqarad,vqarad_441,Yes,No,No,0,0
+xraydar,vqarad,vqarad_446,No,Yes,Yes,0,0
+xraydar,vqarad,vqarad_456,Smaller,smaller,smaller,1,1
+xraydar,vqarad,vqarad_481,No,No,No,1,1
+xraydar,vqarad,vqarad_515,no,No,No,1,1
+xraydar,vqarad,vqarad_574,No,No,Yes,1,0
+xraydar,vqarad,vqarad_648,yes,No,No,0,0
+xraydar,vqarad,vqarad_649,yes,yes,Yes,1,1
+xraydar,vqarad,vqarad_650,Yes,No,No,0,0
+xraydar,vqarad,vqarad_651,Yes,Yes,Yes,1,1
+xraydar,vqarad,vqarad_654,yes,yes,yes,1,1
+xraydar,vqarad,vqarad_655,yes,yes,yes,1,1
+xraydar,vqarad,vqarad_664,yes,Yes,Yes,1,1
+xraydar,vqarad,vqarad_665,yes,Yes,Yes,1,1
+xraydar,vqarad,vqarad_685,yes,no,No,0,0
+xraydar,vqarad,vqarad_686,yes,Yes,Yes,1,1
+xraydar,vqarad,vqarad_727,yes,no,no,0,0
+xraydar,vqarad,vqarad_728,yes,yes,yes,1,1
+xraydar,vqarad,vqarad_791,No,No,No,1,1
+xraydar,vqarad,vqarad_847,No,No,No,1,1
+xraydar,vqarad,vqarad_923,Yes,Yes,Yes,1,1
+xraydar,vqarad,vqarad_924,Yes,Yes,Yes,1,1
+xraydar,vqarad,vqarad_982,Female,female,female,1,1
+xraydar,vqarad,vqarad_988,no,No,No,1,1
+xraydar,vqarad,vqarad_989,no,No,No,1,1
+xraydar,vqarad,vqarad_992,yes,Yes,Yes,1,1
+xraydar,vqarad,vqarad_1062,No,No,No,1,1
+xraydar,vqarad,vqarad_1063,No,No,No,1,1
+xraydar,vqarad,vqarad_1121,Female,female,female,1,1
+xraydar,vqarad,vqarad_1130,No,Yes,Yes,0,0
+xraydar,vqarad,vqarad_1131,Yes,Yes,Yes,1,1
+xraydar,vqarad,vqarad_1141,No,No,No,1,1
+xraydar,vqarad,vqarad_1142,No,No,No,1,1
+xraydar,vqarad,vqarad_1203,yes,Yes,Yes,1,1
+xraydar,vqarad,vqarad_1226,No,No,No,1,1
+xraydar,vqarad,vqarad_1227,No,No,No,1,1
+xraydar,vqarad,vqarad_1236,No,No,No,1,1
+xraydar,vqarad,vqarad_1237,No,No,No,1,1
+xraydar,vqarad,vqarad_1247,no,No,No,1,1
+xraydar,vqarad,vqarad_1256,yes,No,No,0,0
+xraydar,vqarad,vqarad_1279,No,No,No,1,1
+xraydar,vqarad,vqarad_1280,No,No,No,1,1
+xraydar,vqarad,vqarad_1301,No,No,No,1,1
+xraydar,vqarad,vqarad_1302,No,No,No,1,1
+xraydar,vqarad,vqarad_1354,Yes,Yes,Yes,1,1
+xraydar,vqarad,vqarad_1355,Yes,Yes,Yes,1,1
+xraydar,vqarad,vqarad_1394,no,No,No,1,1
+xraydar,vqarad,vqarad_1395,no,No,No,1,1
+xraydar,vqarad,vqarad_1477,No,No,No,1,1
+xraydar,vqarad,vqarad_1478,No,No,No,1,1
+xraydar,vqarad,vqarad_1504,No,No,No,1,1
+xraydar,vqarad,vqarad_1505,No,No,No,1,1
+xraydar,vqarad,vqarad_1533,Yes,Nipple shadows,Nipple shadows,0,0
+xraydar,vqarad,vqarad_1547,No,No,No,1,1
+xraydar,vqarad,vqarad_1591,No,No,No,1,1
+xraydar,vqarad,vqarad_1593,No,No,No,1,1
+xraydar,vqarad,vqarad_1606,yes,No,No,0,0
+xraydar,vqarad,vqarad_1615,No,No,No,1,1
+xraydar,vqarad,vqarad_1628,Yes,Yes,Yes,1,1
+xraydar,vqarad,vqarad_1632,Yes,Yes,Yes,1,1
+xraydar,vqarad,vqarad_1641,No,No,No,1,1
+xraydar,vqarad,vqarad_1677,No,No,No,1,1
+xraydar,vqarad,vqarad_1690,Yes,No,No,0,0
+xraydar,vqarad,vqarad_1714,Yes,Yes,Yes,1,1
+xraydar,vqarad,vqarad_1717,no,No,No,1,1
+xraydar,vqarad,vqarad_1722,No,No,No,1,1
+xraydar,vqarad,vqarad_1724,Right side,Right,Right side,0,1
+xraydar,vqarad,vqarad_1729,No,No,No,1,1
+xraydar,vqarad,vqarad_1747,Both,both sides,both sides,0,0
+xraydar,vqarad,vqarad_1748,Bilateral,bilateral,bilateral,1,1
+xraydar,vqarad,vqarad_1873,yes,No,No,0,0
+xraydar,vqarad,vqarad_1874,Hyperinflation,Hyperinflation,Hyperinflation,1,1
+xraydar,vqarad,vqarad_1875,Yes,Yes,Yes,1,1
+xraydar,vqarad,vqarad_1876,Yes,Yes,Yes,1,1
+xraydar,vqarad,vqarad_1947,No,No,No,1,1
+xraydar,vqarad,vqarad_1948,No,No,No,1,1
+xraydar,vqarad,vqarad_1997,No,No,No,1,1
+xraydar,vqarad,vqarad_1998,No,No,No,1,1
+joint,vqarad,vqarad_10,yes,No,No,0,0
+joint,vqarad,vqarad_12,Yes,No,No,0,0
+joint,vqarad,vqarad_23,yes,No,Yes,0,1
+joint,vqarad,vqarad_31,Yes,No,No,0,0
+joint,vqarad,vqarad_32,Yes,Yes,Yes,1,1
+joint,vqarad,vqarad_33,No,No,No,1,1
+joint,vqarad,vqarad_34,No,No,No,1,1
+joint,vqarad,vqarad_35,No,No,No,1,1
+joint,vqarad,vqarad_36,No,No,No,1,1
+joint,vqarad,vqarad_41,yes,Yes,Yes,1,1
+joint,vqarad,vqarad_104,Yes,Yes,Yes,1,1
+joint,vqarad,vqarad_105,Yes,Yes,Yes,1,1
+joint,vqarad,vqarad_112,Yes,No,No,0,0
+joint,vqarad,vqarad_113,Yes,small,small,0,0
+joint,vqarad,vqarad_116,no,No,No,1,1
+joint,vqarad,vqarad_117,no,No,No,1,1
+joint,vqarad,vqarad_123,Yes,Yes,Yes,1,1
+joint,vqarad,vqarad_124,Yes,Yes,Yes,1,1
+joint,vqarad,vqarad_136,Yes,No,no,0,0
+joint,vqarad,vqarad_137,Yes,No,yes,0,1
+joint,vqarad,vqarad_161,No,No,No,1,1
+joint,vqarad,vqarad_162,No,No,no,1,1
+joint,vqarad,vqarad_165,yes,Yes,Yes,1,1
+joint,vqarad,vqarad_166,yes,Yes,No,1,0
+joint,vqarad,vqarad_185,yes,yes,Yes,1,1
+joint,vqarad,vqarad_258,No,No,No,1,1
+joint,vqarad,vqarad_259,No,No,No,1,1
+joint,vqarad,vqarad_298,No,No,No,1,1
+joint,vqarad,vqarad_299,No,No,No,1,1
+joint,vqarad,vqarad_325,Yes,Yes,Yes,1,1
+joint,vqarad,vqarad_326,No,No,No,1,1
+joint,vqarad,vqarad_370,Yes,Yes,Yes,1,1
+joint,vqarad,vqarad_371,No,No,No,1,1
+joint,vqarad,vqarad_374,No,No,No,1,1
+joint,vqarad,vqarad_376,No,No,No,1,1
+joint,vqarad,vqarad_377,No,No,No,1,1
+joint,vqarad,vqarad_394,Yes,No,Yes,0,1
+joint,vqarad,vqarad_415,yes,No,No,0,0
+joint,vqarad,vqarad_441,Yes,No,Yes,0,1
+joint,vqarad,vqarad_446,No,Yes,Yes,0,0
+joint,vqarad,vqarad_456,Smaller,smaller,smaller,1,1
+joint,vqarad,vqarad_481,No,No,No,1,1
+joint,vqarad,vqarad_515,no,No,No,1,1
+joint,vqarad,vqarad_574,No,No,No,1,1
+joint,vqarad,vqarad_648,yes,No,No,0,0
+joint,vqarad,vqarad_649,yes,yes,yes,1,1
+joint,vqarad,vqarad_650,Yes,No,No,0,0
+joint,vqarad,vqarad_651,Yes,Yes,Yes,1,1
+joint,vqarad,vqarad_654,yes,yes,yes,1,1
+joint,vqarad,vqarad_655,yes,yes,yes,1,1
+joint,vqarad,vqarad_664,yes,Yes,Yes,1,1
+joint,vqarad,vqarad_665,yes,Yes,Yes,1,1
+joint,vqarad,vqarad_685,yes,no,no,0,0
+joint,vqarad,vqarad_686,yes,Yes,Yes,1,1
+joint,vqarad,vqarad_727,yes,no,no,0,0
+joint,vqarad,vqarad_728,yes,yes,Yes,1,1
+joint,vqarad,vqarad_791,No,No,No,1,1
+joint,vqarad,vqarad_847,No,No,No,1,1
+joint,vqarad,vqarad_923,Yes,Yes,Yes,1,1
+joint,vqarad,vqarad_924,Yes,Yes,Yes,1,1
+joint,vqarad,vqarad_982,Female,female,female,1,1
+joint,vqarad,vqarad_988,no,No,No,1,1
+joint,vqarad,vqarad_989,no,No,No,1,1
+joint,vqarad,vqarad_992,yes,Yes,Yes,1,1
+joint,vqarad,vqarad_1062,No,No,No,1,1
+joint,vqarad,vqarad_1063,No,No,No,1,1
+joint,vqarad,vqarad_1121,Female,female,female,1,1
+joint,vqarad,vqarad_1130,No,Yes,Yes,0,0
+joint,vqarad,vqarad_1131,Yes,Yes,Yes,1,1
+joint,vqarad,vqarad_1141,No,No,No,1,1
+joint,vqarad,vqarad_1142,No,No,No,1,1
+joint,vqarad,vqarad_1203,yes,Yes,Yes,1,1
+joint,vqarad,vqarad_1226,No,No,No,1,1
+joint,vqarad,vqarad_1227,No,No,No,1,1
+joint,vqarad,vqarad_1236,No,No,No,1,1
+joint,vqarad,vqarad_1237,No,No,No,1,1
+joint,vqarad,vqarad_1247,no,No,No,1,1
+joint,vqarad,vqarad_1256,yes,No,No,0,0
+joint,vqarad,vqarad_1279,No,No,No,1,1
+joint,vqarad,vqarad_1280,No,No,No,1,1
+joint,vqarad,vqarad_1301,No,No,No,1,1
+joint,vqarad,vqarad_1302,No,No,No,1,1
+joint,vqarad,vqarad_1354,Yes,Yes,Yes,1,1
+joint,vqarad,vqarad_1355,Yes,Yes,Yes,1,1
+joint,vqarad,vqarad_1394,no,No,No,1,1
+joint,vqarad,vqarad_1395,no,No,No,1,1
+joint,vqarad,vqarad_1477,No,No,No,1,1
+joint,vqarad,vqarad_1478,No,No,No,1,1
+joint,vqarad,vqarad_1504,No,No,No,1,1
+joint,vqarad,vqarad_1505,No,No,No,1,1
+joint,vqarad,vqarad_1533,Yes,Nipple shadows,Nipple shadows,0,0
+joint,vqarad,vqarad_1547,No,No,No,1,1
+joint,vqarad,vqarad_1591,No,No,No,1,1
+joint,vqarad,vqarad_1593,No,No,No,1,1
+joint,vqarad,vqarad_1606,yes,No,No,0,0
+joint,vqarad,vqarad_1615,No,No,No,1,1
+joint,vqarad,vqarad_1628,Yes,Yes,Yes,1,1
+joint,vqarad,vqarad_1632,Yes,Yes,Yes,1,1
+joint,vqarad,vqarad_1641,No,No,No,1,1
+joint,vqarad,vqarad_1677,No,No,No,1,1
+joint,vqarad,vqarad_1690,Yes,No,No,0,0
+joint,vqarad,vqarad_1714,Yes,Yes,Yes,1,1
+joint,vqarad,vqarad_1717,no,No,No,1,1
+joint,vqarad,vqarad_1722,No,No,No,1,1
+joint,vqarad,vqarad_1724,Right side,Right,Right,0,0
+joint,vqarad,vqarad_1729,No,No,No,1,1
+joint,vqarad,vqarad_1747,Both,both sides,both sides,0,0
+joint,vqarad,vqarad_1748,Bilateral,bilateral,bilateral,1,1
+joint,vqarad,vqarad_1873,yes,No,No,0,0
+joint,vqarad,vqarad_1874,Hyperinflation,Hyperinflation,Hyperinflation,1,1
+joint,vqarad,vqarad_1875,Yes,Yes,Yes,1,1
+joint,vqarad,vqarad_1876,Yes,Yes,Yes,1,1
+joint,vqarad,vqarad_1947,No,No,No,1,1
+joint,vqarad,vqarad_1948,No,No,No,1,1
+joint,vqarad,vqarad_1997,No,No,No,1,1
+joint,vqarad,vqarad_1998,No,No,No,1,1
+xraydar,chexbench,chexbench_rad_restruct_0123,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0124,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0125,A,B. yes,A. no,0,1
+xraydar,chexbench,chexbench_rad_restruct_0126,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0127,A,B. yes,B. yes,0,0
+xraydar,chexbench,chexbench_rad_restruct_0128,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0129,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0130,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0131,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0132,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0133,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0134,A,B. yes,B,0,0
+xraydar,chexbench,chexbench_rad_restruct_0135,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0136,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0137,B,B. no,B,1,1
+xraydar,chexbench,chexbench_rad_restruct_0138,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0139,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0140,B,B. yes,A. no,1,0
+xraydar,chexbench,chexbench_rad_restruct_0141,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0142,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0143,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0144,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0145,A,B. no,B. no,0,0
+xraydar,chexbench,chexbench_rad_restruct_0146,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0147,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0148,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0149,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0150,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0151,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0152,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0153,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0154,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0155,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0156,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0157,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0158,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0159,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0160,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0161,A,B. no,B. no,0,0
+xraydar,chexbench,chexbench_rad_restruct_0162,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0163,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0164,A,B. yes,B. yes,0,0
+xraydar,chexbench,chexbench_rad_restruct_0165,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0166,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0167,B,B,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0168,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0169,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0170,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0171,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0172,B,A. no,B. yes,0,1
+xraydar,chexbench,chexbench_rad_restruct_0173,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0174,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0175,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0176,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0177,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0178,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0179,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0180,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0181,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0182,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0183,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0184,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0185,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0186,A,B. yes,B. yes,0,0
+xraydar,chexbench,chexbench_rad_restruct_0187,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0188,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0189,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0190,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0191,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_rad_restruct_0192,A,B. no,B. no,0,0
+xraydar,chexbench,chexbench_rad_restruct_0193,B,A. no,A. no,0,0
+xraydar,chexbench,chexbench_rad_restruct_0194,A,A,A. yes,1,1
+xraydar,chexbench,chexbench_rad_restruct_0195,A,B. no,B. no,0,0
+xraydar,chexbench,chexbench_rad_restruct_0196,A,A,A. yes,1,1
+xraydar,chexbench,chexbench_rad_restruct_0197,B,A. no,A. no,0,0
+xraydar,chexbench,chexbench_rad_restruct_0198,A,A. yes,A. yes,1,1
+xraydar,chexbench,chexbench_rad_restruct_0199,A,A. yes,A. yes,1,1
+xraydar,chexbench,chexbench_rad_restruct_0200,B,A. no,A. no,0,0
+xraydar,chexbench,chexbench_rad_restruct_0201,A,A,A. yes,1,1
+xraydar,chexbench,chexbench_rad_restruct_0202,B,A. no,B. yes,0,1
+xraydar,chexbench,chexbench_rad_restruct_0203,B,B. yes,B. yes,1,1
+xraydar,chexbench,chexbench_rad_restruct_0204,A,A. yes,A. yes,1,1
+xraydar,chexbench,chexbench_rad_restruct_0205,A,B. no,B. no,0,0
+xraydar,chexbench,chexbench_rad_restruct_0206,B,A. no,A. no,0,0
+xraydar,chexbench,chexbench_rad_restruct_0207,B,A. no,A. no,0,0
+xraydar,chexbench,chexbench_rad_restruct_0208,A,B. no,A. yes,0,1
+xraydar,chexbench,chexbench_rad_restruct_0209,A,B. no,B. no,0,0
+xraydar,chexbench,chexbench_rad_restruct_0210,B,A. no,B,0,1
+xraydar,chexbench,chexbench_rad_restruct_0211,A,B. no,B. no,0,0
+xraydar,chexbench,chexbench_rad_restruct_0212,B,A. no,A. no,0,0
+xraydar,chexbench,chexbench_rad_restruct_0213,B,A. no,A. no,0,0
+xraydar,chexbench,chexbench_rad_restruct_0214,B,B. yes,B. yes,1,1
+xraydar,chexbench,chexbench_rad_restruct_0215,B,B. yes,B. yes,1,1
+xraydar,chexbench,chexbench_rad_restruct_0216,B,A,A. no,0,0
+xraydar,chexbench,chexbench_rad_restruct_0217,A,B. no,B. no,0,0
+xraydar,chexbench,chexbench_rad_restruct_0218,B,A. no,B. yes,0,1
+xraydar,chexbench,chexbench_rad_restruct_0219,A,A. yes,A. yes,1,1
+xraydar,chexbench,chexbench_rad_restruct_0220,A,B,A. yes,0,1
+xraydar,chexbench,chexbench_rad_restruct_0221,B,A. no,A,0,0
+xraydar,chexbench,chexbench_rad_restruct_0222,B,A. no,B. yes,0,1
+xraydar,chexbench,chexbench_rad_restruct_0223,B,A. no,B,0,1
+xraydar,chexbench,chexbench_rad_restruct_0224,A,A. yes,A. yes,1,1
+xraydar,chexbench,chexbench_rad_restruct_0225,B,B. yes,B. yes,1,1
+xraydar,chexbench,chexbench_rad_restruct_0226,A,B. no,B. no,0,0
+xraydar,chexbench,chexbench_rad_restruct_0227,A,A. yes,A. yes,1,1
+xraydar,chexbench,chexbench_rad_restruct_0228,A,B. no,B. no,0,0
+xraydar,chexbench,chexbench_rad_restruct_0229,B,A. no,A. no,0,0
+xraydar,chexbench,chexbench_rad_restruct_0230,A,B. no,B. no,0,0
+xraydar,chexbench,chexbench_rad_restruct_0231,A,A,B,1,0
+xraydar,chexbench,chexbench_rad_restruct_0232,A,B,B. no,0,0
+xraydar,chexbench,chexbench_rad_restruct_0233,B,A. no,A. no,0,0
+xraydar,chexbench,chexbench_rad_restruct_0234,A,B. no,B. no,0,0
+xraydar,chexbench,chexbench_rad_restruct_0235,B,B. yes,B. yes,1,1
+xraydar,chexbench,chexbench_rad_restruct_0236,B,A. no,A. no,0,0
+xraydar,chexbench,chexbench_rad_restruct_0237,A,B. no,B. no,0,0
+xraydar,chexbench,chexbench_slake_0000,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_slake_0001,B,A. no,A. no,0,0
+xraydar,chexbench,chexbench_slake_0002,A,A. yes,A,1,1
+xraydar,chexbench,chexbench_slake_0003,B,B,B. yes,1,1
+xraydar,chexbench,chexbench_slake_0004,B,B. yes,B. yes,1,1
+xraydar,chexbench,chexbench_slake_0005,B,B. yes,B. yes,1,1
+xraydar,chexbench,chexbench_slake_0006,A,A,A,1,1
+xraydar,chexbench,chexbench_slake_0007,B,B. yes,B. yes,1,1
+xraydar,chexbench,chexbench_slake_0008,A,A. yes,A. yes,1,1
+xraydar,chexbench,chexbench_slake_0009,B,B,B,1,1
+xraydar,chexbench,chexbench_slake_0010,B,B,B,1,1
+xraydar,chexbench,chexbench_slake_0011,B,A. no,B. yes,0,1
+xraydar,chexbench,chexbench_slake_0012,A,B. no,A. yes,0,1
+xraydar,chexbench,chexbench_slake_0013,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_slake_0014,B,B,B,1,1
+xraydar,chexbench,chexbench_slake_0015,A,B. no,B. no,0,0
+xraydar,chexbench,chexbench_slake_0016,A,A,A. yes,1,1
+xraydar,chexbench,chexbench_slake_0017,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_slake_0018,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_slake_0019,B,B,B. yes,1,1
+xraydar,chexbench,chexbench_slake_0020,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_slake_0021,A,A. yes,A. yes,1,1
+xraydar,chexbench,chexbench_slake_0022,A,B. no,B. no,0,0
+xraydar,chexbench,chexbench_slake_0023,B,B,B. yes,1,1
+xraydar,chexbench,chexbench_slake_0024,A,A,A,1,1
+xraydar,chexbench,chexbench_slake_0025,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_slake_0026,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_slake_0027,A,A,A. yes,1,1
+xraydar,chexbench,chexbench_slake_0028,A,A,A,1,1
+xraydar,chexbench,chexbench_slake_0029,B,B. no,A. yes,1,0
+xraydar,chexbench,chexbench_slake_0030,A,A. yes,A. yes,1,1
+xraydar,chexbench,chexbench_slake_0031,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_slake_0032,B,B. yes,B. yes,1,1
+xraydar,chexbench,chexbench_slake_0033,B,B,B,1,1
+xraydar,chexbench,chexbench_slake_0034,B,B. yes,B,1,1
+xraydar,chexbench,chexbench_slake_0035,A,A,A. no,1,1
+xraydar,chexbench,chexbench_slake_0036,B,B. yes,B. yes,1,1
+xraydar,chexbench,chexbench_slake_0037,B,B,B,1,1
+xraydar,chexbench,chexbench_slake_0038,B,B. yes,B. yes,1,1
+xraydar,chexbench,chexbench_slake_0039,B,B,B. no,1,1
+xraydar,chexbench,chexbench_slake_0040,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_slake_0041,A,A. yes,A. yes,1,1
+xraydar,chexbench,chexbench_slake_0042,B,A,A. no,0,0
+xraydar,chexbench,chexbench_slake_0043,B,B. yes,B. yes,1,1
+xraydar,chexbench,chexbench_slake_0044,A,B,A. no,0,1
+xraydar,chexbench,chexbench_slake_0045,B,B. yes,B. yes,1,1
+xraydar,chexbench,chexbench_slake_0046,A,A,A,1,1
+xraydar,chexbench,chexbench_slake_0047,A,A,A,1,1
+xraydar,chexbench,chexbench_slake_0048,A,A,A. no,1,1
+xraydar,chexbench,chexbench_slake_0049,B,B,B,1,1
+xraydar,chexbench,chexbench_slake_0050,A,B,B,0,0
+xraydar,chexbench,chexbench_slake_0051,B,B,B. yes,1,1
+xraydar,chexbench,chexbench_slake_0052,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_slake_0053,B,B. yes,B. yes,1,1
+xraydar,chexbench,chexbench_slake_0054,A,A. yes,A. yes,1,1
+xraydar,chexbench,chexbench_slake_0055,B,B. yes,B. yes,1,1
+xraydar,chexbench,chexbench_slake_0056,B,B. yes,B,1,1
+xraydar,chexbench,chexbench_slake_0057,B,B. yes,B. yes,1,1
+xraydar,chexbench,chexbench_slake_0058,B,B,B. no,1,1
+xraydar,chexbench,chexbench_slake_0059,B,B. yes,B. yes,1,1
+xraydar,chexbench,chexbench_slake_0060,B,A. no,B. yes,0,1
+xraydar,chexbench,chexbench_slake_0061,B,B,B,1,1
+xraydar,chexbench,chexbench_slake_0062,A,A. yes,A. yes,1,1
+xraydar,chexbench,chexbench_slake_0063,B,B,B,1,1
+xraydar,chexbench,chexbench_slake_0064,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_slake_0065,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_slake_0066,B,B. yes,B. yes,1,1
+xraydar,chexbench,chexbench_slake_0067,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_slake_0068,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_slake_0069,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_slake_0070,B,B,B. yes,1,1
+xraydar,chexbench,chexbench_slake_0071,B,B. yes,B. yes,1,1
+xraydar,chexbench,chexbench_slake_0072,B,B,B,1,1
+xraydar,chexbench,chexbench_slake_0073,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_slake_0074,A,A,A,1,1
+xraydar,chexbench,chexbench_slake_0075,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_slake_0076,A,A. yes,A. yes,1,1
+xraydar,chexbench,chexbench_slake_0077,B,B,B,1,1
+xraydar,chexbench,chexbench_slake_0078,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_slake_0079,B,B. yes,B. yes,1,1
+xraydar,chexbench,chexbench_slake_0080,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_slake_0081,B,B. yes,B. yes,1,1
+xraydar,chexbench,chexbench_slake_0082,B,B. yes,B. yes,1,1
+xraydar,chexbench,chexbench_slake_0083,A,A. yes,A,1,1
+xraydar,chexbench,chexbench_slake_0084,A,A,A. no,1,1
+xraydar,chexbench,chexbench_slake_0085,B,B,B. yes,1,1
+xraydar,chexbench,chexbench_slake_0086,B,B,B. yes,1,1
+xraydar,chexbench,chexbench_slake_0087,A,A. yes,A. yes,1,1
+xraydar,chexbench,chexbench_slake_0088,B,B,B,1,1
+xraydar,chexbench,chexbench_slake_0089,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_slake_0090,A,A. yes,A. yes,1,1
+xraydar,chexbench,chexbench_slake_0091,A,A,A,1,1
+xraydar,chexbench,chexbench_slake_0092,B,B,B,1,1
+xraydar,chexbench,chexbench_slake_0093,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_slake_0094,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_slake_0095,B,B. no,B,1,1
+xraydar,chexbench,chexbench_slake_0096,B,B. no,B. no,1,1
+xraydar,chexbench,chexbench_slake_0097,A,B. no,B. no,0,0
+xraydar,chexbench,chexbench_slake_0098,A,A. yes,A,1,1
+xraydar,chexbench,chexbench_slake_0099,B,B,B,1,1
+xraydar,chexbench,chexbench_slake_0100,A,A. yes,A. yes,1,1
+xraydar,chexbench,chexbench_slake_0101,A,A,A. no,1,1
+xraydar,chexbench,chexbench_slake_0102,B,B. yes,B. yes,1,1
+xraydar,chexbench,chexbench_slake_0103,A,A. yes,A. yes,1,1
+xraydar,chexbench,chexbench_slake_0104,A,A,A,1,1
+xraydar,chexbench,chexbench_slake_0105,A,A,A,1,1
+xraydar,chexbench,chexbench_slake_0106,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_slake_0107,A,A,A. no,1,1
+xraydar,chexbench,chexbench_slake_0108,B,B,B,1,1
+xraydar,chexbench,chexbench_slake_0109,B,B. yes,B. yes,1,1
+xraydar,chexbench,chexbench_slake_0110,A,A,A. yes,1,1
+xraydar,chexbench,chexbench_slake_0111,A,A. yes,A. yes,1,1
+xraydar,chexbench,chexbench_slake_0112,A,A,A,1,1
+xraydar,chexbench,chexbench_slake_0113,B,B,B,1,1
+xraydar,chexbench,chexbench_slake_0114,A,A. no,A. no,1,1
+xraydar,chexbench,chexbench_slake_0115,B,B. yes,B. yes,1,1
+xraydar,chexbench,chexbench_slake_0116,A,A,A. yes,1,1
+xraydar,chexbench,chexbench_slake_0117,A,A,A. yes,1,1
+xraydar,chexbench,chexbench_slake_0118,B,B,B. yes,1,1
+xraydar,chexbench,chexbench_slake_0119,A,A,A,1,1
+xraydar,chexbench,chexbench_slake_0120,A,A,A. yes,1,1
+xraydar,chexbench,chexbench_slake_0121,B,B. yes,B. yes,1,1
+xraydar,chexbench,chexbench_slake_0122,B,B,B. no,1,1
+xraydar,chexbench,chexbench_openi_0000,B,A. elevated right diaphragm,B,0,1
+xraydar,chexbench,chexbench_openi_0001,B,B. surgical instruments in the left lung,A. surgical instruments in the right lung,1,0
+xraydar,chexbench,chexbench_openi_0002,B,B. right base pulmonary atelectasis,B. right base pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0003,B,A. elevated right diaphragm,A. elevated right diaphragm,0,0
+xraydar,chexbench,chexbench_openi_0004,B,B. left base pulmonary atelectasis,A. right base pulmonary atelectasis,1,0
+xraydar,chexbench,chexbench_openi_0005,A,A,A. surgical instruments in the left lung,1,1
+xraydar,chexbench,chexbench_openi_0006,B,B. elevated left diaphragm,A. elevated right diaphragm,1,0
+xraydar,chexbench,chexbench_openi_0007,A,A. right pleural effusion,A. right pleural effusion,1,1
+xraydar,chexbench,chexbench_openi_0008,B,B. right lung opacity,A. left lung opacity,1,0
+xraydar,chexbench,chexbench_openi_0009,A,A. surgical instruments in the right lung,A. surgical instruments in the right lung,1,1
+xraydar,chexbench,chexbench_openi_0010,B,B. left lung opacity,A. right lung opacity,1,0
+xraydar,chexbench,chexbench_openi_0011,A,B. large left pleural effusion,B,0,0
+xraydar,chexbench,chexbench_openi_0012,B,A. small left pleural effusion,B. small right pleural effusion,0,1
+xraydar,chexbench,chexbench_openi_0013,A,A. elevated right diaphragm,A. elevated right diaphragm,1,1
+xraydar,chexbench,chexbench_openi_0014,A,A. elevated right diaphragm,A. elevated right diaphragm,1,1
+xraydar,chexbench,chexbench_openi_0015,B,A. right base pulmonary atelectasis,A. right base pulmonary atelectasis,0,0
+xraydar,chexbench,chexbench_openi_0016,A,A. elevated right diaphragm,A. elevated right diaphragm,1,1
+xraydar,chexbench,chexbench_openi_0017,A,A. surgical instruments in the right lung,A. surgical instruments in the right lung,1,1
+xraydar,chexbench,chexbench_openi_0018,B,A. right indwelling catheter,A. right indwelling catheter,0,0
+xraydar,chexbench,chexbench_openi_0019,A,A. left lung opacity,A. left lung opacity,1,1
+xraydar,chexbench,chexbench_openi_0020,B,A. right indwelling catheter,B. left indwelling catheter,0,1
+xraydar,chexbench,chexbench_openi_0021,B,B. small right pleural effusion,B. small right pleural effusion,1,1
+xraydar,chexbench,chexbench_openi_0022,A,A. right indwelling catheter,A. right indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0023,A,A. left base pulmonary atelectasis,A,1,1
+xraydar,chexbench,chexbench_openi_0024,A,B. right indwelling catheter,B. right indwelling catheter,0,0
+xraydar,chexbench,chexbench_openi_0025,B,B,B. left indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0026,A,B. right base pulmonary atelectasis,B. right base pulmonary atelectasis,0,0
+xraydar,chexbench,chexbench_openi_0027,A,B. right pleural effusion,B. right pleural effusion,0,0
+xraydar,chexbench,chexbench_openi_0028,B,B. right indwelling catheter,A. left indwelling catheter,1,0
+xraydar,chexbench,chexbench_openi_0029,B,B. right rib deformity,B. right rib deformity,1,1
+xraydar,chexbench,chexbench_openi_0030,A,B. hyperdistention of the right lung,B. hyperdistention of the right lung,0,0
+xraydar,chexbench,chexbench_openi_0031,A,A,A. mild left lung pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0032,B,B,A,1,0
+xraydar,chexbench,chexbench_openi_0033,B,A. elevated right diaphragm,A. elevated right diaphragm,0,0
+xraydar,chexbench,chexbench_openi_0034,B,B. left base pulmonary atelectasis,A. right base pulmonary atelectasis,1,0
+xraydar,chexbench,chexbench_openi_0035,A,A. elevated right diaphragm,A. elevated right diaphragm,1,1
+xraydar,chexbench,chexbench_openi_0036,A,A. right indwelling catheter,A. right indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0037,A,A,A,1,1
+xraydar,chexbench,chexbench_openi_0038,B,A. left indwelling catheter,B. right indwelling catheter,0,1
+xraydar,chexbench,chexbench_openi_0039,A,A. right indwelling catheter,A. right indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0040,A,A. left lower lobe pulmonary atelectasis,A. left lower lobe pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0041,A,A. left lower lobe pulmonary atelectasis,A. left lower lobe pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0042,B,A. left base pulmonary atelectasis,B. right base pulmonary atelectasis,0,1
+xraydar,chexbench,chexbench_openi_0043,A,A. small left pleural effusion,B,1,0
+xraydar,chexbench,chexbench_openi_0044,A,A. small left pleural effusion,A. small left pleural effusion,1,1
+xraydar,chexbench,chexbench_openi_0045,A,A. right base pulmonary atelectasis,A. right base pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0046,B,B. right indwelling catheter,B. right indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0047,B,B. right indwelling catheter,B. right indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0048,B,A. hyperdistention of the left lung,B. hyperdistention of the right lung,0,1
+xraydar,chexbench,chexbench_openi_0049,A,A. elevated right diaphragm,A. elevated right diaphragm,1,1
+xraydar,chexbench,chexbench_openi_0050,A,A. right indwelling catheter,A. right indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0051,A,A. right base pulmonary atelectasis,A. right base pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0052,B,B. right indwelling catheter,B. right indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0053,B,A. left base pulmonary atelectasis,A. left base pulmonary atelectasis,0,0
+xraydar,chexbench,chexbench_openi_0054,A,A. left base pulmonary atelectasis,B. right base pulmonary atelectasis,1,0
+xraydar,chexbench,chexbench_openi_0055,B,A. right upper lobe pulmonary atelectasis,A. right upper lobe pulmonary atelectasis,0,0
+xraydar,chexbench,chexbench_openi_0056,A,A. left upper lobe pulmonary atelectasis,A. left upper lobe pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0057,A,A. right indwelling catheter,A. right indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0058,B,B. right lower lobe pulmonary atelectasis,B. right lower lobe pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0059,B,A,B. right indwelling catheter,0,1
+xraydar,chexbench,chexbench_openi_0060,A,B. right indwelling catheter,B. right indwelling catheter,0,0
+xraydar,chexbench,chexbench_openi_0061,A,B,A. right indwelling catheter,0,1
+xraydar,chexbench,chexbench_openi_0062,B,A. left base pulmonary atelectasis,A,0,0
+xraydar,chexbench,chexbench_openi_0063,A,A. right upper lobe pulmonary atelectasis,A. right upper lobe pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0064,A,A. right base pulmonary atelectasis,A. right base pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0065,A,B,A. pulmonary atelectasis in the right lung,0,1
+xraydar,chexbench,chexbench_openi_0066,A,A. right indwelling catheter,A. right indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0067,B,A. right base pulmonary atelectasis,B. left base pulmonary atelectasis,0,1
+xraydar,chexbench,chexbench_openi_0068,A,B. right base pulmonary atelectasis,A. left base pulmonary atelectasis,0,1
+xraydar,chexbench,chexbench_openi_0069,B,A. left clavicle deformity,B. right clavicle deformity,0,1
+xraydar,chexbench,chexbench_openi_0070,A,A. left upper lobe pulmonary atelectasis,B. right upper lobe pulmonary atelectasis,1,0
+xraydar,chexbench,chexbench_openi_0071,A,A. pulmonary atelectasis in the right lung,A. pulmonary atelectasis in the right lung,1,1
+xraydar,chexbench,chexbench_openi_0072,B,B. elevated left diaphragm,A. elevated right diaphragm,1,0
+xraydar,chexbench,chexbench_openi_0073,B,B. left lower lobe pulmonary atelectasis,A. right lower lobe pulmonary atelectasis,1,0
+xraydar,chexbench,chexbench_openi_0074,B,B,B. right indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0075,A,A. left indwelling catheter,A. left indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0076,A,A. left upper lobe pulmonary atelectasis,A. left upper lobe pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0077,B,A. right indwelling catheter,A. right indwelling catheter,0,0
+xraydar,chexbench,chexbench_openi_0078,B,B. surgical instruments in the right abdomen,B. surgical instruments in the right abdomen,1,1
+xraydar,chexbench,chexbench_openi_0079,B,A. surgical instruments in the left breast,A. surgical instruments in the left breast,0,0
+xraydar,chexbench,chexbench_openi_0080,B,B. right pleural effusion,A. left pleural effusion,1,0
+xraydar,chexbench,chexbench_openi_0081,A,A. left indwelling catheter,B. right indwelling catheter,1,0
+xraydar,chexbench,chexbench_openi_0082,A,A. elevated right diaphragm,A. elevated right diaphragm,1,1
+xraydar,chexbench,chexbench_openi_0083,A,B,A. left indwelling catheter,0,1
+xraydar,chexbench,chexbench_openi_0084,B,A. left rib deformity,A. left rib deformity,0,0
+xraydar,chexbench,chexbench_openi_0085,A,A,A,1,1
+xraydar,chexbench,chexbench_openi_0086,B,A,A. left thoracic vertebrae scoliosis,0,0
+xraydar,chexbench,chexbench_openi_0087,B,A,B. right indwelling catheter,0,1
+xraydar,chexbench,chexbench_openi_0088,A,A. right indwelling catheter,A. right indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0089,A,B. left rib deformity,A. right rib deformity,0,1
+xraydar,chexbench,chexbench_openi_0090,A,B. left indwelling catheter,B. left indwelling catheter,0,0
+xraydar,chexbench,chexbench_openi_0091,B,A. surgical instruments in the left lung,B,0,1
+xraydar,chexbench,chexbench_openi_0092,A,B,B,0,0
+xraydar,chexbench,chexbench_openi_0093,A,A. left base pulmonary atelectasis,A. left base pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0094,A,A. elevated right diaphragm,A. elevated right diaphragm,1,1
+xraydar,chexbench,chexbench_openi_0095,B,A. right lung opacity,B. left lung opacity,0,1
+xraydar,chexbench,chexbench_openi_0096,A,B. right upper lobe pulmonary atelectasis,B. right upper lobe pulmonary atelectasis,0,0
+xraydar,chexbench,chexbench_openi_0097,B,A. mild left lung pulmonary atelectasis,A. mild left lung pulmonary atelectasis,0,0
+xraydar,chexbench,chexbench_openi_0098,B,B. elevated left diaphragm,A. elevated right diaphragm,1,0
+xraydar,chexbench,chexbench_openi_0099,A,A,A. left indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0100,B,A. left lower lobe pulmonary atelectasis,B. right lower lobe pulmonary atelectasis,0,1
+xraydar,chexbench,chexbench_openi_0101,A,A. elevated right diaphragm,A. elevated right diaphragm,1,1
+xraydar,chexbench,chexbench_openi_0102,A,A. surgical instruments in the left breast,A. surgical instruments in the left breast,1,1
+xraydar,chexbench,chexbench_openi_0103,A,A. elevated right diaphragm,A. elevated right diaphragm,1,1
+xraydar,chexbench,chexbench_openi_0104,B,A. left lung opacity,B. right lung opacity,0,1
+xraydar,chexbench,chexbench_openi_0105,B,A,A,0,0
+xraydar,chexbench,chexbench_openi_0106,B,B,B. right indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0107,A,A,A,1,1
+xraydar,chexbench,chexbench_openi_0108,A,A. left clavicle deformity,A. left clavicle deformity,1,1
+xraydar,chexbench,chexbench_openi_0109,A,B,B. small right pleural effusion,0,0
+xraydar,chexbench,chexbench_openi_0110,B,A. elevated right diaphragm,A. elevated right diaphragm,0,0
+xraydar,chexbench,chexbench_openi_0111,A,A. left base pulmonary atelectasis,A. left base pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0112,A,A. left lower lobe pulmonary atelectasis,A. left lower lobe pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0113,B,B. elevated right diaphragm,B. elevated right diaphragm,1,1
+xraydar,chexbench,chexbench_openi_0114,A,A. elevated right diaphragm,A. elevated right diaphragm,1,1
+xraydar,chexbench,chexbench_openi_0115,B,B. right indwelling catheter,B,1,1
+xraydar,chexbench,chexbench_openi_0116,A,A. right rib deformity,A. right rib deformity,1,1
+xraydar,chexbench,chexbench_openi_0117,A,A. left base pulmonary atelectasis,A. left base pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0118,A,A,A. elevated right diaphragm,1,1
+xraydar,chexbench,chexbench_openi_0119,B,A. left humerus deformity,B. right humerus deformity,0,1
+xraydar,chexbench,chexbench_openi_0120,A,A. small left pleural effusion,B,1,0
+xraydar,chexbench,chexbench_openi_0121,A,A. elevated right diaphragm,A. elevated right diaphragm,1,1
+xraydar,chexbench,chexbench_openi_0122,A,A. right base pulmonary atelectasis,A. right base pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0123,A,A. surgical instruments in the right abdomen,A. surgical instruments in the right abdomen,1,1
+xraydar,chexbench,chexbench_openi_0124,B,B. left indwelling catheter,B. left indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0125,A,A. right indwelling catheter,A. right indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0126,B,B. left indwelling catheter,B. left indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0127,B,A. right indwelling catheter,A. right indwelling catheter,0,0
+xraydar,chexbench,chexbench_openi_0128,B,B. left base pulmonary atelectasis,A. right base pulmonary atelectasis,1,0
+xraydar,chexbench,chexbench_openi_0129,B,A. left lower lobe pulmonary atelectasis,A. left lower lobe pulmonary atelectasis,0,0
+xraydar,chexbench,chexbench_openi_0130,B,B. elevated right diaphragm,B. elevated right diaphragm,1,1
+xraydar,chexbench,chexbench_openi_0131,A,A. surgical instruments in the right abdomen,A,1,1
+xraydar,chexbench,chexbench_openi_0132,B,A. right clavicle deformity,A. right clavicle deformity,0,0
+xraydar,chexbench,chexbench_openi_0133,A,B. right base pulmonary atelectasis,A. left base pulmonary atelectasis,0,1
+xraydar,chexbench,chexbench_openi_0134,A,A. right indwelling catheter,A. right indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0135,A,A. right lower lobe pulmonary atelectasis,A. right lower lobe pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0136,B,B. right indwelling catheter,B. right indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0137,A,A,B,1,0
+xraydar,chexbench,chexbench_openi_0138,B,B. right indwelling catheter,B. right indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0139,B,B. elevated left diaphragm,B. elevated left diaphragm,1,1
+xraydar,chexbench,chexbench_openi_0140,B,A. right upper lobe pulmonary atelectasis,A. right upper lobe pulmonary atelectasis,0,0
+xraydar,chexbench,chexbench_openi_0141,B,B. elevated left diaphragm,B. elevated left diaphragm,1,1
+xraydar,chexbench,chexbench_openi_0142,B,B. right base pulmonary atelectasis,A,1,0
+xraydar,chexbench,chexbench_openi_0143,A,A. right thoracic vertebrae scoliosis,A. right thoracic vertebrae scoliosis,1,1
+xraydar,chexbench,chexbench_openi_0144,A,A. left base pulmonary atelectasis,A. left base pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0145,B,A,A,0,0
+xraydar,chexbench,chexbench_openi_0146,A,A. right pleural effusion,A. right pleural effusion,1,1
+xraydar,chexbench,chexbench_openi_0147,A,A. right indwelling catheter,A. right indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0148,B,B. surgical instruments in the left abdomen,B,1,1
+xraydar,chexbench,chexbench_openi_0149,B,B. left pleural effusion,A. right pleural effusion,1,0
+xraydar,chexbench,chexbench_openi_0150,A,A. surgical instruments in the right abdomen,A,1,1
+xraydar,chexbench,chexbench_openi_0151,B,A. right base pulmonary atelectasis,B,0,1
+xraydar,chexbench,chexbench_openi_0152,B,B. surgical instruments in the right abdomen,B. surgical instruments in the right abdomen,1,1
+xraydar,chexbench,chexbench_openi_0153,A,A. left base pulmonary atelectasis,A. left base pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0154,A,A,A,1,1
+xraydar,chexbench,chexbench_openi_0155,B,A. small left pleural effusion,B. small right pleural effusion,0,1
+xraydar,chexbench,chexbench_openi_0156,B,A. elevated right diaphragm,A. elevated right diaphragm,0,0
+xraydar,chexbench,chexbench_openi_0157,B,A. small right pleural effusion,A. small right pleural effusion,0,0
+xraydar,chexbench,chexbench_openi_0158,A,A. large right pleural effusion,A. large right pleural effusion,1,1
+xraydar,chexbench,chexbench_openi_0159,A,B. small right pleural effusion,B. small right pleural effusion,0,0
+xraydar,chexbench,chexbench_openi_0160,A,A. left base pulmonary atelectasis,B. right base pulmonary atelectasis,1,0
+xraydar,chexbench,chexbench_openi_0161,B,B. left base pulmonary atelectasis,A. right base pulmonary atelectasis,1,0
+xraydar,chexbench,chexbench_openi_0162,B,A. left lung opacity,B. right lung opacity,0,1
+xraydar,chexbench,chexbench_openi_0163,A,B. elevated right diaphragm,A. elevated left diaphragm,0,1
+xraydar,chexbench,chexbench_openi_0164,B,B. elevated left diaphragm,B. elevated left diaphragm,1,1
+xraydar,chexbench,chexbench_openi_0165,A,A. left base pulmonary atelectasis,A. left base pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0166,A,A,A. left base pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0167,B,A. left abdominal calcinosis,B. right abdominal calcinosis,0,1
+xraydar,chexbench,chexbench_openi_0168,B,A. left indwelling catheter,B. right indwelling catheter,0,1
+xraydar,chexbench,chexbench_openi_0169,A,B,B. left pleural effusion,0,0
+xraydar,chexbench,chexbench_openi_0170,A,A,B. elevated right diaphragm,1,0
+xraydar,chexbench,chexbench_openi_0171,B,B. moderate left pleural effusion,B. moderate left pleural effusion,1,1
+xraydar,chexbench,chexbench_openi_0172,A,A. left base pulmonary atelectasis,A. left base pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0173,B,B,A,1,0
+xraydar,chexbench,chexbench_openi_0174,B,B. pulmonary atelectasis in the left lung,B. pulmonary atelectasis in the left lung,1,1
+xraydar,chexbench,chexbench_openi_0175,A,B,A,0,1
+xraydar,chexbench,chexbench_openi_0176,B,A,B. right indwelling catheter,0,1
+xraydar,chexbench,chexbench_openi_0177,B,B. right lower lobe pulmonary atelectasis,A. left lower lobe pulmonary atelectasis,1,0
+xraydar,chexbench,chexbench_openi_0178,B,B. right upper lobe pulmonary atelectasis,A. left upper lobe pulmonary atelectasis,1,0
+xraydar,chexbench,chexbench_openi_0179,B,B. small right pleural effusion,A. small left pleural effusion,1,0
+xraydar,chexbench,chexbench_openi_0180,B,A. right rib deformity,A. right rib deformity,0,0
+xraydar,chexbench,chexbench_openi_0181,B,B. surgical instruments in the right abdomen,B. surgical instruments in the right abdomen,1,1
+xraydar,chexbench,chexbench_openi_0182,A,B. elevated right diaphragm,B. elevated right diaphragm,0,0
+xraydar,chexbench,chexbench_openi_0183,A,A. left base pulmonary atelectasis,B. right base pulmonary atelectasis,1,0
+xraydar,chexbench,chexbench_openi_0184,B,B. elevated right diaphragm,B. elevated right diaphragm,1,1
+xraydar,chexbench,chexbench_openi_0185,B,B,B. surgical instruments in the left breast,1,1
+xraydar,chexbench,chexbench_openi_0186,B,A. elevated left diaphragm,A. elevated left diaphragm,0,0
+xraydar,chexbench,chexbench_openi_0187,A,B. left pleural effusion,A. right pleural effusion,0,1
+xraydar,chexbench,chexbench_openi_0188,B,A. right base pulmonary atelectasis,A. right base pulmonary atelectasis,0,0
+xraydar,chexbench,chexbench_openi_0189,B,B. right indwelling catheter,B. right indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0190,B,B. elevated right diaphragm,B. elevated right diaphragm,1,1
+xraydar,chexbench,chexbench_openi_0191,A,A. right lower lobe pulmonary atelectasis,A. right lower lobe pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0192,A,A. left base pulmonary atelectasis,A. left base pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0193,B,A. elevated right diaphragm,A. elevated right diaphragm,0,0
+xraydar,chexbench,chexbench_openi_0194,B,,A. right base pulmonary atelectasis,0,0
+xraydar,chexbench,chexbench_openi_0195,A,A. right indwelling catheter,A. right indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0196,B,B,B. elevated right diaphragm,1,1
+xraydar,chexbench,chexbench_openi_0197,A,A. right indwelling catheter,A. right indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0198,A,B. right indwelling catheter,B. right indwelling catheter,0,0
+xraydar,chexbench,chexbench_openi_0199,A,B. right indwelling catheter,B. right indwelling catheter,0,0
+xraydar,chexbench,chexbench_openi_0200,B,A. surgical instruments in the left abdomen,A. surgical instruments in the left abdomen,0,0
+xraydar,chexbench,chexbench_openi_0201,A,B. small left pleural effusion,A. small right pleural effusion,0,1
+xraydar,chexbench,chexbench_openi_0202,B,B. large left pleural effusion,B. large left pleural effusion,1,1
+xraydar,chexbench,chexbench_openi_0203,A,A. right thoracic vertebrae scoliosis,A. right thoracic vertebrae scoliosis,1,1
+xraydar,chexbench,chexbench_openi_0204,A,A,B. left indwelling catheter,1,0
+xraydar,chexbench,chexbench_openi_0205,B,A. surgical instruments in the left abdomen,A. surgical instruments in the left abdomen,0,0
+xraydar,chexbench,chexbench_openi_0206,A,A. left base pleural effusion,A. left base pleural effusion,1,1
+xraydar,chexbench,chexbench_openi_0207,B,B. right base pulmonary atelectasis,B. right base pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0208,A,A. small left pleural effusion,A. small left pleural effusion,1,1
+xraydar,chexbench,chexbench_openi_0209,B,B,B,1,1
+xraydar,chexbench,chexbench_openi_0210,A,A,A. moderate right pleural effusion,1,1
+xraydar,chexbench,chexbench_openi_0211,A,A. right base pulmonary atelectasis,A. right base pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0212,A,B. right indwelling catheter,B. right indwelling catheter,0,0
+xraydar,chexbench,chexbench_openi_0213,B,B. elevated right diaphragm,B. elevated right diaphragm,1,1
+xraydar,chexbench,chexbench_openi_0214,B,A,A. right thoracic vertebrae scoliosis,0,0
+xraydar,chexbench,chexbench_openi_0215,B,B. right pleural effusion,A. left pleural effusion,1,0
+xraydar,chexbench,chexbench_openi_0216,B,B. elevated right diaphragm,B. elevated right diaphragm,1,1
+xraydar,chexbench,chexbench_openi_0217,B,A. left pleural effusion,A. left pleural effusion,0,0
+xraydar,chexbench,chexbench_openi_0218,A,A. right lower lobe pulmonary atelectasis,,1,0
+xraydar,chexbench,chexbench_openi_0219,B,B. small left pleural effusion,A. small right pleural effusion,1,0
+xraydar,chexbench,chexbench_openi_0220,B,A. left thoracic vertebrae scoliosis,B. right thoracic vertebrae scoliosis,0,1
+xraydar,chexbench,chexbench_openi_0221,A,A. left indwelling catheter,A. left indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0222,A,B,A. small right pleural effusion,0,1
+xraydar,chexbench,chexbench_openi_0223,A,A. right base pulmonary atelectasis,A. right base pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0224,A,A. left base pulmonary atelectasis,A. left base pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0225,A,A. right indwelling catheter,A. right indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0226,B,B. left base pulmonary atelectasis,A. right base pulmonary atelectasis,1,0
+xraydar,chexbench,chexbench_openi_0227,B,A. right thoracic vertebrae scoliosis,A. right thoracic vertebrae scoliosis,0,0
+xraydar,chexbench,chexbench_openi_0228,B,A. left indwelling catheter,B. right indwelling catheter,0,1
+xraydar,chexbench,chexbench_openi_0229,A,A. left indwelling catheter,A. left indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0230,A,A. right indwelling catheter,A. right indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0231,A,A,A. left base pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0232,B,B,B. elevated right diaphragm,1,1
+xraydar,chexbench,chexbench_openi_0233,B,A. right pleural effusion,A. right pleural effusion,0,0
+xraydar,chexbench,chexbench_openi_0234,A,A. left abdominal calcinosis,A. left abdominal calcinosis,1,1
+xraydar,chexbench,chexbench_openi_0235,A,A. small right pleural effusion,A. small right pleural effusion,1,1
+xraydar,chexbench,chexbench_openi_0236,B,B. left base pulmonary atelectasis,A. right base pulmonary atelectasis,1,0
+xraydar,chexbench,chexbench_openi_0237,A,B. right indwelling catheter,A. left indwelling catheter,0,1
+xraydar,chexbench,chexbench_openi_0238,B,B. elevated right diaphragm,B. elevated right diaphragm,1,1
+xraydar,chexbench,chexbench_openi_0239,A,B,A,0,1
+xraydar,chexbench,chexbench_openi_0240,A,A. left pleural effusion,A. left pleural effusion,1,1
+xraydar,chexbench,chexbench_openi_0241,A,A. small right pleural effusion,A. small right pleural effusion,1,1
+xraydar,chexbench,chexbench_openi_0242,A,B. left indwelling catheter,A. right indwelling catheter,0,1
+xraydar,chexbench,chexbench_openi_0243,B,B. large left pleural effusion,B. large left pleural effusion,1,1
+xraydar,chexbench,chexbench_openi_0244,B,A. surgical instruments in the left lung,A. surgical instruments in the left lung,0,0
+xraydar,chexbench,chexbench_openi_0245,A,A. right base pulmonary atelectasis,A. right base pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0246,A,B. right indwelling catheter,B. right indwelling catheter,0,0
+xraydar,chexbench,chexbench_openi_0247,B,A. small left pleural effusion,A. small left pleural effusion,0,0
+xraydar,chexbench,chexbench_openi_0248,B,A. right lower lobe pulmonary atelectasis,A. right lower lobe pulmonary atelectasis,0,0
+xraydar,chexbench,chexbench_openi_0249,B,B. elevated right diaphragm,B. elevated right diaphragm,1,1
+xraydar,chexbench,chexbench_openi_0250,A,A. left base pulmonary atelectasis,A. left base pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0251,A,A. right-sided thoracic indwelling catheter,A. right-sided thoracic indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0252,A,A. left indwelling catheter,A. left indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0253,B,A. right base pulmonary atelectasis,B. left base pulmonary atelectasis,0,1
+xraydar,chexbench,chexbench_openi_0254,B,A. small right pleural effusion,A. small right pleural effusion,0,0
+xraydar,chexbench,chexbench_openi_0255,A,A,A. elevated right diaphragm,1,1
+xraydar,chexbench,chexbench_openi_0256,B,A. right indwelling catheter,A. right indwelling catheter,0,0
+xraydar,chexbench,chexbench_openi_0257,B,A. right indwelling catheter,A. right indwelling catheter,0,0
+xraydar,chexbench,chexbench_openi_0258,B,A,A,0,0
+xraydar,chexbench,chexbench_openi_0259,B,A,A. surgical instruments in the left abdomen,0,0
+xraydar,chexbench,chexbench_openi_0260,A,A. surgical instruments in the right abdomen,A. surgical instruments in the right abdomen,1,1
+xraydar,chexbench,chexbench_openi_0261,B,A. right lower lobe pulmonary atelectasis,A. right lower lobe pulmonary atelectasis,0,0
+xraydar,chexbench,chexbench_openi_0262,A,A. left indwelling catheter,B. right indwelling catheter,1,0
+xraydar,chexbench,chexbench_openi_0263,B,B. surgical instruments in the right lung,B. surgical instruments in the right lung,1,1
+xraydar,chexbench,chexbench_openi_0264,A,A,A. small right pleural effusion,1,1
+xraydar,chexbench,chexbench_openi_0265,A,A. right thoracic vertebrae scoliosis,A. right thoracic vertebrae scoliosis,1,1
+xraydar,chexbench,chexbench_openi_0266,B,B. surgical instruments in the right abdomen,A. surgical instruments in the left abdomen,1,0
+xraydar,chexbench,chexbench_openi_0267,B,B. surgical instruments in the right abdomen,A,1,0
+xraydar,chexbench,chexbench_openi_0268,B,B. elevated right diaphragm,A,1,0
+xraydar,chexbench,chexbench_openi_0269,B,A. right lower lobe pulmonary atelectasis,B,0,1
+xraydar,chexbench,chexbench_openi_0270,A,A,A,1,1
+xraydar,chexbench,chexbench_openi_0271,A,A. elevated left diaphragm,B. elevated right diaphragm,1,0
+xraydar,chexbench,chexbench_openi_0272,A,B,A. surgical instruments in the right abdomen,0,1
+xraydar,chexbench,chexbench_openi_0273,B,A. right lumbar vertebrae scoliosis,A. right lumbar vertebrae scoliosis,0,0
+xraydar,chexbench,chexbench_openi_0274,A,A. left base pulmonary atelectasis,A. left base pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0275,B,B. elevated right diaphragm,B,1,1
+xraydar,chexbench,chexbench_openi_0276,A,A. right indwelling catheter,A. right indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0277,B,B. left indwelling catheter,B. left indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0278,B,A. left base pulmonary atelectasis,A. left base pulmonary atelectasis,0,0
+xraydar,chexbench,chexbench_openi_0279,B,B. left indwelling catheter,A. right indwelling catheter,1,0
+xraydar,chexbench,chexbench_openi_0280,B,B. right indwelling catheter,B. right indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0281,A,B. right-sided thoracic indwelling catheter,A. left-sided thoracic indwelling catheter,0,1
+xraydar,chexbench,chexbench_openi_0282,A,A. left indwelling catheter,B. right indwelling catheter,1,0
+xraydar,chexbench,chexbench_openi_0283,A,A,A,1,1
+xraydar,chexbench,chexbench_openi_0284,A,B. right indwelling catheter,B. right indwelling catheter,0,0
+xraydar,chexbench,chexbench_openi_0285,B,A,A,0,0
+xraydar,chexbench,chexbench_openi_0286,B,B. right indwelling catheter,B. right indwelling catheter,1,1
+xraydar,chexbench,chexbench_openi_0287,A,A,B. right indwelling catheter,1,0
+xraydar,chexbench,chexbench_openi_0288,B,B. elevated right diaphragm,B. elevated right diaphragm,1,1
+xraydar,chexbench,chexbench_openi_0289,B,B. small left pleural effusion,A. small right pleural effusion,1,0
+xraydar,chexbench,chexbench_openi_0290,A,B,B. left base pulmonary atelectasis,0,0
+xraydar,chexbench,chexbench_openi_0291,A,B. elevated right diaphragm,B. elevated right diaphragm,0,0
+xraydar,chexbench,chexbench_openi_0292,A,B. elevated right diaphragm,B. elevated right diaphragm,0,0
+xraydar,chexbench,chexbench_openi_0293,B,B. right upper lobe pulmonary atelectasis,A. right lower lobe pulmonary atelectasis,1,0
+xraydar,chexbench,chexbench_openi_0294,A,A. right lower lobe pulmonary atelectasis,B. right upper lobe pulmonary atelectasis,1,0
+xraydar,chexbench,chexbench_openi_0295,B,B. left lower lobe pulmonary atelectasis,B. left lower lobe pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0296,B,A. left upper lobe pulmonary atelectasis,B. left lower lobe pulmonary atelectasis,0,1
+xraydar,chexbench,chexbench_openi_0297,A,A. right lower lobe pulmonary atelectasis,A. right lower lobe pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0298,A,A. left upper lobe pulmonary atelectasis,B. left lower lobe pulmonary atelectasis,1,0
+xraydar,chexbench,chexbench_openi_0299,A,B. left lower lobe pulmonary atelectasis,A. left upper lobe pulmonary atelectasis,0,1
+xraydar,chexbench,chexbench_openi_0300,B,B. right lower lobe pulmonary atelectasis,B. right lower lobe pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0301,A,A. right upper lobe pulmonary atelectasis,A. right upper lobe pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0302,B,B. right upper lobe pulmonary atelectasis,B. right upper lobe pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0303,A,A. left upper lobe pulmonary atelectasis,A. left upper lobe pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0304,B,B. left lower lobe pulmonary atelectasis,B. left lower lobe pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0305,B,A. left lower lobe pulmonary atelectasis,A. left lower lobe pulmonary atelectasis,0,0
+xraydar,chexbench,chexbench_openi_0306,A,B. left lower lobe pulmonary atelectasis,A. left upper lobe pulmonary atelectasis,0,1
+xraydar,chexbench,chexbench_openi_0307,B,B. right lower lobe pulmonary atelectasis,B. right lower lobe pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0308,B,B. right lower lobe pulmonary atelectasis,B. right lower lobe pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0309,B,A. left upper lobe pulmonary atelectasis,B. left lower lobe pulmonary atelectasis,0,1
+xraydar,chexbench,chexbench_openi_0310,B,B. right lower lobe pulmonary atelectasis,B. right lower lobe pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0311,A,A. left lower lobe pulmonary atelectasis,A. left lower lobe pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0312,B,B. right lower lobe pulmonary atelectasis,A. right upper lobe pulmonary atelectasis,1,0
+xraydar,chexbench,chexbench_openi_0313,A,A. left upper lobe pulmonary atelectasis,A. left upper lobe pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0314,A,A. right lower lobe pulmonary atelectasis,B. right upper lobe pulmonary atelectasis,1,0
+xraydar,chexbench,chexbench_openi_0315,A,A. right lower lobe pulmonary atelectasis,B,1,0
+xraydar,chexbench,chexbench_openi_0316,B,B. right upper lobe pulmonary atelectasis,B. right upper lobe pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0317,B,B. right lower lobe pulmonary atelectasis,B. right lower lobe pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0318,A,A. right lower lobe pulmonary atelectasis,A,1,1
+xraydar,chexbench,chexbench_openi_0319,A,A,A. left lower lobe pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0320,B,B. left lower lobe pulmonary atelectasis,B. left lower lobe pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0321,A,A. left lower lobe pulmonary atelectasis,B,1,0
+xraydar,chexbench,chexbench_openi_0322,A,B. severe hyperdistention of the lung,A. mild hyperdistention of the lung,0,1
+xraydar,chexbench,chexbench_openi_0323,B,B. mild hyperdistention of the lung,B. mild hyperdistention of the lung,1,1
+xraydar,chexbench,chexbench_openi_0324,B,B. mild hyperdistention of the lung,B. mild hyperdistention of the lung,1,1
+xraydar,chexbench,chexbench_openi_0325,A,B. mildly hypoinflated lung,A. severely hypoinflated lung,0,1
+xraydar,chexbench,chexbench_openi_0326,A,A. mild scoliosis in thoracic vertebrae,A. mild scoliosis in thoracic vertebrae,1,1
+xraydar,chexbench,chexbench_openi_0327,A,A. mild cardiomegaly,A. mild cardiomegaly,1,1
+xraydar,chexbench,chexbench_openi_0328,A,A. mild degeneration of thoracic vertebrae,A. mild degeneration of thoracic vertebrae,1,1
+xraydar,chexbench,chexbench_openi_0329,B,B. mild cardiomegaly,B. mild cardiomegaly,1,1
+xraydar,chexbench,chexbench_openi_0330,A,A. mild degeneration of thoracic vertebrae,A. mild degeneration of thoracic vertebrae,1,1
+xraydar,chexbench,chexbench_openi_0331,B,B. mild cardiomegaly,B. mild cardiomegaly,1,1
+xraydar,chexbench,chexbench_openi_0332,B,B. mild cardiomegaly,B. mild cardiomegaly,1,1
+xraydar,chexbench,chexbench_openi_0333,A,A. mild cardiomegaly,A. mild cardiomegaly,1,1
+xraydar,chexbench,chexbench_openi_0334,B,B. mildly hypoinflated lung,B. mildly hypoinflated lung,1,1
+xraydar,chexbench,chexbench_openi_0335,B,B. mild degeneration of thoracic vertebrae,A. severe degeneration of thoracic vertebrae,1,0
+xraydar,chexbench,chexbench_openi_0336,B,B. mildly tortuous thoracic aorta,B. mildly tortuous thoracic aorta,1,1
+xraydar,chexbench,chexbench_openi_0337,A,A. mild aortic calcinosis,A. mild aortic calcinosis,1,1
+xraydar,chexbench,chexbench_openi_0338,B,B. mild hyperdistention of the lung,B. mild hyperdistention of the lung,1,1
+xraydar,chexbench,chexbench_openi_0339,B,B. mild cardiomegaly,B,1,1
+xraydar,chexbench,chexbench_openi_0340,B,B. mild bronchovascular markings,B. mild bronchovascular markings,1,1
+xraydar,chexbench,chexbench_openi_0341,A,A. mild hyperdistention of the lung,A. mild hyperdistention of the lung,1,1
+xraydar,chexbench,chexbench_openi_0342,A,A. mild scoliosis,A. mild scoliosis,1,1
+xraydar,chexbench,chexbench_openi_0343,B,B. mildly hypoinflated lung,B. mildly hypoinflated lung,1,1
+xraydar,chexbench,chexbench_openi_0344,A,A,A. mild cardiomegaly,1,1
+xraydar,chexbench,chexbench_openi_0345,A,A. mild degeneration of thoracic vertebrae,A. mild degeneration of thoracic vertebrae,1,1
+xraydar,chexbench,chexbench_openi_0346,B,B. mild cardiomegaly,B. mild cardiomegaly,1,1
+xraydar,chexbench,chexbench_openi_0347,B,B. mild hyperdistention of the lung,B. mild hyperdistention of the lung,1,1
+xraydar,chexbench,chexbench_openi_0348,A,A. mild degeneration of thoracic vertebrae,A. mild degeneration of thoracic vertebrae,1,1
+xraydar,chexbench,chexbench_openi_0349,B,B. mildly tortuous thoracic aorta,B. mildly tortuous thoracic aorta,1,1
+xraydar,chexbench,chexbench_openi_0350,A,A. mild degeneration of thoracic vertebrae,A. mild degeneration of thoracic vertebrae,1,1
+xraydar,chexbench,chexbench_openi_0351,B,B. mild bronchovascular markings,B. mild bronchovascular markings,1,1
+xraydar,chexbench,chexbench_openi_0352,B,B. mild cardiomegaly,B. mild cardiomegaly,1,1
+xraydar,chexbench,chexbench_openi_0353,B,B. mildly tortuous thoracic aorta,B. mildly tortuous thoracic aorta,1,1
+xraydar,chexbench,chexbench_openi_0354,A,B. mild atherosclerosis,B. mild atherosclerosis,0,0
+xraydar,chexbench,chexbench_openi_0355,A,B. mild cardiomegaly,B. mild cardiomegaly,0,0
+xraydar,chexbench,chexbench_openi_0356,B,A. mildly tortuous thoracic aorta,A. mildly tortuous thoracic aorta,0,0
+xraydar,chexbench,chexbench_openi_0357,A,A. severe cardiomegaly,A. severe cardiomegaly,1,1
+xraydar,chexbench,chexbench_openi_0358,A,B. mildly hypoinflated lung,B. mildly hypoinflated lung,0,0
+xraydar,chexbench,chexbench_openi_0359,B,B. severe left lung pulmonary atelectasis,B. severe left lung pulmonary atelectasis,1,1
+xraydar,chexbench,chexbench_openi_0360,B,B. severely hypoinflated lung,B. severely hypoinflated lung,1,1
+xraydar,chexbench,chexbench_openi_0361,B,A. mildly hypoinflated lung,A. mildly hypoinflated lung,0,0
+xraydar,chexbench,chexbench_openi_0362,A,A. severe cardiomegaly,B,1,0
+xraydar,chexbench,chexbench_openi_0363,B,A. mild cardiomegaly,A. mild cardiomegaly,0,0
+xraydar,chexbench,chexbench_openi_0364,B,B. severe scoliosis,A. mild scoliosis,1,0
+xraydar,chexbench,chexbench_openi_0365,B,B. severely hypoinflated lung,B. severely hypoinflated lung,1,1
+xraydar,chexbench,chexbench_openi_0366,B,A. mild cardiomegaly,B. severe cardiomegaly,0,1
+xraydar,chexbench,chexbench_openi_0367,A,B. mild left lung pulmonary atelectasis,B. mild left lung pulmonary atelectasis,0,0
+xraydar,chexbench,chexbench_openi_0368,B,A. mild hyperdistention of the lung,A. mild hyperdistention of the lung,0,0
+xraydar,chexbench,chexbench_openi_0369,A,B. mild cardiomegaly,B,0,0
+xraydar,chexbench,chexbench_openi_0370,B,B. severe cardiomegaly,A. mild cardiomegaly,1,0
+xraydar,chexbench,chexbench_openi_0371,A,B. mild cardiomegaly,B. mild cardiomegaly,0,0
+xraydar,chexbench,chexbench_openi_0372,A,B. mild hyperdistention of the lung,A. severe hyperdistention of the lung,0,1
+xraydar,chexbench,chexbench_openi_0373,A,B. mild degeneration of thoracic vertebrae,B. mild degeneration of thoracic vertebrae,0,0
+xraydar,chexbench,chexbench_openi_0374,A,B. mildly hypoinflated lung,B,0,0
+xraydar,chexbench,chexbench_openi_0375,B,A. mild thoracic aorta calcinosis,A. mild thoracic aorta calcinosis,0,0
+xraydar,chexbench,chexbench_openi_0376,A,A. severe cardiomegaly,B. mild cardiomegaly,1,0
+xraydar,chexbench,chexbench_openi_0377,B,A. mild degeneration of thoracic vertebrae,A. mild degeneration of thoracic vertebrae,0,0
+xraydar,chexbench,chexbench_openi_0378,A,B. mild cardiomegaly,B. mild cardiomegaly,0,0
+xraydar,chexbench,chexbench_openi_0379,A,B. mild cardiomegaly,B. mild cardiomegaly,0,0
+joint,chexbench,chexbench_rad_restruct_0123,B,B. no,B. no,1,1
+joint,chexbench,chexbench_rad_restruct_0124,B,B. no,B. no,1,1
+joint,chexbench,chexbench_rad_restruct_0125,A,B. yes,A. no,0,1
+joint,chexbench,chexbench_rad_restruct_0126,B,B. no,B. no,1,1
+joint,chexbench,chexbench_rad_restruct_0127,A,B. yes,B,0,0
+joint,chexbench,chexbench_rad_restruct_0128,A,A. no,A. no,1,1
+joint,chexbench,chexbench_rad_restruct_0129,B,B. no,B. no,1,1
+joint,chexbench,chexbench_rad_restruct_0130,B,B. no,B. no,1,1
+joint,chexbench,chexbench_rad_restruct_0131,B,B. no,B. no,1,1
+joint,chexbench,chexbench_rad_restruct_0132,A,A. no,A. no,1,1
+joint,chexbench,chexbench_rad_restruct_0133,B,B. no,B. no,1,1
+joint,chexbench,chexbench_rad_restruct_0134,A,B. yes,B. yes,0,0
+joint,chexbench,chexbench_rad_restruct_0135,A,A. no,A. no,1,1
+joint,chexbench,chexbench_rad_restruct_0136,A,A. no,A. no,1,1
+joint,chexbench,chexbench_rad_restruct_0137,B,B. no,B. no,1,1
+joint,chexbench,chexbench_rad_restruct_0138,A,A. no,A. no,1,1
+joint,chexbench,chexbench_rad_restruct_0139,B,B. no,B. no,1,1
+joint,chexbench,chexbench_rad_restruct_0140,B,B. yes,A. no,1,0
+joint,chexbench,chexbench_rad_restruct_0141,A,A. no,A. no,1,1
+joint,chexbench,chexbench_rad_restruct_0142,A,A. no,A. no,1,1
+joint,chexbench,chexbench_rad_restruct_0143,A,A. no,A. no,1,1
+joint,chexbench,chexbench_rad_restruct_0144,B,B. no,B. no,1,1
+joint,chexbench,chexbench_rad_restruct_0145,A,B. no,B. no,0,0
+joint,chexbench,chexbench_rad_restruct_0146,B,B. no,B. no,1,1
+joint,chexbench,chexbench_rad_restruct_0147,B,B. no,B. no,1,1
+joint,chexbench,chexbench_rad_restruct_0148,B,B. no,B. no,1,1
+joint,chexbench,chexbench_rad_restruct_0149,B,B. no,B. no,1,1
+joint,chexbench,chexbench_rad_restruct_0150,B,B. no,A,1,0
+joint,chexbench,chexbench_rad_restruct_0151,B,B. no,A. yes,1,0
+joint,chexbench,chexbench_rad_restruct_0152,B,B. no,B. no,1,1
+joint,chexbench,chexbench_rad_restruct_0153,B,B. no,B. no,1,1
+joint,chexbench,chexbench_rad_restruct_0154,A,A. no,A. no,1,1
+joint,chexbench,chexbench_rad_restruct_0155,A,A. no,A. no,1,1
+joint,chexbench,chexbench_rad_restruct_0156,A,A. no,A. no,1,1
+joint,chexbench,chexbench_rad_restruct_0157,A,A. no,A. no,1,1
+joint,chexbench,chexbench_rad_restruct_0158,A,A. no,A. no,1,1
+joint,chexbench,chexbench_rad_restruct_0159,A,A. no,A. no,1,1
+joint,chexbench,chexbench_rad_restruct_0160,B,B. no,B. no,1,1
+joint,chexbench,chexbench_rad_restruct_0161,A,B. no,B. no,0,0
+joint,chexbench,chexbench_rad_restruct_0162,A,A. no,A. no,1,1
+joint,chexbench,chexbench_rad_restruct_0163,B,B. no,B. no,1,1
+joint,chexbench,chexbench_rad_restruct_0164,A,B. yes,A. no,0,1
+joint,chexbench,chexbench_rad_restruct_0165,B,B. no,B. no,1,1
+joint,chexbench,chexbench_rad_restruct_0166,A,A. no,A. no,1,1
+joint,chexbench,chexbench_rad_restruct_0167,B,B,B. no,1,1
+joint,chexbench,chexbench_rad_restruct_0168,A,A. no,A. no,1,1
+joint,chexbench,chexbench_rad_restruct_0169,A,A. no,A. no,1,1
+joint,chexbench,chexbench_rad_restruct_0170,B,B. no,B. no,1,1
+joint,chexbench,chexbench_rad_restruct_0171,A,A. no,A. no,1,1
+joint,chexbench,chexbench_rad_restruct_0172,B,A. no,B. yes,0,1
+joint,chexbench,chexbench_rad_restruct_0173,B,B. no,B. no,1,1
+joint,chexbench,chexbench_rad_restruct_0174,A,A. no,A. no,1,1
+joint,chexbench,chexbench_rad_restruct_0175,A,A. no,A. no,1,1
+joint,chexbench,chexbench_rad_restruct_0176,B,B. no,A. yes,1,0
+joint,chexbench,chexbench_rad_restruct_0177,A,A. no,A,1,1
+joint,chexbench,chexbench_rad_restruct_0178,A,A. no,A. no,1,1
+joint,chexbench,chexbench_rad_restruct_0179,B,B. no,B. no,1,1
+joint,chexbench,chexbench_rad_restruct_0180,A,A. no,A. no,1,1
+joint,chexbench,chexbench_rad_restruct_0181,B,B. no,B. no,1,1
+joint,chexbench,chexbench_rad_restruct_0182,B,B. no,B. no,1,1
+joint,chexbench,chexbench_rad_restruct_0183,B,B. no,B. no,1,1
+joint,chexbench,chexbench_rad_restruct_0184,B,B. no,B,1,1
+joint,chexbench,chexbench_rad_restruct_0185,B,B. no,B. no,1,1
+joint,chexbench,chexbench_rad_restruct_0186,A,B. yes,B. yes,0,0
+joint,chexbench,chexbench_rad_restruct_0187,A,A. no,A. no,1,1
+joint,chexbench,chexbench_rad_restruct_0188,A,A. no,A. no,1,1
+joint,chexbench,chexbench_rad_restruct_0189,B,B. no,B. no,1,1
+joint,chexbench,chexbench_rad_restruct_0190,B,B. no,B. no,1,1
+joint,chexbench,chexbench_rad_restruct_0191,B,B. no,B,1,1
+joint,chexbench,chexbench_rad_restruct_0192,A,B. no,B. no,0,0
+joint,chexbench,chexbench_rad_restruct_0193,B,A. no,A. no,0,0
+joint,chexbench,chexbench_rad_restruct_0194,A,A,A. yes,1,1
+joint,chexbench,chexbench_rad_restruct_0195,A,B. no,B. no,0,0
+joint,chexbench,chexbench_rad_restruct_0196,A,A,A,1,1
+joint,chexbench,chexbench_rad_restruct_0197,B,A. no,A. no,0,0
+joint,chexbench,chexbench_rad_restruct_0198,A,A. yes,B. no,1,0
+joint,chexbench,chexbench_rad_restruct_0199,A,A. yes,A. yes,1,1
+joint,chexbench,chexbench_rad_restruct_0200,B,A. no,A. no,0,0
+joint,chexbench,chexbench_rad_restruct_0201,A,A,A. yes,1,1
+joint,chexbench,chexbench_rad_restruct_0202,B,A. no,B. yes,0,1
+joint,chexbench,chexbench_rad_restruct_0203,B,B. yes,B. yes,1,1
+joint,chexbench,chexbench_rad_restruct_0204,A,A. yes,A. yes,1,1
+joint,chexbench,chexbench_rad_restruct_0205,A,B. no,B. no,0,0
+joint,chexbench,chexbench_rad_restruct_0206,B,A. no,A. no,0,0
+joint,chexbench,chexbench_rad_restruct_0207,B,A. no,A. no,0,0
+joint,chexbench,chexbench_rad_restruct_0208,A,B. no,B. no,0,0
+joint,chexbench,chexbench_rad_restruct_0209,A,B. no,A. yes,0,1
+joint,chexbench,chexbench_rad_restruct_0210,B,A. no,A. no,0,0
+joint,chexbench,chexbench_rad_restruct_0211,A,B. no,B. no,0,0
+joint,chexbench,chexbench_rad_restruct_0212,B,A. no,A. no,0,0
+joint,chexbench,chexbench_rad_restruct_0213,B,A. no,A. no,0,0
+joint,chexbench,chexbench_rad_restruct_0214,B,B. yes,A. no,1,0
+joint,chexbench,chexbench_rad_restruct_0215,B,B. yes,B. yes,1,1
+joint,chexbench,chexbench_rad_restruct_0216,B,A,A. no,0,0
+joint,chexbench,chexbench_rad_restruct_0217,A,B. no,B. no,0,0
+joint,chexbench,chexbench_rad_restruct_0218,B,A. no,B. yes,0,1
+joint,chexbench,chexbench_rad_restruct_0219,A,A. yes,A. yes,1,1
+joint,chexbench,chexbench_rad_restruct_0220,A,B,A. yes,0,1
+joint,chexbench,chexbench_rad_restruct_0221,B,A. no,A. no,0,0
+joint,chexbench,chexbench_rad_restruct_0222,B,A. no,A. no,0,0
+joint,chexbench,chexbench_rad_restruct_0223,B,A. no,A. no,0,0
+joint,chexbench,chexbench_rad_restruct_0224,A,A. yes,A. yes,1,1
+joint,chexbench,chexbench_rad_restruct_0225,B,B. yes,B. yes,1,1
+joint,chexbench,chexbench_rad_restruct_0226,A,B. no,B. no,0,0
+joint,chexbench,chexbench_rad_restruct_0227,A,A. yes,A. yes,1,1
+joint,chexbench,chexbench_rad_restruct_0228,A,B. no,B. no,0,0
+joint,chexbench,chexbench_rad_restruct_0229,B,A. no,A. no,0,0
+joint,chexbench,chexbench_rad_restruct_0230,A,B. no,B. no,0,0
+joint,chexbench,chexbench_rad_restruct_0231,A,A,B. no,1,0
+joint,chexbench,chexbench_rad_restruct_0232,A,B,B. no,0,0
+joint,chexbench,chexbench_rad_restruct_0233,B,A. no,A. no,0,0
+joint,chexbench,chexbench_rad_restruct_0234,A,B. no,B. no,0,0
+joint,chexbench,chexbench_rad_restruct_0235,B,B. yes,B,1,1
+joint,chexbench,chexbench_rad_restruct_0236,B,A. no,B,0,1
+joint,chexbench,chexbench_rad_restruct_0237,A,B. no,B. no,0,0
+joint,chexbench,chexbench_slake_0000,A,A. no,A,1,1
+joint,chexbench,chexbench_slake_0001,B,A. no,A. no,0,0
+joint,chexbench,chexbench_slake_0002,A,A. yes,A,1,1
+joint,chexbench,chexbench_slake_0003,B,B,B,1,1
+joint,chexbench,chexbench_slake_0004,B,B. yes,B. yes,1,1
+joint,chexbench,chexbench_slake_0005,B,B. yes,B. yes,1,1
+joint,chexbench,chexbench_slake_0006,A,A,A. yes,1,1
+joint,chexbench,chexbench_slake_0007,B,B. yes,B. yes,1,1
+joint,chexbench,chexbench_slake_0008,A,A. yes,A. yes,1,1
+joint,chexbench,chexbench_slake_0009,B,B,B,1,1
+joint,chexbench,chexbench_slake_0010,B,B,A,1,0
+joint,chexbench,chexbench_slake_0011,B,A. no,A,0,0
+joint,chexbench,chexbench_slake_0012,A,B. no,A. yes,0,1
+joint,chexbench,chexbench_slake_0013,A,A. no,A,1,1
+joint,chexbench,chexbench_slake_0014,B,B,B,1,1
+joint,chexbench,chexbench_slake_0015,A,B. no,B. no,0,0
+joint,chexbench,chexbench_slake_0016,A,A,A. yes,1,1
+joint,chexbench,chexbench_slake_0017,B,B. no,B,1,1
+joint,chexbench,chexbench_slake_0018,A,A. no,A. no,1,1
+joint,chexbench,chexbench_slake_0019,B,B,B,1,1
+joint,chexbench,chexbench_slake_0020,A,A. no,A,1,1
+joint,chexbench,chexbench_slake_0021,A,A. yes,A. yes,1,1
+joint,chexbench,chexbench_slake_0022,A,B. no,B. no,0,0
+joint,chexbench,chexbench_slake_0023,B,B,B. yes,1,1
+joint,chexbench,chexbench_slake_0024,A,A,A. no,1,1
+joint,chexbench,chexbench_slake_0025,B,B. no,B. no,1,1
+joint,chexbench,chexbench_slake_0026,A,A. no,A,1,1
+joint,chexbench,chexbench_slake_0027,A,A,A. yes,1,1
+joint,chexbench,chexbench_slake_0028,A,A,A,1,1
+joint,chexbench,chexbench_slake_0029,B,B. no,A. yes,1,0
+joint,chexbench,chexbench_slake_0030,A,A. yes,A. yes,1,1
+joint,chexbench,chexbench_slake_0031,B,B. no,B,1,1
+joint,chexbench,chexbench_slake_0032,B,B. yes,B,1,1
+joint,chexbench,chexbench_slake_0033,B,B,B,1,1
+joint,chexbench,chexbench_slake_0034,B,B. yes,B. yes,1,1
+joint,chexbench,chexbench_slake_0035,A,A,A. no,1,1
+joint,chexbench,chexbench_slake_0036,B,B. yes,B. yes,1,1
+joint,chexbench,chexbench_slake_0037,B,B,B. yes,1,1
+joint,chexbench,chexbench_slake_0038,B,B. yes,B. yes,1,1
+joint,chexbench,chexbench_slake_0039,B,B,B. no,1,1
+joint,chexbench,chexbench_slake_0040,A,A. no,A,1,1
+joint,chexbench,chexbench_slake_0041,A,A. yes,A,1,1
+joint,chexbench,chexbench_slake_0042,B,A,A. no,0,0
+joint,chexbench,chexbench_slake_0043,B,B. yes,B. yes,1,1
+joint,chexbench,chexbench_slake_0044,A,B,A,0,1
+joint,chexbench,chexbench_slake_0045,B,B. yes,B,1,1
+joint,chexbench,chexbench_slake_0046,A,A,A. yes,1,1
+joint,chexbench,chexbench_slake_0047,A,A,A,1,1
+joint,chexbench,chexbench_slake_0048,A,A,A,1,1
+joint,chexbench,chexbench_slake_0049,B,B,B,1,1
+joint,chexbench,chexbench_slake_0050,A,B,A. yes,0,1
+joint,chexbench,chexbench_slake_0051,B,B,B,1,1
+joint,chexbench,chexbench_slake_0052,A,A. no,A. no,1,1
+joint,chexbench,chexbench_slake_0053,B,B. yes,B. yes,1,1
+joint,chexbench,chexbench_slake_0054,A,A. yes,A. yes,1,1
+joint,chexbench,chexbench_slake_0055,B,B. yes,B,1,1
+joint,chexbench,chexbench_slake_0056,B,B. yes,B,1,1
+joint,chexbench,chexbench_slake_0057,B,B. yes,B. yes,1,1
+joint,chexbench,chexbench_slake_0058,B,B,B,1,1
+joint,chexbench,chexbench_slake_0059,B,B. yes,B. yes,1,1
+joint,chexbench,chexbench_slake_0060,B,A. no,A. no,0,0
+joint,chexbench,chexbench_slake_0061,B,B,B,1,1
+joint,chexbench,chexbench_slake_0062,A,A. yes,A. yes,1,1
+joint,chexbench,chexbench_slake_0063,B,B,B. no,1,1
+joint,chexbench,chexbench_slake_0064,A,A. no,A. no,1,1
+joint,chexbench,chexbench_slake_0065,B,B. no,B. no,1,1
+joint,chexbench,chexbench_slake_0066,B,B. yes,B,1,1
+joint,chexbench,chexbench_slake_0067,A,A. no,A,1,1
+joint,chexbench,chexbench_slake_0068,B,B. no,B,1,1
+joint,chexbench,chexbench_slake_0069,B,B. no,B. no,1,1
+joint,chexbench,chexbench_slake_0070,B,B,B. yes,1,1
+joint,chexbench,chexbench_slake_0071,B,B. yes,B,1,1
+joint,chexbench,chexbench_slake_0072,B,B,B. yes,1,1
+joint,chexbench,chexbench_slake_0073,B,B. no,B. no,1,1
+joint,chexbench,chexbench_slake_0074,A,A,A. yes,1,1
+joint,chexbench,chexbench_slake_0075,A,A. no,A,1,1
+joint,chexbench,chexbench_slake_0076,A,A. yes,A. yes,1,1
+joint,chexbench,chexbench_slake_0077,B,B,B,1,1
+joint,chexbench,chexbench_slake_0078,A,A. no,A,1,1
+joint,chexbench,chexbench_slake_0079,B,B. yes,B. yes,1,1
+joint,chexbench,chexbench_slake_0080,B,B. no,B. no,1,1
+joint,chexbench,chexbench_slake_0081,B,B. yes,B. yes,1,1
+joint,chexbench,chexbench_slake_0082,B,B. yes,B. yes,1,1
+joint,chexbench,chexbench_slake_0083,A,A. yes,A. yes,1,1
+joint,chexbench,chexbench_slake_0084,A,A,A. no,1,1
+joint,chexbench,chexbench_slake_0085,B,B,B,1,1
+joint,chexbench,chexbench_slake_0086,B,B,B. yes,1,1
+joint,chexbench,chexbench_slake_0087,A,A. yes,A,1,1
+joint,chexbench,chexbench_slake_0088,B,B,B. yes,1,1
+joint,chexbench,chexbench_slake_0089,A,A. no,A,1,1
+joint,chexbench,chexbench_slake_0090,A,A. yes,A. yes,1,1
+joint,chexbench,chexbench_slake_0091,A,A,A. yes,1,1
+joint,chexbench,chexbench_slake_0092,B,B,B. no,1,1
+joint,chexbench,chexbench_slake_0093,B,B. no,B,1,1
+joint,chexbench,chexbench_slake_0094,A,A. no,A. no,1,1
+joint,chexbench,chexbench_slake_0095,B,B. no,B. no,1,1
+joint,chexbench,chexbench_slake_0096,B,B. no,B,1,1
+joint,chexbench,chexbench_slake_0097,A,B. no,A. yes,0,1
+joint,chexbench,chexbench_slake_0098,A,A. yes,A,1,1
+joint,chexbench,chexbench_slake_0099,B,B,B. yes,1,1
+joint,chexbench,chexbench_slake_0100,A,A. yes,A. yes,1,1
+joint,chexbench,chexbench_slake_0101,A,A,A. no,1,1
+joint,chexbench,chexbench_slake_0102,B,B. yes,B. yes,1,1
+joint,chexbench,chexbench_slake_0103,A,A. yes,A. yes,1,1
+joint,chexbench,chexbench_slake_0104,A,A,A,1,1
+joint,chexbench,chexbench_slake_0105,A,A,A. yes,1,1
+joint,chexbench,chexbench_slake_0106,A,A. no,A,1,1
+joint,chexbench,chexbench_slake_0107,A,A,A,1,1
+joint,chexbench,chexbench_slake_0108,B,B,B,1,1
+joint,chexbench,chexbench_slake_0109,B,B. yes,B. yes,1,1
+joint,chexbench,chexbench_slake_0110,A,A,A. yes,1,1
+joint,chexbench,chexbench_slake_0111,A,A. yes,A. yes,1,1
+joint,chexbench,chexbench_slake_0112,A,A,A. no,1,1
+joint,chexbench,chexbench_slake_0113,B,B,B. yes,1,1
+joint,chexbench,chexbench_slake_0114,A,A. no,A,1,1
+joint,chexbench,chexbench_slake_0115,B,B. yes,B. yes,1,1
+joint,chexbench,chexbench_slake_0116,A,A,A. yes,1,1
+joint,chexbench,chexbench_slake_0117,A,A,A. yes,1,1
+joint,chexbench,chexbench_slake_0118,B,B,B. yes,1,1
+joint,chexbench,chexbench_slake_0119,A,A,A. no,1,1
+joint,chexbench,chexbench_slake_0120,A,A,A,1,1
+joint,chexbench,chexbench_slake_0121,B,B. yes,B. yes,1,1
+joint,chexbench,chexbench_slake_0122,B,B,B. no,1,1
+joint,chexbench,chexbench_openi_0000,B,A. elevated right diaphragm,A. elevated right diaphragm,0,0
+joint,chexbench,chexbench_openi_0001,B,B. surgical instruments in the left lung,B. surgical instruments in the left lung,1,1
+joint,chexbench,chexbench_openi_0002,B,B. right base pulmonary atelectasis,B. right base pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0003,B,A. elevated right diaphragm,A. elevated right diaphragm,0,0
+joint,chexbench,chexbench_openi_0004,B,B. left base pulmonary atelectasis,B. left base pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0005,A,A,B. surgical instruments in the right lung,1,0
+joint,chexbench,chexbench_openi_0006,B,B. elevated left diaphragm,B. elevated left diaphragm,1,1
+joint,chexbench,chexbench_openi_0007,A,A. right pleural effusion,A. right pleural effusion,1,1
+joint,chexbench,chexbench_openi_0008,B,B. right lung opacity,B. right lung opacity,1,1
+joint,chexbench,chexbench_openi_0009,A,A. surgical instruments in the right lung,B,1,0
+joint,chexbench,chexbench_openi_0010,B,B. left lung opacity,A. right lung opacity,1,0
+joint,chexbench,chexbench_openi_0011,A,B. large left pleural effusion,A. large right pleural effusion,0,1
+joint,chexbench,chexbench_openi_0012,B,A. small left pleural effusion,A. small left pleural effusion,0,0
+joint,chexbench,chexbench_openi_0013,A,A. elevated right diaphragm,A. elevated right diaphragm,1,1
+joint,chexbench,chexbench_openi_0014,A,A. elevated right diaphragm,A. elevated right diaphragm,1,1
+joint,chexbench,chexbench_openi_0015,B,A. right base pulmonary atelectasis,B. left base pulmonary atelectasis,0,1
+joint,chexbench,chexbench_openi_0016,A,A. elevated right diaphragm,A. elevated right diaphragm,1,1
+joint,chexbench,chexbench_openi_0017,A,A. surgical instruments in the right lung,A. surgical instruments in the right lung,1,1
+joint,chexbench,chexbench_openi_0018,B,A. right indwelling catheter,A. right indwelling catheter,0,0
+joint,chexbench,chexbench_openi_0019,A,A. left lung opacity,A. left lung opacity,1,1
+joint,chexbench,chexbench_openi_0020,B,A. right indwelling catheter,A. right indwelling catheter,0,0
+joint,chexbench,chexbench_openi_0021,B,B. small right pleural effusion,B. small right pleural effusion,1,1
+joint,chexbench,chexbench_openi_0022,A,A. right indwelling catheter,A. right indwelling catheter,1,1
+joint,chexbench,chexbench_openi_0023,A,A. left base pulmonary atelectasis,A. left base pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0024,A,B. right indwelling catheter,B. right indwelling catheter,0,0
+joint,chexbench,chexbench_openi_0025,B,B,B. left indwelling catheter,1,1
+joint,chexbench,chexbench_openi_0026,A,B. right base pulmonary atelectasis,B. right base pulmonary atelectasis,0,0
+joint,chexbench,chexbench_openi_0027,A,B. right pleural effusion,B,0,0
+joint,chexbench,chexbench_openi_0028,B,B. right indwelling catheter,B. right indwelling catheter,1,1
+joint,chexbench,chexbench_openi_0029,B,B. right rib deformity,B. right rib deformity,1,1
+joint,chexbench,chexbench_openi_0030,A,B. hyperdistention of the right lung,B. hyperdistention of the right lung,0,0
+joint,chexbench,chexbench_openi_0031,A,A,A. mild left lung pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0032,B,B,A. right base pulmonary atelectasis,1,0
+joint,chexbench,chexbench_openi_0033,B,A. elevated right diaphragm,A. elevated right diaphragm,0,0
+joint,chexbench,chexbench_openi_0034,B,B. left base pulmonary atelectasis,B. left base pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0035,A,A. elevated right diaphragm,A. elevated right diaphragm,1,1
+joint,chexbench,chexbench_openi_0036,A,A. right indwelling catheter,A. right indwelling catheter,1,1
+joint,chexbench,chexbench_openi_0037,A,A,B,1,0
+joint,chexbench,chexbench_openi_0038,B,A. left indwelling catheter,B. right indwelling catheter,0,1
+joint,chexbench,chexbench_openi_0039,A,A. right indwelling catheter,A. right indwelling catheter,1,1
+joint,chexbench,chexbench_openi_0040,A,A. left lower lobe pulmonary atelectasis,A. left lower lobe pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0041,A,A. left lower lobe pulmonary atelectasis,B,1,0
+joint,chexbench,chexbench_openi_0042,B,A. left base pulmonary atelectasis,B. right base pulmonary atelectasis,0,1
+joint,chexbench,chexbench_openi_0043,A,A. small left pleural effusion,A. small left pleural effusion,1,1
+joint,chexbench,chexbench_openi_0044,A,A. small left pleural effusion,A. small left pleural effusion,1,1
+joint,chexbench,chexbench_openi_0045,A,A. right base pulmonary atelectasis,A. right base pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0046,B,B. right indwelling catheter,A. left indwelling catheter,1,0
+joint,chexbench,chexbench_openi_0047,B,B. right indwelling catheter,B. right indwelling catheter,1,1
+joint,chexbench,chexbench_openi_0048,B,A. hyperdistention of the left lung,B. hyperdistention of the right lung,0,1
+joint,chexbench,chexbench_openi_0049,A,A. elevated right diaphragm,A. elevated right diaphragm,1,1
+joint,chexbench,chexbench_openi_0050,A,A. right indwelling catheter,A. right indwelling catheter,1,1
+joint,chexbench,chexbench_openi_0051,A,A. right base pulmonary atelectasis,B. left base pulmonary atelectasis,1,0
+joint,chexbench,chexbench_openi_0052,B,B. right indwelling catheter,B. right indwelling catheter,1,1
+joint,chexbench,chexbench_openi_0053,B,A. left base pulmonary atelectasis,A. left base pulmonary atelectasis,0,0
+joint,chexbench,chexbench_openi_0054,A,A. left base pulmonary atelectasis,A. left base pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0055,B,A. right upper lobe pulmonary atelectasis,B. left upper lobe pulmonary atelectasis,0,1
+joint,chexbench,chexbench_openi_0056,A,A. left upper lobe pulmonary atelectasis,A. left upper lobe pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0057,A,A. right indwelling catheter,A. right indwelling catheter,1,1
+joint,chexbench,chexbench_openi_0058,B,B. right lower lobe pulmonary atelectasis,A,1,0
+joint,chexbench,chexbench_openi_0059,B,A,A,0,0
+joint,chexbench,chexbench_openi_0060,A,B. right indwelling catheter,B. right indwelling catheter,0,0
+joint,chexbench,chexbench_openi_0061,A,B,B. left indwelling catheter,0,0
+joint,chexbench,chexbench_openi_0062,B,A. left base pulmonary atelectasis,A,0,0
+joint,chexbench,chexbench_openi_0063,A,A. right upper lobe pulmonary atelectasis,A. right upper lobe pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0064,A,A. right base pulmonary atelectasis,B. left base pulmonary atelectasis,1,0
+joint,chexbench,chexbench_openi_0065,A,B,A. pulmonary atelectasis in the right lung,0,1
+joint,chexbench,chexbench_openi_0066,A,A. right indwelling catheter,A. right indwelling catheter,1,1
+joint,chexbench,chexbench_openi_0067,B,A. right base pulmonary atelectasis,A. right base pulmonary atelectasis,0,0
+joint,chexbench,chexbench_openi_0068,A,B. right base pulmonary atelectasis,A. left base pulmonary atelectasis,0,1
+joint,chexbench,chexbench_openi_0069,B,A. left clavicle deformity,A. left clavicle deformity,0,0
+joint,chexbench,chexbench_openi_0070,A,A. left upper lobe pulmonary atelectasis,A. left upper lobe pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0071,A,A. pulmonary atelectasis in the right lung,A. pulmonary atelectasis in the right lung,1,1
+joint,chexbench,chexbench_openi_0072,B,B. elevated left diaphragm,B. elevated left diaphragm,1,1
+joint,chexbench,chexbench_openi_0073,B,B. left lower lobe pulmonary atelectasis,A. right lower lobe pulmonary atelectasis,1,0
+joint,chexbench,chexbench_openi_0074,B,B,A. left indwelling catheter,1,0
+joint,chexbench,chexbench_openi_0075,A,A. left indwelling catheter,A. left indwelling catheter,1,1
+joint,chexbench,chexbench_openi_0076,A,A. left upper lobe pulmonary atelectasis,A. left upper lobe pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0077,B,A. right indwelling catheter,B. left indwelling catheter,0,1
+joint,chexbench,chexbench_openi_0078,B,B. surgical instruments in the right abdomen,B,1,1
+joint,chexbench,chexbench_openi_0079,B,A. surgical instruments in the left breast,B. surgical instruments in the right breast,0,1
+joint,chexbench,chexbench_openi_0080,B,B. right pleural effusion,B. right pleural effusion,1,1
+joint,chexbench,chexbench_openi_0081,A,A. left indwelling catheter,B. right indwelling catheter,1,0
+joint,chexbench,chexbench_openi_0082,A,A. elevated right diaphragm,A. elevated right diaphragm,1,1
+joint,chexbench,chexbench_openi_0083,A,B,B,0,0
+joint,chexbench,chexbench_openi_0084,B,A. left rib deformity,A,0,0
+joint,chexbench,chexbench_openi_0085,A,A,A,1,1
+joint,chexbench,chexbench_openi_0086,B,A,B,0,1
+joint,chexbench,chexbench_openi_0087,B,A,B. right indwelling catheter,0,1
+joint,chexbench,chexbench_openi_0088,A,A. right indwelling catheter,A. right indwelling catheter,1,1
+joint,chexbench,chexbench_openi_0089,A,B. left rib deformity,B. left rib deformity,0,0
+joint,chexbench,chexbench_openi_0090,A,B. left indwelling catheter,B. left indwelling catheter,0,0
+joint,chexbench,chexbench_openi_0091,B,A. surgical instruments in the left lung,B. surgical instruments in the right lung,0,1
+joint,chexbench,chexbench_openi_0092,A,B,B,0,0
+joint,chexbench,chexbench_openi_0093,A,A. left base pulmonary atelectasis,A. left base pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0094,A,A. elevated right diaphragm,A. elevated right diaphragm,1,1
+joint,chexbench,chexbench_openi_0095,B,A. right lung opacity,B,0,1
+joint,chexbench,chexbench_openi_0096,A,B. right upper lobe pulmonary atelectasis,B. right upper lobe pulmonary atelectasis,0,0
+joint,chexbench,chexbench_openi_0097,B,A. mild left lung pulmonary atelectasis,A. mild left lung pulmonary atelectasis,0,0
+joint,chexbench,chexbench_openi_0098,B,B. elevated left diaphragm,B. elevated left diaphragm,1,1
+joint,chexbench,chexbench_openi_0099,A,A,B. right indwelling catheter,1,0
+joint,chexbench,chexbench_openi_0100,B,A. left lower lobe pulmonary atelectasis,B. right lower lobe pulmonary atelectasis,0,1
+joint,chexbench,chexbench_openi_0101,A,A. elevated right diaphragm,A. elevated right diaphragm,1,1
+joint,chexbench,chexbench_openi_0102,A,A. surgical instruments in the left breast,A. surgical instruments in the left breast,1,1
+joint,chexbench,chexbench_openi_0103,A,A. elevated right diaphragm,A. elevated right diaphragm,1,1
+joint,chexbench,chexbench_openi_0104,B,A. left lung opacity,B. right lung opacity,0,1
+joint,chexbench,chexbench_openi_0105,B,A,B. surgical instruments in the right abdomen,0,1
+joint,chexbench,chexbench_openi_0106,B,B,B,1,1
+joint,chexbench,chexbench_openi_0107,A,A,A,1,1
+joint,chexbench,chexbench_openi_0108,A,A. left clavicle deformity,B. right clavicle deformity,1,0
+joint,chexbench,chexbench_openi_0109,A,B,A,0,1
+joint,chexbench,chexbench_openi_0110,B,A. elevated right diaphragm,A,0,0
+joint,chexbench,chexbench_openi_0111,A,A. left base pulmonary atelectasis,A. left base pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0112,A,A. left lower lobe pulmonary atelectasis,A. left lower lobe pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0113,B,B. elevated right diaphragm,B. elevated right diaphragm,1,1
+joint,chexbench,chexbench_openi_0114,A,A. elevated right diaphragm,A. elevated right diaphragm,1,1
+joint,chexbench,chexbench_openi_0115,B,B. right indwelling catheter,B,1,1
+joint,chexbench,chexbench_openi_0116,A,A. right rib deformity,B. left rib deformity,1,0
+joint,chexbench,chexbench_openi_0117,A,A. left base pulmonary atelectasis,A. left base pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0118,A,A,A. elevated right diaphragm,1,1
+joint,chexbench,chexbench_openi_0119,B,A. left humerus deformity,A. left humerus deformity,0,0
+joint,chexbench,chexbench_openi_0120,A,A. small left pleural effusion,B. small right pleural effusion,1,0
+joint,chexbench,chexbench_openi_0121,A,A. elevated right diaphragm,A. elevated right diaphragm,1,1
+joint,chexbench,chexbench_openi_0122,A,A. right base pulmonary atelectasis,A. right base pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0123,A,A. surgical instruments in the right abdomen,A. surgical instruments in the right abdomen,1,1
+joint,chexbench,chexbench_openi_0124,B,B. left indwelling catheter,B. left indwelling catheter,1,1
+joint,chexbench,chexbench_openi_0125,A,A. right indwelling catheter,A. right indwelling catheter,1,1
+joint,chexbench,chexbench_openi_0126,B,B. left indwelling catheter,B. left indwelling catheter,1,1
+joint,chexbench,chexbench_openi_0127,B,A. right indwelling catheter,A. right indwelling catheter,0,0
+joint,chexbench,chexbench_openi_0128,B,B. left base pulmonary atelectasis,A. right base pulmonary atelectasis,1,0
+joint,chexbench,chexbench_openi_0129,B,A. left lower lobe pulmonary atelectasis,A. left lower lobe pulmonary atelectasis,0,0
+joint,chexbench,chexbench_openi_0130,B,B. elevated right diaphragm,B. elevated right diaphragm,1,1
+joint,chexbench,chexbench_openi_0131,A,A. surgical instruments in the right abdomen,A. surgical instruments in the right abdomen,1,1
+joint,chexbench,chexbench_openi_0132,B,A. right clavicle deformity,B. left clavicle deformity,0,1
+joint,chexbench,chexbench_openi_0133,A,B. right base pulmonary atelectasis,B. right base pulmonary atelectasis,0,0
+joint,chexbench,chexbench_openi_0134,A,A. right indwelling catheter,B. left indwelling catheter,1,0
+joint,chexbench,chexbench_openi_0135,A,A. right lower lobe pulmonary atelectasis,A. right lower lobe pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0136,B,B. right indwelling catheter,B. right indwelling catheter,1,1
+joint,chexbench,chexbench_openi_0137,A,A,B,1,0
+joint,chexbench,chexbench_openi_0138,B,B. right indwelling catheter,B. right indwelling catheter,1,1
+joint,chexbench,chexbench_openi_0139,B,B. elevated left diaphragm,B. elevated left diaphragm,1,1
+joint,chexbench,chexbench_openi_0140,B,A. right upper lobe pulmonary atelectasis,A. right upper lobe pulmonary atelectasis,0,0
+joint,chexbench,chexbench_openi_0141,B,B. elevated left diaphragm,B. elevated left diaphragm,1,1
+joint,chexbench,chexbench_openi_0142,B,B. right base pulmonary atelectasis,A. left base pulmonary atelectasis,1,0
+joint,chexbench,chexbench_openi_0143,A,A. right thoracic vertebrae scoliosis,A. right thoracic vertebrae scoliosis,1,1
+joint,chexbench,chexbench_openi_0144,A,A. left base pulmonary atelectasis,A. left base pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0145,B,A,A. surgical instruments in the left abdomen,0,0
+joint,chexbench,chexbench_openi_0146,A,A. right pleural effusion,A. right pleural effusion,1,1
+joint,chexbench,chexbench_openi_0147,A,A. right indwelling catheter,A,1,1
+joint,chexbench,chexbench_openi_0148,B,B. surgical instruments in the left abdomen,A. surgical instruments in the right abdomen,1,0
+joint,chexbench,chexbench_openi_0149,B,B. left pleural effusion,A. right pleural effusion,1,0
+joint,chexbench,chexbench_openi_0150,A,A. surgical instruments in the right abdomen,A. surgical instruments in the right abdomen,1,1
+joint,chexbench,chexbench_openi_0151,B,A. right base pulmonary atelectasis,A. right base pulmonary atelectasis,0,0
+joint,chexbench,chexbench_openi_0152,B,B. surgical instruments in the right abdomen,A. surgical instruments in the left abdomen,1,0
+joint,chexbench,chexbench_openi_0153,A,A. left base pulmonary atelectasis,A. left base pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0154,A,A,A,1,1
+joint,chexbench,chexbench_openi_0155,B,A. small left pleural effusion,A. small left pleural effusion,0,0
+joint,chexbench,chexbench_openi_0156,B,A. elevated right diaphragm,A. elevated right diaphragm,0,0
+joint,chexbench,chexbench_openi_0157,B,A. small right pleural effusion,A. small right pleural effusion,0,0
+joint,chexbench,chexbench_openi_0158,A,A. large right pleural effusion,B,1,0
+joint,chexbench,chexbench_openi_0159,A,B. small right pleural effusion,A,0,1
+joint,chexbench,chexbench_openi_0160,A,A. left base pulmonary atelectasis,A. left base pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0161,B,B. left base pulmonary atelectasis,A. right base pulmonary atelectasis,1,0
+joint,chexbench,chexbench_openi_0162,B,A. left lung opacity,B. right lung opacity,0,1
+joint,chexbench,chexbench_openi_0163,A,B. elevated right diaphragm,B. elevated right diaphragm,0,0
+joint,chexbench,chexbench_openi_0164,B,B. elevated left diaphragm,A. elevated right diaphragm,1,0
+joint,chexbench,chexbench_openi_0165,A,A. left base pulmonary atelectasis,A. left base pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0166,A,A,A. left base pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0167,B,A. left abdominal calcinosis,B. right abdominal calcinosis,0,1
+joint,chexbench,chexbench_openi_0168,B,A. left indwelling catheter,B. right indwelling catheter,0,1
+joint,chexbench,chexbench_openi_0169,A,B,B,0,0
+joint,chexbench,chexbench_openi_0170,A,A,B. elevated right diaphragm,1,0
+joint,chexbench,chexbench_openi_0171,B,B. moderate left pleural effusion,B. moderate left pleural effusion,1,1
+joint,chexbench,chexbench_openi_0172,A,A. left base pulmonary atelectasis,A. left base pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0173,B,B,A,1,0
+joint,chexbench,chexbench_openi_0174,B,B. pulmonary atelectasis in the left lung,B. pulmonary atelectasis in the left lung,1,1
+joint,chexbench,chexbench_openi_0175,A,B,A,0,1
+joint,chexbench,chexbench_openi_0176,B,A,B,0,1
+joint,chexbench,chexbench_openi_0177,B,B. right lower lobe pulmonary atelectasis,A. left lower lobe pulmonary atelectasis,1,0
+joint,chexbench,chexbench_openi_0178,B,B. right upper lobe pulmonary atelectasis,B,1,1
+joint,chexbench,chexbench_openi_0179,B,B. small right pleural effusion,B. small right pleural effusion,1,1
+joint,chexbench,chexbench_openi_0180,B,A. right rib deformity,A. right rib deformity,0,0
+joint,chexbench,chexbench_openi_0181,B,B. surgical instruments in the right abdomen,A,1,0
+joint,chexbench,chexbench_openi_0182,A,B. elevated right diaphragm,B. elevated right diaphragm,0,0
+joint,chexbench,chexbench_openi_0183,A,A. left base pulmonary atelectasis,A. left base pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0184,B,B. elevated right diaphragm,B. elevated right diaphragm,1,1
+joint,chexbench,chexbench_openi_0185,B,B,B,1,1
+joint,chexbench,chexbench_openi_0186,B,A. elevated left diaphragm,B. elevated right diaphragm,0,1
+joint,chexbench,chexbench_openi_0187,A,B. left pleural effusion,B. left pleural effusion,0,0
+joint,chexbench,chexbench_openi_0188,B,A. right base pulmonary atelectasis,A. right base pulmonary atelectasis,0,0
+joint,chexbench,chexbench_openi_0189,B,B. right indwelling catheter,B. right indwelling catheter,1,1
+joint,chexbench,chexbench_openi_0190,B,B. elevated right diaphragm,B. elevated right diaphragm,1,1
+joint,chexbench,chexbench_openi_0191,A,A. right lower lobe pulmonary atelectasis,B. left lower lobe pulmonary atelectasis,1,0
+joint,chexbench,chexbench_openi_0192,A,A. left base pulmonary atelectasis,A. left base pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0193,B,A. elevated right diaphragm,A. elevated right diaphragm,0,0
+joint,chexbench,chexbench_openi_0194,B,,B. left base pulmonary atelectasis,0,1
+joint,chexbench,chexbench_openi_0195,A,A. right indwelling catheter,A. right indwelling catheter,1,1
+joint,chexbench,chexbench_openi_0196,B,B,B,1,1
+joint,chexbench,chexbench_openi_0197,A,A. right indwelling catheter,A. right indwelling catheter,1,1
+joint,chexbench,chexbench_openi_0198,A,B. right indwelling catheter,B. right indwelling catheter,0,0
+joint,chexbench,chexbench_openi_0199,A,B. right indwelling catheter,A. left indwelling catheter,0,1
+joint,chexbench,chexbench_openi_0200,B,A. surgical instruments in the left abdomen,B. surgical instruments in the right abdomen,0,1
+joint,chexbench,chexbench_openi_0201,A,B. small left pleural effusion,A. small right pleural effusion,0,1
+joint,chexbench,chexbench_openi_0202,B,B. large left pleural effusion,B. large left pleural effusion,1,1
+joint,chexbench,chexbench_openi_0203,A,A. right thoracic vertebrae scoliosis,A. right thoracic vertebrae scoliosis,1,1
+joint,chexbench,chexbench_openi_0204,A,A,A. right indwelling catheter,1,1
+joint,chexbench,chexbench_openi_0205,B,A. surgical instruments in the left abdomen,A. surgical instruments in the left abdomen,0,0
+joint,chexbench,chexbench_openi_0206,A,A. left base pleural effusion,A. left base pleural effusion,1,1
+joint,chexbench,chexbench_openi_0207,B,B. right base pulmonary atelectasis,B. right base pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0208,A,A. small left pleural effusion,A. small left pleural effusion,1,1
+joint,chexbench,chexbench_openi_0209,B,B,A,1,0
+joint,chexbench,chexbench_openi_0210,A,A,A,1,1
+joint,chexbench,chexbench_openi_0211,A,A. right base pulmonary atelectasis,A. right base pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0212,A,B. right indwelling catheter,B. right indwelling catheter,0,0
+joint,chexbench,chexbench_openi_0213,B,B. elevated right diaphragm,B. elevated right diaphragm,1,1
+joint,chexbench,chexbench_openi_0214,B,A,A. right thoracic vertebrae scoliosis,0,0
+joint,chexbench,chexbench_openi_0215,B,B. right pleural effusion,B,1,1
+joint,chexbench,chexbench_openi_0216,B,B. elevated right diaphragm,B,1,1
+joint,chexbench,chexbench_openi_0217,B,A. left pleural effusion,A. left pleural effusion,0,0
+joint,chexbench,chexbench_openi_0218,A,A. right lower lobe pulmonary atelectasis,A. right lower lobe pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0219,B,B. small left pleural effusion,B. small left pleural effusion,1,1
+joint,chexbench,chexbench_openi_0220,B,A. left thoracic vertebrae scoliosis,B. right thoracic vertebrae scoliosis,0,1
+joint,chexbench,chexbench_openi_0221,A,A. left indwelling catheter,B. right indwelling catheter,1,0
+joint,chexbench,chexbench_openi_0222,A,B,A. small right pleural effusion,0,1
+joint,chexbench,chexbench_openi_0223,A,A. right base pulmonary atelectasis,A. right base pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0224,A,A. left base pulmonary atelectasis,A. left base pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0225,A,A. right indwelling catheter,A. right indwelling catheter,1,1
+joint,chexbench,chexbench_openi_0226,B,B. left base pulmonary atelectasis,B. left base pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0227,B,A. right thoracic vertebrae scoliosis,A. right thoracic vertebrae scoliosis,0,0
+joint,chexbench,chexbench_openi_0228,B,A. left indwelling catheter,B. right indwelling catheter,0,1
+joint,chexbench,chexbench_openi_0229,A,A. left indwelling catheter,A. left indwelling catheter,1,1
+joint,chexbench,chexbench_openi_0230,A,A. right indwelling catheter,B. left indwelling catheter,1,0
+joint,chexbench,chexbench_openi_0231,A,A,A. left base pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0232,B,B,B. elevated right diaphragm,1,1
+joint,chexbench,chexbench_openi_0233,B,A. right pleural effusion,A. right pleural effusion,0,0
+joint,chexbench,chexbench_openi_0234,A,A. left abdominal calcinosis,A,1,1
+joint,chexbench,chexbench_openi_0235,A,A. small right pleural effusion,B,1,0
+joint,chexbench,chexbench_openi_0236,B,B. left base pulmonary atelectasis,B. left base pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0237,A,B. right indwelling catheter,B. right indwelling catheter,0,0
+joint,chexbench,chexbench_openi_0238,B,B. elevated right diaphragm,B. elevated right diaphragm,1,1
+joint,chexbench,chexbench_openi_0239,A,B,B,0,0
+joint,chexbench,chexbench_openi_0240,A,A. left pleural effusion,A,1,1
+joint,chexbench,chexbench_openi_0241,A,A. small right pleural effusion,A. small right pleural effusion,1,1
+joint,chexbench,chexbench_openi_0242,A,B. left indwelling catheter,A. right indwelling catheter,0,1
+joint,chexbench,chexbench_openi_0243,B,B. large left pleural effusion,B. large left pleural effusion,1,1
+joint,chexbench,chexbench_openi_0244,B,A. surgical instruments in the left lung,A. surgical instruments in the left lung,0,0
+joint,chexbench,chexbench_openi_0245,A,A. right base pulmonary atelectasis,B. left base pulmonary atelectasis,1,0
+joint,chexbench,chexbench_openi_0246,A,B. right indwelling catheter,B. right indwelling catheter,0,0
+joint,chexbench,chexbench_openi_0247,B,A. small left pleural effusion,B. small right pleural effusion,0,1
+joint,chexbench,chexbench_openi_0248,B,A. right lower lobe pulmonary atelectasis,A. right lower lobe pulmonary atelectasis,0,0
+joint,chexbench,chexbench_openi_0249,B,B. elevated right diaphragm,B. elevated right diaphragm,1,1
+joint,chexbench,chexbench_openi_0250,A,A. left base pulmonary atelectasis,B. right base pulmonary atelectasis,1,0
+joint,chexbench,chexbench_openi_0251,A,A. right-sided thoracic indwelling catheter,A. right-sided thoracic indwelling catheter,1,1
+joint,chexbench,chexbench_openi_0252,A,A. left indwelling catheter,B,1,0
+joint,chexbench,chexbench_openi_0253,B,A. right base pulmonary atelectasis,B. left base pulmonary atelectasis,0,1
+joint,chexbench,chexbench_openi_0254,B,A. small right pleural effusion,A. small right pleural effusion,0,0
+joint,chexbench,chexbench_openi_0255,A,A,A. elevated right diaphragm,1,1
+joint,chexbench,chexbench_openi_0256,B,A. right indwelling catheter,B. left indwelling catheter,0,1
+joint,chexbench,chexbench_openi_0257,B,A. right indwelling catheter,A. right indwelling catheter,0,0
+joint,chexbench,chexbench_openi_0258,B,A,B. right clavicle deformity,0,1
+joint,chexbench,chexbench_openi_0259,B,A,A. surgical instruments in the left abdomen,0,0
+joint,chexbench,chexbench_openi_0260,A,A. surgical instruments in the right abdomen,A. surgical instruments in the right abdomen,1,1
+joint,chexbench,chexbench_openi_0261,B,A. right lower lobe pulmonary atelectasis,B,0,1
+joint,chexbench,chexbench_openi_0262,A,A. left indwelling catheter,B,1,0
+joint,chexbench,chexbench_openi_0263,B,B. surgical instruments in the right lung,,1,0
+joint,chexbench,chexbench_openi_0264,A,A,A. small right pleural effusion,1,1
+joint,chexbench,chexbench_openi_0265,A,A. right thoracic vertebrae scoliosis,A. right thoracic vertebrae scoliosis,1,1
+joint,chexbench,chexbench_openi_0266,B,B. surgical instruments in the right abdomen,A,1,0
+joint,chexbench,chexbench_openi_0267,B,B. surgical instruments in the right abdomen,B. surgical instruments in the right abdomen,1,1
+joint,chexbench,chexbench_openi_0268,B,B. elevated right diaphragm,B. elevated right diaphragm,1,1
+joint,chexbench,chexbench_openi_0269,B,A. right lower lobe pulmonary atelectasis,B. left lower lobe pulmonary atelectasis,0,1
+joint,chexbench,chexbench_openi_0270,A,A,A. left humerus deformity,1,1
+joint,chexbench,chexbench_openi_0271,A,A. elevated left diaphragm,A. elevated left diaphragm,1,1
+joint,chexbench,chexbench_openi_0272,A,B,B. surgical instruments in the left abdomen,0,0
+joint,chexbench,chexbench_openi_0273,B,A. right lumbar vertebrae scoliosis,A. right lumbar vertebrae scoliosis,0,0
+joint,chexbench,chexbench_openi_0274,A,A. left base pulmonary atelectasis,B. right base pulmonary atelectasis,1,0
+joint,chexbench,chexbench_openi_0275,B,B. elevated right diaphragm,B. elevated right diaphragm,1,1
+joint,chexbench,chexbench_openi_0276,A,A. right indwelling catheter,A. right indwelling catheter,1,1
+joint,chexbench,chexbench_openi_0277,B,B. left indwelling catheter,B. left indwelling catheter,1,1
+joint,chexbench,chexbench_openi_0278,B,A. left base pulmonary atelectasis,B. right base pulmonary atelectasis,0,1
+joint,chexbench,chexbench_openi_0279,B,B. left indwelling catheter,B. left indwelling catheter,1,1
+joint,chexbench,chexbench_openi_0280,B,B. right indwelling catheter,B. right indwelling catheter,1,1
+joint,chexbench,chexbench_openi_0281,A,B. right-sided thoracic indwelling catheter,A. left-sided thoracic indwelling catheter,0,1
+joint,chexbench,chexbench_openi_0282,A,A. left indwelling catheter,B. right indwelling catheter,1,0
+joint,chexbench,chexbench_openi_0283,A,A,A,1,1
+joint,chexbench,chexbench_openi_0284,A,B. right indwelling catheter,B. right indwelling catheter,0,0
+joint,chexbench,chexbench_openi_0285,B,A,A. right thoracic vertebrae scoliosis,0,0
+joint,chexbench,chexbench_openi_0286,B,B. right indwelling catheter,B. right indwelling catheter,1,1
+joint,chexbench,chexbench_openi_0287,A,A,A. left indwelling catheter,1,1
+joint,chexbench,chexbench_openi_0288,B,B. elevated right diaphragm,B. elevated right diaphragm,1,1
+joint,chexbench,chexbench_openi_0289,B,B. small left pleural effusion,B. small left pleural effusion,1,1
+joint,chexbench,chexbench_openi_0290,A,B,A. right base pulmonary atelectasis,0,1
+joint,chexbench,chexbench_openi_0291,A,B. elevated right diaphragm,B,0,0
+joint,chexbench,chexbench_openi_0292,A,B. elevated right diaphragm,B,0,0
+joint,chexbench,chexbench_openi_0293,B,B. right upper lobe pulmonary atelectasis,A. right lower lobe pulmonary atelectasis,1,0
+joint,chexbench,chexbench_openi_0294,A,A. right lower lobe pulmonary atelectasis,A. right lower lobe pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0295,B,B. left lower lobe pulmonary atelectasis,B. left lower lobe pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0296,B,A. left upper lobe pulmonary atelectasis,A. left upper lobe pulmonary atelectasis,0,0
+joint,chexbench,chexbench_openi_0297,A,A. right lower lobe pulmonary atelectasis,A. right lower lobe pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0298,A,A. left upper lobe pulmonary atelectasis,B. left lower lobe pulmonary atelectasis,1,0
+joint,chexbench,chexbench_openi_0299,A,B. left lower lobe pulmonary atelectasis,A. left upper lobe pulmonary atelectasis,0,1
+joint,chexbench,chexbench_openi_0300,B,B. right lower lobe pulmonary atelectasis,B,1,1
+joint,chexbench,chexbench_openi_0301,A,A. right upper lobe pulmonary atelectasis,A. right upper lobe pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0302,B,B. right upper lobe pulmonary atelectasis,A. right lower lobe pulmonary atelectasis,1,0
+joint,chexbench,chexbench_openi_0303,A,A. left upper lobe pulmonary atelectasis,A. left upper lobe pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0304,B,B. left lower lobe pulmonary atelectasis,B. left lower lobe pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0305,B,A. left lower lobe pulmonary atelectasis,B,0,1
+joint,chexbench,chexbench_openi_0306,A,B. left lower lobe pulmonary atelectasis,A. left upper lobe pulmonary atelectasis,0,1
+joint,chexbench,chexbench_openi_0307,B,B. right lower lobe pulmonary atelectasis,A. right upper lobe pulmonary atelectasis,1,0
+joint,chexbench,chexbench_openi_0308,B,B. right lower lobe pulmonary atelectasis,B. right lower lobe pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0309,B,A. left upper lobe pulmonary atelectasis,A,0,0
+joint,chexbench,chexbench_openi_0310,B,B. right lower lobe pulmonary atelectasis,B. right lower lobe pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0311,A,A. left lower lobe pulmonary atelectasis,A. left lower lobe pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0312,B,B. right lower lobe pulmonary atelectasis,B. right lower lobe pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0313,A,A. left upper lobe pulmonary atelectasis,A. left upper lobe pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0314,A,A. right lower lobe pulmonary atelectasis,B. right upper lobe pulmonary atelectasis,1,0
+joint,chexbench,chexbench_openi_0315,A,A. right lower lobe pulmonary atelectasis,B,1,0
+joint,chexbench,chexbench_openi_0316,B,B. right upper lobe pulmonary atelectasis,B. right upper lobe pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0317,B,B. right lower lobe pulmonary atelectasis,B. right lower lobe pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0318,A,A. right lower lobe pulmonary atelectasis,A. right lower lobe pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0319,A,A,A. left lower lobe pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0320,B,B. left lower lobe pulmonary atelectasis,B. left lower lobe pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0321,A,A. left lower lobe pulmonary atelectasis,A. left lower lobe pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0322,A,B. severe hyperdistention of the lung,B. severe hyperdistention of the lung,0,0
+joint,chexbench,chexbench_openi_0323,B,B. mild hyperdistention of the lung,B. mild hyperdistention of the lung,1,1
+joint,chexbench,chexbench_openi_0324,B,B. mild hyperdistention of the lung,A. severe hyperdistention of the lung,1,0
+joint,chexbench,chexbench_openi_0325,A,B. mildly hypoinflated lung,A. severely hypoinflated lung,0,1
+joint,chexbench,chexbench_openi_0326,A,A. mild scoliosis in thoracic vertebrae,A. mild scoliosis in thoracic vertebrae,1,1
+joint,chexbench,chexbench_openi_0327,A,A. mild cardiomegaly,B. severe cardiomegaly,1,0
+joint,chexbench,chexbench_openi_0328,A,A. mild degeneration of thoracic vertebrae,A. mild degeneration of thoracic vertebrae,1,1
+joint,chexbench,chexbench_openi_0329,B,B. mild cardiomegaly,B. mild cardiomegaly,1,1
+joint,chexbench,chexbench_openi_0330,A,A. mild degeneration of thoracic vertebrae,A. mild degeneration of thoracic vertebrae,1,1
+joint,chexbench,chexbench_openi_0331,B,B. mild cardiomegaly,B. mild cardiomegaly,1,1
+joint,chexbench,chexbench_openi_0332,B,B. mild cardiomegaly,B. mild cardiomegaly,1,1
+joint,chexbench,chexbench_openi_0333,A,A. mild cardiomegaly,A. mild cardiomegaly,1,1
+joint,chexbench,chexbench_openi_0334,B,B. mildly hypoinflated lung,B,1,1
+joint,chexbench,chexbench_openi_0335,B,B. mild degeneration of thoracic vertebrae,B. mild degeneration of thoracic vertebrae,1,1
+joint,chexbench,chexbench_openi_0336,B,B. mildly tortuous thoracic aorta,B. mildly tortuous thoracic aorta,1,1
+joint,chexbench,chexbench_openi_0337,A,A. mild aortic calcinosis,A. mild aortic calcinosis,1,1
+joint,chexbench,chexbench_openi_0338,B,B. mild hyperdistention of the lung,A. severe hyperdistention of the lung,1,0
+joint,chexbench,chexbench_openi_0339,B,B. mild cardiomegaly,B,1,1
+joint,chexbench,chexbench_openi_0340,B,B. mild bronchovascular markings,B. mild bronchovascular markings,1,1
+joint,chexbench,chexbench_openi_0341,A,A. mild hyperdistention of the lung,A. mild hyperdistention of the lung,1,1
+joint,chexbench,chexbench_openi_0342,A,A. mild scoliosis,A. mild scoliosis,1,1
+joint,chexbench,chexbench_openi_0343,B,B. mildly hypoinflated lung,B. mildly hypoinflated lung,1,1
+joint,chexbench,chexbench_openi_0344,A,A,A. mild cardiomegaly,1,1
+joint,chexbench,chexbench_openi_0345,A,A. mild degeneration of thoracic vertebrae,A. mild degeneration of thoracic vertebrae,1,1
+joint,chexbench,chexbench_openi_0346,B,B. mild cardiomegaly,B. mild cardiomegaly,1,1
+joint,chexbench,chexbench_openi_0347,B,B. mild hyperdistention of the lung,B. mild hyperdistention of the lung,1,1
+joint,chexbench,chexbench_openi_0348,A,A. mild degeneration of thoracic vertebrae,A. mild degeneration of thoracic vertebrae,1,1
+joint,chexbench,chexbench_openi_0349,B,B. mildly tortuous thoracic aorta,B. mildly tortuous thoracic aorta,1,1
+joint,chexbench,chexbench_openi_0350,A,A. mild degeneration of thoracic vertebrae,A. mild degeneration of thoracic vertebrae,1,1
+joint,chexbench,chexbench_openi_0351,B,B. mild bronchovascular markings,B. mild bronchovascular markings,1,1
+joint,chexbench,chexbench_openi_0352,B,B. mild cardiomegaly,B. mild cardiomegaly,1,1
+joint,chexbench,chexbench_openi_0353,B,B. mildly tortuous thoracic aorta,B. mildly tortuous thoracic aorta,1,1
+joint,chexbench,chexbench_openi_0354,A,B. mild atherosclerosis,B. mild atherosclerosis,0,0
+joint,chexbench,chexbench_openi_0355,A,B. mild cardiomegaly,B. mild cardiomegaly,0,0
+joint,chexbench,chexbench_openi_0356,B,A. mildly tortuous thoracic aorta,A. mildly tortuous thoracic aorta,0,0
+joint,chexbench,chexbench_openi_0357,A,A. severe cardiomegaly,B. mild cardiomegaly,1,0
+joint,chexbench,chexbench_openi_0358,A,B. mildly hypoinflated lung,B. mildly hypoinflated lung,0,0
+joint,chexbench,chexbench_openi_0359,B,B. severe left lung pulmonary atelectasis,B. severe left lung pulmonary atelectasis,1,1
+joint,chexbench,chexbench_openi_0360,B,B. severely hypoinflated lung,A. mildly hypoinflated lung,1,0
+joint,chexbench,chexbench_openi_0361,B,A. mildly hypoinflated lung,A. mildly hypoinflated lung,0,0
+joint,chexbench,chexbench_openi_0362,A,A. severe cardiomegaly,B. mild cardiomegaly,1,0
+joint,chexbench,chexbench_openi_0363,B,A. mild cardiomegaly,A. mild cardiomegaly,0,0
+joint,chexbench,chexbench_openi_0364,B,B. severe scoliosis,A. mild scoliosis,1,0
+joint,chexbench,chexbench_openi_0365,B,B. severely hypoinflated lung,A. mildly hypoinflated lung,1,0
+joint,chexbench,chexbench_openi_0366,B,A. mild cardiomegaly,A. mild cardiomegaly,0,0
+joint,chexbench,chexbench_openi_0367,A,B. mild left lung pulmonary atelectasis,B. mild left lung pulmonary atelectasis,0,0
+joint,chexbench,chexbench_openi_0368,B,A. mild hyperdistention of the lung,A. mild hyperdistention of the lung,0,0
+joint,chexbench,chexbench_openi_0369,A,B. mild cardiomegaly,B. mild cardiomegaly,0,0
+joint,chexbench,chexbench_openi_0370,B,B. severe cardiomegaly,A. mild cardiomegaly,1,0
+joint,chexbench,chexbench_openi_0371,A,B. mild cardiomegaly,B. mild cardiomegaly,0,0
+joint,chexbench,chexbench_openi_0372,A,B. mild hyperdistention of the lung,B. mild hyperdistention of the lung,0,0
+joint,chexbench,chexbench_openi_0373,A,B. mild degeneration of thoracic vertebrae,B. mild degeneration of thoracic vertebrae,0,0
+joint,chexbench,chexbench_openi_0374,A,B. mildly hypoinflated lung,B. mildly hypoinflated lung,0,0
+joint,chexbench,chexbench_openi_0375,B,A. mild thoracic aorta calcinosis,A. mild thoracic aorta calcinosis,0,0
+joint,chexbench,chexbench_openi_0376,A,A. severe cardiomegaly,A. severe cardiomegaly,1,1
+joint,chexbench,chexbench_openi_0377,B,A. mild degeneration of thoracic vertebrae,A. mild degeneration of thoracic vertebrae,0,0
+joint,chexbench,chexbench_openi_0378,A,B. mild cardiomegaly,B. mild cardiomegaly,0,0
+joint,chexbench,chexbench_openi_0379,A,B. mild cardiomegaly,A. severe cardiomegaly,0,1

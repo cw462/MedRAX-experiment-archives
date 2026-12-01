@@ -1,0 +1,8 @@
+﻿dataset,subset,n,seven,seven_verify,full,seven_corrected,seven_regressed,seven_net,seven_verify_corrected,seven_verify_regressed,seven_verify_net
+chexbench,openi,380,241,249,248,61,54,7,58,59,-1
+chexbench,rad_restruct,115,75,76,83,11,3,8,12,5,7
+chexbench,slake,123,112,113,117,6,1,5,5,1,4
+chexbench,all,618,428,438,448,78,58,20,75,65,10
+slake,all,114,103,104,105,5,3,2,6,5,1
+vqarad,all,116,95,92,96,4,3,1,6,2,4
+overall,all,848,626,634,649,87,64,23,87,72,15

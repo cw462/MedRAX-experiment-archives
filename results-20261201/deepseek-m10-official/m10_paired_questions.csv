@@ -1,0 +1,1697 @@
+﻿control,dataset,question_id,exposed,before,after,corrected,regressed,net
+M10 baseline,chexbench,chexbench_rad_restruct_0123,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0124,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0125,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_rad_restruct_0126,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0127,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0128,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0129,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0130,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0131,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0132,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0133,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_rad_restruct_0134,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0135,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0136,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0137,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0138,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0139,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0140,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0141,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0142,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0143,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0144,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0145,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_rad_restruct_0146,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0147,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0148,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0149,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0150,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0151,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0152,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0153,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0154,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0155,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0156,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0157,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0158,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0159,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_rad_restruct_0160,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0161,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_rad_restruct_0162,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0163,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0164,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0165,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0166,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0167,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0168,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0169,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0170,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0171,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0172,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0173,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0174,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0175,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0176,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0177,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0178,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0179,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0180,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0181,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0182,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0183,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0184,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0185,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0186,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0187,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0188,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0189,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0190,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0191,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0192,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0193,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0194,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0195,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0196,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0197,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0198,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0199,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_rad_restruct_0200,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0201,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0202,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_rad_restruct_0203,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0204,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0205,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_rad_restruct_0206,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0207,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0208,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_rad_restruct_0209,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_rad_restruct_0210,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0211,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0212,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0213,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0214,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0215,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0216,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0217,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0218,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0219,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0220,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0221,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0222,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_rad_restruct_0223,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0224,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0225,False,0,1,1,0,1
+M10 baseline,chexbench,chexbench_rad_restruct_0226,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0227,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_rad_restruct_0228,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0229,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0230,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0231,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0232,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_rad_restruct_0233,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_rad_restruct_0234,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_rad_restruct_0235,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_rad_restruct_0236,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_rad_restruct_0237,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_slake_0000,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0001,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_slake_0002,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0003,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0004,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_slake_0005,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_slake_0006,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0007,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0008,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0009,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0010,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0011,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0012,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0013,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0014,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0015,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0016,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0017,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0018,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0019,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0020,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0021,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0022,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_slake_0023,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0024,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0025,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0026,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0027,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0028,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0029,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_slake_0030,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0031,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0032,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0033,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0034,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0035,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0036,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0037,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0038,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0039,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0040,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0041,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0042,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_slake_0043,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0044,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0045,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0046,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0047,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0048,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0049,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0050,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0051,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0052,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0053,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0054,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0055,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0056,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0057,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0058,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0059,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0060,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0061,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0062,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0063,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0064,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0065,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0066,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0067,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0068,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0069,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0070,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_slake_0071,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0072,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0073,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0074,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0075,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0076,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0077,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0078,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0079,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0080,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0081,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0082,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0083,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0084,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0085,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0086,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0087,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0088,False,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_slake_0089,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0090,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0091,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0092,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0093,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0094,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0095,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0096,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0097,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0098,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0099,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0100,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0101,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0102,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0103,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0104,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0105,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0106,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0107,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0108,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0109,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0110,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0111,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0112,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0113,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0114,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0115,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0116,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0117,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0118,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0119,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0120,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0121,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_slake_0122,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0000,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0001,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0002,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0003,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0004,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0005,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0006,False,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0007,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0008,False,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0009,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0010,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0011,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0012,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0013,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0014,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0015,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0016,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0017,False,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0018,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0019,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0020,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0021,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0022,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0023,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0024,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0025,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0026,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0027,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0028,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0029,False,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0030,False,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0031,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0032,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0033,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0034,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0035,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0036,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0037,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0038,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0039,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0040,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0041,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0042,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0043,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0044,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0045,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0046,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0047,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0048,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0049,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0050,False,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0051,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0052,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0053,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0054,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0055,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0056,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0057,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0058,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0059,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0060,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0061,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0062,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0063,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0064,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0065,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0066,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0067,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0068,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0069,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0070,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0071,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0072,False,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0073,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0074,False,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0075,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0076,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0077,False,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0078,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0079,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0080,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0081,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0082,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0083,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0084,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0085,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0086,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0087,False,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0088,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0089,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0090,False,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0091,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0092,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0093,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0094,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0095,False,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0096,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0097,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0098,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0099,False,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0100,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0101,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0102,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0103,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0104,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0105,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0106,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0107,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0108,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0109,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0110,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0111,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0112,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0113,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0114,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0115,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0116,False,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0117,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0118,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0119,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0120,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0121,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0122,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0123,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0124,False,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0125,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0126,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0127,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0128,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0129,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0130,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0131,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0132,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0133,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0134,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0135,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0136,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0137,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0138,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0139,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0140,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0141,False,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0142,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0143,False,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0144,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0145,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0146,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0147,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0148,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0149,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0150,False,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0151,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0152,False,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0153,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0154,False,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0155,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0156,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0157,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0158,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0159,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0160,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0161,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0162,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0163,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0164,False,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0165,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0166,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0167,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0168,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0169,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0170,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0171,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0172,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0173,False,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0174,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0175,False,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0176,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0177,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0178,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0179,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0180,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0181,False,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0182,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0183,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0184,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0185,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0186,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0187,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0188,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0189,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0190,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0191,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0192,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0193,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0194,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0195,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0196,False,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0197,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0198,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0199,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0200,False,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0201,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0202,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0203,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0204,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0205,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0206,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0207,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0208,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0209,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0210,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0211,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0212,False,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0213,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0214,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0215,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0216,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0217,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0218,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0219,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0220,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0221,False,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0222,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0223,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0224,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0225,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0226,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0227,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0228,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0229,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0230,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0231,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0232,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0233,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0234,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0235,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0236,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0237,False,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0238,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0239,False,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0240,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0241,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0242,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0243,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0244,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0245,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0246,False,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0247,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0248,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0249,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0250,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0251,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0252,False,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0253,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0254,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0255,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0256,False,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0257,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0258,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0259,False,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0260,False,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0261,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0262,False,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0263,False,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0264,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0265,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0266,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0267,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0268,False,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0269,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0270,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0271,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0272,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0273,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0274,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0275,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0276,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0277,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0278,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0279,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0280,False,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0281,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0282,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0283,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0284,False,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0285,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0286,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0287,False,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0288,False,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0289,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0290,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0291,False,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0292,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0293,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0294,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0295,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0296,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0297,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0298,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0299,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0300,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0301,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0302,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0303,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0304,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0305,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0306,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0307,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0308,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0309,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0310,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0311,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0312,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0313,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0314,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0315,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0316,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0317,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0318,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0319,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0320,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0321,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0322,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0323,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0324,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0325,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0326,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0327,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0328,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0329,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0330,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0331,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0332,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0333,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0334,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0335,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0336,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0337,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0338,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0339,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0340,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0341,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0342,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0343,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0344,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0345,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0346,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0347,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0348,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0349,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0350,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0351,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0352,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0353,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0354,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0355,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0356,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0357,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0358,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0359,True,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0360,False,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0361,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0362,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0363,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0364,False,1,1,0,0,0
+M10 baseline,chexbench,chexbench_openi_0365,False,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0366,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0367,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0368,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0369,True,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0370,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0371,True,0,1,1,0,1
+M10 baseline,chexbench,chexbench_openi_0372,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0373,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0374,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0375,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0376,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0377,False,0,0,0,0,0
+M10 baseline,chexbench,chexbench_openi_0378,True,1,0,0,1,-1
+M10 baseline,chexbench,chexbench_openi_0379,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0123,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0124,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0125,True,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0126,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0127,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0128,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0129,True,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0130,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0131,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0132,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0133,True,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0134,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0135,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0136,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0137,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0138,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0139,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0140,True,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0141,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0142,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0143,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0144,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0145,True,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0146,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0147,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0148,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0149,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0150,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0151,False,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0152,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0153,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0154,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0155,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0156,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0157,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0158,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0159,True,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0160,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0161,True,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0162,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0163,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0164,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0165,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0166,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0167,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0168,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0169,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0170,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0171,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0172,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0173,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0174,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0175,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0176,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0177,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0178,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0179,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0180,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0181,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0182,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0183,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0184,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0185,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0186,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0187,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0188,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0189,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0190,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0191,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0192,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0193,True,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0194,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0195,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0196,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0197,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0198,True,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0199,True,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0200,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0201,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0202,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0203,True,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0204,True,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0205,True,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0206,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0207,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0208,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0209,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0210,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0211,True,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0212,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0213,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0214,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0215,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0216,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0217,True,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0218,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0219,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0220,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0221,False,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0222,True,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0223,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0224,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0225,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0226,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0227,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0228,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0229,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0230,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0231,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0232,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0233,True,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0234,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0235,True,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0236,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_rad_restruct_0237,True,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0000,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0001,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0002,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0003,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0004,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0005,True,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0006,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0007,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0008,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0009,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0010,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0011,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0012,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0013,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0014,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0015,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0016,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0017,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0018,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0019,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0020,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0021,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0022,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0023,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0024,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0025,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0026,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0027,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0028,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0029,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0030,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0031,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0032,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0033,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0034,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0035,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0036,True,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0037,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0038,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0039,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0040,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0041,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0042,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0043,True,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0044,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0045,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0046,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0047,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0048,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0049,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0050,False,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0051,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0052,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0053,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0054,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0055,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0056,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0057,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0058,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0059,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0060,True,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0061,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0062,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0063,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0064,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0065,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0066,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0067,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0068,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0069,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0070,True,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0071,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0072,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0073,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0074,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0075,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0076,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0077,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0078,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0079,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0080,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0081,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0082,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0083,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0084,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0085,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0086,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0087,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0088,False,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0089,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0090,True,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0091,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0092,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0093,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0094,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0095,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0096,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0097,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0098,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0099,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0100,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0101,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0102,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0103,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0104,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0105,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0106,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0107,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0108,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0109,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0110,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0111,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0112,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0113,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0114,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0115,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0116,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0117,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0118,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0119,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0120,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0121,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_slake_0122,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0000,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0001,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0002,True,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0003,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0004,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0005,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0006,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0007,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0008,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0009,False,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0010,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0011,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0012,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0013,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0014,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0015,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0016,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0017,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0018,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0019,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0020,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0021,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0022,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0023,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0024,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0025,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0026,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0027,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0028,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0029,False,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0030,False,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0031,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0032,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0033,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0034,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0035,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0036,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0037,False,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0038,False,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0039,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0040,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0041,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0042,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0043,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0044,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0045,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0046,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0047,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0048,False,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0049,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0050,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0051,True,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0052,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0053,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0054,True,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0055,True,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0056,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0057,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0058,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0059,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0060,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0061,False,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0062,True,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0063,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0064,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0065,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0066,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0067,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0068,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0069,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0070,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0071,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0072,False,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0073,True,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0074,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0075,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0076,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0077,False,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0078,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0079,False,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0080,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0081,False,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0082,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0083,False,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0084,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0085,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0086,False,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0087,False,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0088,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0089,False,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0090,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0091,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0092,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0093,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0094,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0095,False,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0096,True,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0097,True,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0098,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0099,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0100,True,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0101,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0102,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0103,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0104,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0105,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0106,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0107,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0108,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0109,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0110,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0111,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0112,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0113,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0114,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0115,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0116,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0117,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0118,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0119,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0120,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0121,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0122,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0123,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0124,False,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0125,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0126,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0127,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0128,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0129,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0130,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0131,False,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0132,False,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0133,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0134,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0135,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0136,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0137,False,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0138,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0139,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0140,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0141,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0142,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0143,False,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0144,True,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0145,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0146,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0147,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0148,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0149,True,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0150,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0151,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0152,False,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0153,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0154,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0155,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0156,False,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0157,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0158,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0159,True,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0160,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0161,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0162,False,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0163,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0164,False,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0165,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0166,True,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0167,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0168,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0169,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0170,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0171,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0172,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0173,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0174,True,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0175,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0176,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0177,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0178,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0179,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0180,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0181,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0182,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0183,True,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0184,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0185,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0186,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0187,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0188,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0189,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0190,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0191,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0192,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0193,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0194,True,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0195,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0196,False,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0197,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0198,False,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0199,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0200,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0201,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0202,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0203,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0204,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0205,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0206,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0207,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0208,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0209,False,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0210,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0211,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0212,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0213,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0214,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0215,True,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0216,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0217,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0218,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0219,True,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0220,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0221,False,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0222,True,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0223,True,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0224,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0225,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0226,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0227,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0228,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0229,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0230,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0231,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0232,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0233,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0234,False,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0235,True,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0236,True,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0237,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0238,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0239,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0240,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0241,True,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0242,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0243,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0244,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0245,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0246,False,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0247,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0248,True,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0249,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0250,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0251,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0252,False,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0253,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0254,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0255,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0256,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0257,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0258,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0259,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0260,False,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0261,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0262,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0263,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0264,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0265,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0266,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0267,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0268,False,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0269,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0270,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0271,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0272,False,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0273,False,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0274,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0275,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0276,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0277,False,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0278,True,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0279,False,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0280,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0281,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0282,False,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0283,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0284,False,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0285,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0286,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0287,False,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0288,False,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0289,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0290,True,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0291,False,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0292,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0293,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0294,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0295,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0296,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0297,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0298,True,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0299,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0300,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0301,True,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0302,True,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0303,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0304,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0305,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0306,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0307,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0308,True,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0309,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0310,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0311,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0312,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0313,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0314,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0315,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0316,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0317,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0318,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0319,True,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0320,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0321,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0322,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0323,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0324,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0325,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0326,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0327,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0328,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0329,True,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0330,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0331,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0332,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0333,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0334,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0335,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0336,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0337,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0338,False,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0339,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0340,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0341,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0342,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0343,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0344,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0345,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0346,True,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0347,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0348,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0349,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0350,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0351,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0352,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0353,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0354,False,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0355,True,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0356,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0357,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0358,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0359,True,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0360,False,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0361,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0362,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0363,True,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0364,False,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0365,False,0,1,1,0,1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0366,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0367,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0368,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0369,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0370,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0371,True,1,1,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0372,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0373,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0374,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0375,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0376,True,1,0,0,1,-1
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0377,False,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0378,True,0,0,0,0,0
+M5 with heatmaps and boxes,chexbench,chexbench_openi_0379,True,0,1,1,0,1
+M10 baseline,slake,slake_11970,True,1,1,0,0,0
+M10 baseline,slake,slake_11971,True,0,0,0,0,0
+M10 baseline,slake,slake_11982,True,0,1,1,0,1
+M10 baseline,slake,slake_11986,True,1,1,0,0,0
+M10 baseline,slake,slake_11989,True,1,1,0,0,0
+M10 baseline,slake,slake_11993,True,1,1,0,0,0
+M10 baseline,slake,slake_11996,True,0,0,0,0,0
+M10 baseline,slake,slake_12000,True,1,1,0,0,0
+M10 baseline,slake,slake_12003,True,1,1,0,0,0
+M10 baseline,slake,slake_12007,True,1,1,0,0,0
+M10 baseline,slake,slake_12008,True,1,1,0,0,0
+M10 baseline,slake,slake_12011,True,0,0,0,0,0
+M10 baseline,slake,slake_12015,True,1,0,0,1,-1
+M10 baseline,slake,slake_12018,True,1,1,0,0,0
+M10 baseline,slake,slake_12022,True,1,1,0,0,0
+M10 baseline,slake,slake_12025,True,0,0,0,0,0
+M10 baseline,slake,slake_12029,True,1,1,0,0,0
+M10 baseline,slake,slake_12030,True,1,1,0,0,0
+M10 baseline,slake,slake_12036,True,1,1,0,0,0
+M10 baseline,slake,slake_12037,True,0,1,1,0,1
+M10 baseline,slake,slake_12038,True,1,1,0,0,0
+M10 baseline,slake,slake_12041,True,1,0,0,1,-1
+M10 baseline,slake,slake_12045,True,1,1,0,0,0
+M10 baseline,slake,slake_12046,True,1,1,0,0,0
+M10 baseline,slake,slake_12052,True,1,1,0,0,0
+M10 baseline,slake,slake_12053,True,1,1,0,0,0
+M10 baseline,slake,slake_12054,True,1,1,0,0,0
+M10 baseline,slake,slake_12068,True,0,1,1,0,1
+M10 baseline,slake,slake_12072,True,1,1,0,0,0
+M10 baseline,slake,slake_12073,True,1,1,0,0,0
+M10 baseline,slake,slake_12074,True,1,1,0,0,0
+M10 baseline,slake,slake_12267,True,1,1,0,0,0
+M10 baseline,slake,slake_12271,True,1,1,0,0,0
+M10 baseline,slake,slake_12272,True,1,1,0,0,0
+M10 baseline,slake,slake_12273,True,1,1,0,0,0
+M10 baseline,slake,slake_12280,False,1,1,0,0,0
+M10 baseline,slake,slake_12285,False,1,1,0,0,0
+M10 baseline,slake,slake_12287,True,1,1,0,0,0
+M10 baseline,slake,slake_12288,True,1,0,0,1,-1
+M10 baseline,slake,slake_12294,False,1,1,0,0,0
+M10 baseline,slake,slake_12295,False,1,1,0,0,0
+M10 baseline,slake,slake_12297,True,1,1,0,0,0
+M10 baseline,slake,slake_12299,False,1,1,0,0,0
+M10 baseline,slake,slake_12300,False,1,1,0,0,0
+M10 baseline,slake,slake_12302,True,1,1,0,0,0
+M10 baseline,slake,slake_12303,False,1,0,0,1,-1
+M10 baseline,slake,slake_12310,False,0,0,0,0,0
+M10 baseline,slake,slake_12314,False,1,1,0,0,0
+M10 baseline,slake,slake_12316,True,1,1,0,0,0
+M10 baseline,slake,slake_12317,True,1,1,0,0,0
+M10 baseline,slake,slake_12318,True,1,1,0,0,0
+M10 baseline,slake,slake_12324,False,1,1,0,0,0
+M10 baseline,slake,slake_12327,True,1,1,0,0,0
+M10 baseline,slake,slake_12332,True,1,1,0,0,0
+M10 baseline,slake,slake_12333,True,1,1,0,0,0
+M10 baseline,slake,slake_12340,False,1,1,0,0,0
+M10 baseline,slake,slake_12341,False,1,1,0,0,0
+M10 baseline,slake,slake_12347,True,0,0,0,0,0
+M10 baseline,slake,slake_12348,True,0,1,1,0,1
+M10 baseline,slake,slake_12355,False,1,1,0,0,0
+M10 baseline,slake,slake_12361,True,0,1,1,0,1
+M10 baseline,slake,slake_12363,False,1,1,0,0,0
+M10 baseline,slake,slake_12370,False,1,1,0,0,0
+M10 baseline,slake,slake_12376,True,0,1,1,0,1
+M10 baseline,slake,slake_12377,True,1,1,0,0,0
+M10 baseline,slake,slake_12378,True,1,1,0,0,0
+M10 baseline,slake,slake_12385,False,1,1,0,0,0
+M10 baseline,slake,slake_12391,True,1,0,0,1,-1
+M10 baseline,slake,slake_12392,True,0,1,1,0,1
+M10 baseline,slake,slake_12393,True,1,1,0,0,0
+M10 baseline,slake,slake_12399,False,1,1,0,0,0
+M10 baseline,slake,slake_12400,False,1,0,0,1,-1
+M10 baseline,slake,slake_12401,False,1,1,0,0,0
+M10 baseline,slake,slake_12406,True,0,0,0,0,0
+M10 baseline,slake,slake_12407,True,1,1,0,0,0
+M10 baseline,slake,slake_12408,True,1,1,0,0,0
+M10 baseline,slake,slake_12414,False,1,1,0,0,0
+M10 baseline,slake,slake_12416,False,1,1,0,0,0
+M10 baseline,slake,slake_12421,True,1,1,0,0,0
+M10 baseline,slake,slake_12422,True,1,1,0,0,0
+M10 baseline,slake,slake_12423,True,0,0,0,0,0
+M10 baseline,slake,slake_12429,False,1,1,0,0,0
+M10 baseline,slake,slake_12436,True,1,1,0,0,0
+M10 baseline,slake,slake_12437,True,1,1,0,0,0
+M10 baseline,slake,slake_12438,True,1,1,0,0,0
+M10 baseline,slake,slake_12444,False,1,1,0,0,0
+M10 baseline,slake,slake_12447,True,0,0,0,0,0
+M10 baseline,slake,slake_12451,True,1,1,0,0,0
+M10 baseline,slake,slake_12452,True,1,1,0,0,0
+M10 baseline,slake,slake_12453,True,1,1,0,0,0
+M10 baseline,slake,slake_12460,False,1,1,0,0,0
+M10 baseline,slake,slake_12465,False,1,1,0,0,0
+M10 baseline,slake,slake_12466,True,0,1,1,0,1
+M10 baseline,slake,slake_12467,True,1,1,0,0,0
+M10 baseline,slake,slake_12468,True,1,1,0,0,0
+M10 baseline,slake,slake_12475,False,1,1,0,0,0
+M10 baseline,slake,slake_12479,False,1,1,0,0,0
+M10 baseline,slake,slake_12482,True,1,1,0,0,0
+M10 baseline,slake,slake_12483,True,1,1,0,0,0
+M10 baseline,slake,slake_12489,False,1,1,0,0,0
+M10 baseline,slake,slake_12490,False,1,1,0,0,0
+M10 baseline,slake,slake_12496,True,0,1,1,0,1
+M10 baseline,slake,slake_12498,False,1,1,0,0,0
+M10 baseline,slake,slake_12504,False,1,1,0,0,0
+M10 baseline,slake,slake_12505,False,1,0,0,1,-1
+M10 baseline,slake,slake_12510,False,1,1,0,0,0
+M10 baseline,slake,slake_12511,True,1,1,0,0,0
+M10 baseline,slake,slake_12512,True,1,1,0,0,0
+M10 baseline,slake,slake_12513,True,1,1,0,0,0
+M10 baseline,slake,slake_12521,False,1,1,0,0,0
+M10 baseline,slake,slake_12524,False,1,1,0,0,0
+M10 baseline,slake,slake_12525,False,1,1,0,0,0
+M10 baseline,slake,slake_12527,True,1,1,0,0,0
+M10 baseline,slake,slake_12528,True,0,1,1,0,1
+M5 with heatmaps and boxes,slake,slake_11970,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_11971,True,0,0,0,0,0
+M5 with heatmaps and boxes,slake,slake_11982,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_11986,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_11989,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_11993,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_11996,True,1,0,0,1,-1
+M5 with heatmaps and boxes,slake,slake_12000,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12003,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12007,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12008,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12011,True,0,0,0,0,0
+M5 with heatmaps and boxes,slake,slake_12015,True,0,0,0,0,0
+M5 with heatmaps and boxes,slake,slake_12018,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12022,True,0,1,1,0,1
+M5 with heatmaps and boxes,slake,slake_12025,True,0,0,0,0,0
+M5 with heatmaps and boxes,slake,slake_12029,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12030,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12036,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12037,True,0,1,1,0,1
+M5 with heatmaps and boxes,slake,slake_12038,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12041,True,1,0,0,1,-1
+M5 with heatmaps and boxes,slake,slake_12045,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12046,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12052,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12053,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12054,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12068,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12072,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12073,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12074,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12267,True,0,1,1,0,1
+M5 with heatmaps and boxes,slake,slake_12271,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12272,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12273,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12280,False,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12285,False,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12287,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12288,True,1,0,0,1,-1
+M5 with heatmaps and boxes,slake,slake_12294,False,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12295,False,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12297,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12299,False,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12300,False,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12302,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12303,False,1,0,0,1,-1
+M5 with heatmaps and boxes,slake,slake_12310,False,1,0,0,1,-1
+M5 with heatmaps and boxes,slake,slake_12314,False,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12316,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12317,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12318,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12324,False,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12327,True,0,1,1,0,1
+M5 with heatmaps and boxes,slake,slake_12332,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12333,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12340,False,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12341,False,0,1,1,0,1
+M5 with heatmaps and boxes,slake,slake_12347,True,1,0,0,1,-1
+M5 with heatmaps and boxes,slake,slake_12348,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12355,False,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12361,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12363,False,0,1,1,0,1
+M5 with heatmaps and boxes,slake,slake_12370,False,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12376,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12377,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12378,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12385,False,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12391,True,1,0,0,1,-1
+M5 with heatmaps and boxes,slake,slake_12392,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12393,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12399,False,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12400,False,1,0,0,1,-1
+M5 with heatmaps and boxes,slake,slake_12401,False,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12406,True,1,0,0,1,-1
+M5 with heatmaps and boxes,slake,slake_12407,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12408,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12414,False,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12416,False,0,1,1,0,1
+M5 with heatmaps and boxes,slake,slake_12421,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12422,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12423,True,0,0,0,0,0
+M5 with heatmaps and boxes,slake,slake_12429,False,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12436,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12437,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12438,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12444,False,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12447,True,0,0,0,0,0
+M5 with heatmaps and boxes,slake,slake_12451,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12452,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12453,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12460,False,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12465,False,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12466,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12467,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12468,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12475,False,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12479,False,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12482,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12483,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12489,False,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12490,False,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12496,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12498,False,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12504,False,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12505,False,1,0,0,1,-1
+M5 with heatmaps and boxes,slake,slake_12510,False,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12511,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12512,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12513,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12521,False,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12524,False,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12525,False,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12527,True,1,1,0,0,0
+M5 with heatmaps and boxes,slake,slake_12528,True,1,1,0,0,0
+M10 baseline,vqarad,vqarad_10,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_12,False,1,0,0,1,-1
+M10 baseline,vqarad,vqarad_23,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_31,False,0,0,0,0,0
+M10 baseline,vqarad,vqarad_32,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_33,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_34,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_35,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_36,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_41,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_104,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_105,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_112,False,0,0,0,0,0
+M10 baseline,vqarad,vqarad_113,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_116,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_117,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_123,False,0,0,0,0,0
+M10 baseline,vqarad,vqarad_124,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_136,True,0,1,1,0,1
+M10 baseline,vqarad,vqarad_137,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_161,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_162,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_165,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_166,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_185,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_258,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_259,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_298,False,0,0,0,0,0
+M10 baseline,vqarad,vqarad_299,False,0,0,0,0,0
+M10 baseline,vqarad,vqarad_325,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_326,True,1,1,0,0,0
+M10 baseline,vqarad,vqarad_370,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_371,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_374,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_376,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_377,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_394,False,0,0,0,0,0
+M10 baseline,vqarad,vqarad_415,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_441,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_446,True,0,0,0,0,0
+M10 baseline,vqarad,vqarad_456,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_481,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_515,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_574,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_648,False,0,0,0,0,0
+M10 baseline,vqarad,vqarad_649,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_650,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_651,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_654,False,0,1,1,0,1
+M10 baseline,vqarad,vqarad_655,True,1,1,0,0,0
+M10 baseline,vqarad,vqarad_664,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_665,True,1,1,0,0,0
+M10 baseline,vqarad,vqarad_685,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_686,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_727,False,1,0,0,1,-1
+M10 baseline,vqarad,vqarad_728,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_791,True,1,0,0,1,-1
+M10 baseline,vqarad,vqarad_847,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_923,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_924,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_982,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_988,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_989,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_992,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1062,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1063,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1121,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1130,False,0,0,0,0,0
+M10 baseline,vqarad,vqarad_1131,False,0,0,0,0,0
+M10 baseline,vqarad,vqarad_1141,True,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1142,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1203,False,0,1,1,0,1
+M10 baseline,vqarad,vqarad_1226,True,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1227,True,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1236,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1237,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1247,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1256,False,0,0,0,0,0
+M10 baseline,vqarad,vqarad_1279,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1280,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1301,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1302,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1354,False,0,1,1,0,1
+M10 baseline,vqarad,vqarad_1355,True,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1394,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1395,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1477,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1478,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1504,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1505,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1533,False,0,0,0,0,0
+M10 baseline,vqarad,vqarad_1547,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1591,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1593,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1606,True,0,0,0,0,0
+M10 baseline,vqarad,vqarad_1615,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1628,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1632,True,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1641,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1677,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1690,False,0,0,0,0,0
+M10 baseline,vqarad,vqarad_1714,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1717,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1722,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1724,False,0,1,1,0,1
+M10 baseline,vqarad,vqarad_1729,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1747,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1748,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1873,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1874,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1875,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1876,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1947,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1948,False,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1997,True,1,1,0,0,0
+M10 baseline,vqarad,vqarad_1998,True,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_10,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_12,False,1,0,0,1,-1
+M5 with heatmaps and boxes,vqarad,vqarad_23,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_31,False,0,0,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_32,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_33,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_34,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_35,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_36,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_41,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_104,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_105,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_112,False,0,0,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_113,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_116,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_117,False,0,1,1,0,1
+M5 with heatmaps and boxes,vqarad,vqarad_123,False,1,0,0,1,-1
+M5 with heatmaps and boxes,vqarad,vqarad_124,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_136,True,0,1,1,0,1
+M5 with heatmaps and boxes,vqarad,vqarad_137,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_161,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_162,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_165,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_166,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_185,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_258,False,0,1,1,0,1
+M5 with heatmaps and boxes,vqarad,vqarad_259,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_298,False,1,0,0,1,-1
+M5 with heatmaps and boxes,vqarad,vqarad_299,False,0,0,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_325,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_326,True,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_370,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_371,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_374,False,0,1,1,0,1
+M5 with heatmaps and boxes,vqarad,vqarad_376,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_377,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_394,False,0,0,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_415,False,0,1,1,0,1
+M5 with heatmaps and boxes,vqarad,vqarad_441,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_446,True,1,0,0,1,-1
+M5 with heatmaps and boxes,vqarad,vqarad_456,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_481,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_515,False,0,1,1,0,1
+M5 with heatmaps and boxes,vqarad,vqarad_574,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_648,False,0,0,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_649,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_650,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_651,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_654,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_655,True,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_664,False,0,1,1,0,1
+M5 with heatmaps and boxes,vqarad,vqarad_665,True,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_685,False,0,1,1,0,1
+M5 with heatmaps and boxes,vqarad,vqarad_686,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_727,False,1,0,0,1,-1
+M5 with heatmaps and boxes,vqarad,vqarad_728,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_791,True,1,0,0,1,-1
+M5 with heatmaps and boxes,vqarad,vqarad_847,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_923,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_924,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_982,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_988,False,0,1,1,0,1
+M5 with heatmaps and boxes,vqarad,vqarad_989,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_992,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1062,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1063,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1121,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1130,False,0,0,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1131,False,1,0,0,1,-1
+M5 with heatmaps and boxes,vqarad,vqarad_1141,True,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1142,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1203,False,0,1,1,0,1
+M5 with heatmaps and boxes,vqarad,vqarad_1226,True,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1227,True,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1236,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1237,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1247,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1256,False,0,0,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1279,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1280,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1301,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1302,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1354,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1355,True,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1394,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1395,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1477,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1478,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1504,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1505,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1533,False,0,0,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1547,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1591,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1593,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1606,True,0,0,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1615,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1628,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1632,True,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1641,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1677,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1690,False,0,0,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1714,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1717,False,0,1,1,0,1
+M5 with heatmaps and boxes,vqarad,vqarad_1722,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1724,False,0,1,1,0,1
+M5 with heatmaps and boxes,vqarad,vqarad_1729,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1747,False,0,1,1,0,1
+M5 with heatmaps and boxes,vqarad,vqarad_1748,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1873,False,0,1,1,0,1
+M5 with heatmaps and boxes,vqarad,vqarad_1874,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1875,False,0,1,1,0,1
+M5 with heatmaps and boxes,vqarad,vqarad_1876,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1947,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1948,False,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1997,True,1,1,0,0,0
+M5 with heatmaps and boxes,vqarad,vqarad_1998,True,1,1,0,0,0

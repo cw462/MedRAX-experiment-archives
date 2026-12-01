@@ -1,0 +1,326 @@
+[
+  {
+    "question_id": "chexbench_openi_0007",
+    "model": "qwen",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.9187501072883606
+  },
+  {
+    "question_id": "chexbench_openi_0027",
+    "model": "qwen",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.7409622669219971
+  },
+  {
+    "question_id": "chexbench_openi_0043",
+    "model": "qwen",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.7607707381248474
+  },
+  {
+    "question_id": "chexbench_openi_0120",
+    "model": "qwen",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.8409897685050964
+  },
+  {
+    "question_id": "chexbench_openi_0146",
+    "model": "qwen",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.944122314453125
+  },
+  {
+    "question_id": "chexbench_openi_0149",
+    "model": "qwen",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.3334139585494995
+  },
+  {
+    "question_id": "chexbench_openi_0155",
+    "model": "qwen",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.341520220041275
+  },
+  {
+    "question_id": "chexbench_openi_0171",
+    "model": "qwen",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.9767158627510071
+  },
+  {
+    "question_id": "chexbench_openi_0179",
+    "model": "qwen",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.9515200257301331
+  },
+  {
+    "question_id": "chexbench_openi_0201",
+    "model": "qwen",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.48088422417640686
+  },
+  {
+    "question_id": "chexbench_openi_0202",
+    "model": "qwen",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.9596428871154785
+  },
+  {
+    "question_id": "chexbench_openi_0206",
+    "model": "qwen",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.8342054486274719
+  },
+  {
+    "question_id": "chexbench_openi_0208",
+    "model": "qwen",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.8180213570594788
+  },
+  {
+    "question_id": "chexbench_openi_0217",
+    "model": "qwen",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.7542625069618225
+  },
+  {
+    "question_id": "chexbench_openi_0243",
+    "model": "qwen",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.9746301174163818
+  },
+  {
+    "question_id": "chexbench_openi_0254",
+    "model": "qwen",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.4975349009037018
+  },
+  {
+    "question_id": "chexbench_openi_0264",
+    "model": "qwen",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.97026127576828
+  },
+  {
+    "question_id": "chexbench_openi_0289",
+    "model": "qwen",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.9199159145355225
+  },
+  {
+    "question_id": "chexbench_openi_0007",
+    "model": "deepseek",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.9187501072883606
+  },
+  {
+    "question_id": "chexbench_openi_0027",
+    "model": "deepseek",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.7409622669219971
+  },
+  {
+    "question_id": "chexbench_openi_0043",
+    "model": "deepseek",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.7607707381248474
+  },
+  {
+    "question_id": "chexbench_openi_0120",
+    "model": "deepseek",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.8409897685050964
+  },
+  {
+    "question_id": "chexbench_openi_0146",
+    "model": "deepseek",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.944122314453125
+  },
+  {
+    "question_id": "chexbench_openi_0149",
+    "model": "deepseek",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.3334139585494995
+  },
+  {
+    "question_id": "chexbench_openi_0155",
+    "model": "deepseek",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.341520220041275
+  },
+  {
+    "question_id": "chexbench_openi_0171",
+    "model": "deepseek",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.9767158627510071
+  },
+  {
+    "question_id": "chexbench_openi_0179",
+    "model": "deepseek",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.9515200257301331
+  },
+  {
+    "question_id": "chexbench_openi_0201",
+    "model": "deepseek",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.48088422417640686
+  },
+  {
+    "question_id": "chexbench_openi_0202",
+    "model": "deepseek",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.9596428871154785
+  },
+  {
+    "question_id": "chexbench_openi_0206",
+    "model": "deepseek",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.8342054486274719
+  },
+  {
+    "question_id": "chexbench_openi_0208",
+    "model": "deepseek",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.8180213570594788
+  },
+  {
+    "question_id": "chexbench_openi_0217",
+    "model": "deepseek",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.7542625069618225
+  },
+  {
+    "question_id": "chexbench_openi_0243",
+    "model": "deepseek",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.9746301174163818
+  },
+  {
+    "question_id": "chexbench_openi_0254",
+    "model": "deepseek",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.4975349009037018
+  },
+  {
+    "question_id": "chexbench_openi_0264",
+    "model": "deepseek",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.97026127576828
+  },
+  {
+    "question_id": "chexbench_openi_0289",
+    "model": "deepseek",
+    "original_images": 1,
+    "heatmap_images": 2,
+    "joint_images": 3,
+    "xraydar_images": 1,
+    "xraydar_effusion_probability": 0.9199159145355225
+  }
+]

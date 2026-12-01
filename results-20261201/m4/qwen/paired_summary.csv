@@ -1,0 +1,5 @@
+﻿dataset,n,baseline,expanded,corrected,regressed,net
+chexbench,618,447,453,68,62,6
+slake,114,105,107,6,4,2
+vqarad,116,94,91,3,6,-3
+overall,848,646,651,77,72,5

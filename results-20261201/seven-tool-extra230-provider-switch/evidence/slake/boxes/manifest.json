@@ -1,0 +1,1633 @@
+[
+  {
+    "question_id": "map0000",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        144,
+        667,
+        265,
+        798
+      ]
+    ],
+    "raw_bins": "<bin_140> <bin_651> <bin_259> <bin_779>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0001",
+    "prompt": "give the accurate bbox of consolidation",
+    "boxes": [
+      [
+        602,
+        548,
+        797,
+        692
+      ]
+    ],
+    "raw_bins": "<bin_587> <bin_535> <bin_778> <bin_675>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0002",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        602,
+        548,
+        828,
+        692
+      ]
+    ],
+    "raw_bins": "<bin_587> <bin_535> <bin_808> <bin_675>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0003",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        627,
+        667,
+        913,
+        895
+      ]
+    ],
+    "raw_bins": "<bin_612> <bin_651> <bin_891> <bin_873>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0004",
+    "prompt": "give the accurate bbox of consolidation",
+    "boxes": [
+      [
+        627,
+        623,
+        913,
+        875
+      ]
+    ],
+    "raw_bins": "<bin_612> <bin_608> <bin_891> <bin_854>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0005",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        627,
+        667,
+        913,
+        913
+      ]
+    ],
+    "raw_bins": "<bin_612> <bin_651> <bin_891> <bin_891>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0006",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        79,
+        586,
+        221,
+        731
+      ]
+    ],
+    "raw_bins": "<bin_77> <bin_572> <bin_216> <bin_713>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0007",
+    "prompt": "give the accurate bbox of consolidation",
+    "boxes": [
+      [
+        586,
+        513,
+        905,
+        712
+      ]
+    ],
+    "raw_bins": "<bin_572> <bin_500> <bin_883> <bin_695>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0008",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [],
+    "raw_bins": "",
+    "raw_text": "indicating mild to moderate enlargement of the cardiac silhouette . the mediastinal and hilar contours are normal . the pulmonary vasculature is normal . small bilateral pleural effusions are noted . there is minimal bibasilar atelectasis . no focal consolidation or pneumothorax is seen . there are no acute osseous abnormalities . no subdiaphragmatic free air is present . no acute cardiopulmonary abnormality . small bilateral pleural effusions .",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0009",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        66,
+        644,
+        144,
+        728
+      ]
+    ],
+    "raw_bins": "<bin_64> <bin_628> <bin_140> <bin_710>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0010",
+    "prompt": "give the accurate bbox of consolidation",
+    "boxes": [
+      [
+        109,
+        469,
+        366,
+        609
+      ]
+    ],
+    "raw_bins": "<bin_106> <bin_458> <bin_357> <bin_594>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0011",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        418,
+        259,
+        513,
+        402
+      ]
+    ],
+    "raw_bins": "<bin_408> <bin_253> <bin_500> <bin_392>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0012",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        114,
+        178,
+        431,
+        924
+      ]
+    ],
+    "raw_bins": "<bin_111> <bin_174> <bin_420> <bin_901>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0013",
+    "prompt": "give the accurate bbox of consolidation",
+    "boxes": [
+      [
+        516,
+        153,
+        864,
+        949
+      ]
+    ],
+    "raw_bins": "<bin_503> <bin_149> <bin_843> <bin_926>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0014",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        141,
+        178,
+        420,
+        875
+      ]
+    ],
+    "raw_bins": "<bin_138> <bin_174> <bin_410> <bin_854>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0015",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        813,
+        615,
+        891,
+        672
+      ]
+    ],
+    "raw_bins": "<bin_793> <bin_600> <bin_869> <bin_656>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0016",
+    "prompt": "give the accurate bbox of consolidation",
+    "boxes": [
+      [
+        629,
+        513,
+        831,
+        615
+      ]
+    ],
+    "raw_bins": "<bin_614> <bin_500> <bin_811> <bin_600>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0017",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        602,
+        513,
+        821,
+        615
+      ]
+    ],
+    "raw_bins": "<bin_587> <bin_500> <bin_801> <bin_600>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0018",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        77,
+        653,
+        144,
+        749
+      ]
+    ],
+    "raw_bins": "<bin_75> <bin_637> <bin_140> <bin_731>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0019",
+    "prompt": "give the accurate bbox of consolidation",
+    "boxes": [
+      [
+        507,
+        507,
+        759,
+        731
+      ]
+    ],
+    "raw_bins": "<bin_495> <bin_495> <bin_740> <bin_713>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0020",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        516,
+        516,
+        759,
+        712
+      ]
+    ],
+    "raw_bins": "<bin_503> <bin_503> <bin_740> <bin_695>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0021",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        130,
+        667,
+        223,
+        798
+      ]
+    ],
+    "raw_bins": "<bin_127> <bin_651> <bin_218> <bin_779>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0022",
+    "prompt": "give the accurate bbox of consolidation",
+    "boxes": [
+      [
+        622,
+        431,
+        797,
+        722
+      ]
+    ],
+    "raw_bins": "<bin_607> <bin_420> <bin_778> <bin_704>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0023",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        722,
+        507,
+        825,
+        681
+      ]
+    ],
+    "raw_bins": "<bin_704> <bin_495> <bin_805> <bin_664>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0024",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        66,
+        699,
+        118,
+        749
+      ]
+    ],
+    "raw_bins": "<bin_64> <bin_682> <bin_115> <bin_731>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0025",
+    "prompt": "give the accurate bbox of consolidation",
+    "boxes": [
+      [
+        694,
+        468,
+        847,
+        543
+      ]
+    ],
+    "raw_bins": "<bin_677> <bin_457> <bin_826> <bin_530>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0026",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        365,
+        144,
+        476,
+        296
+      ]
+    ],
+    "raw_bins": "<bin_356> <bin_140> <bin_464> <bin_289>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0027",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        614,
+        623,
+        937,
+        875
+      ]
+    ],
+    "raw_bins": "<bin_599> <bin_608> <bin_914> <bin_854>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0028",
+    "prompt": "give the accurate bbox of consolidation",
+    "boxes": [
+      [
+        580,
+        247,
+        899,
+        834
+      ]
+    ],
+    "raw_bins": "<bin_566> <bin_241> <bin_877> <bin_814>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0029",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        601,
+        623,
+        913,
+        848
+      ]
+    ],
+    "raw_bins": "<bin_586> <bin_608> <bin_891> <bin_827>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0030",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        431,
+        478,
+        798,
+        743
+      ]
+    ],
+    "raw_bins": "<bin_420> <bin_466> <bin_779> <bin_725>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0031",
+    "prompt": "give the accurate bbox of consolidation",
+    "boxes": [
+      [
+        495,
+        267,
+        834,
+        772
+      ]
+    ],
+    "raw_bins": "<bin_483> <bin_260> <bin_814> <bin_753>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0032",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        513,
+        315,
+        839,
+        793
+      ]
+    ],
+    "raw_bins": "<bin_500> <bin_307> <bin_819> <bin_774>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0033",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        129,
+        469,
+        431,
+        775
+      ]
+    ],
+    "raw_bins": "<bin_126> <bin_458> <bin_420> <bin_756>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0034",
+    "prompt": "give the accurate bbox of consolidation",
+    "boxes": [
+      [
+        158,
+        469,
+        422,
+        677
+      ]
+    ],
+    "raw_bins": "<bin_154> <bin_458> <bin_412> <bin_660>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0035",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        185,
+        513,
+        397,
+        648
+      ]
+    ],
+    "raw_bins": "<bin_180> <bin_500> <bin_387> <bin_632>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0036",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        802,
+        654,
+        905,
+        789
+      ]
+    ],
+    "raw_bins": "<bin_782> <bin_638> <bin_883> <bin_770>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0037",
+    "prompt": "give the accurate bbox of consolidation",
+    "boxes": [
+      [
+        141,
+        178,
+        431,
+        433
+      ]
+    ],
+    "raw_bins": "<bin_138> <bin_174> <bin_420> <bin_422>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0038",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        96,
+        667,
+        201,
+        842
+      ]
+    ],
+    "raw_bins": "<bin_94> <bin_651> <bin_196> <bin_821>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0039",
+    "prompt": "give the accurate bbox of pneumothorax",
+    "boxes": [
+      [
+        145,
+        141,
+        431,
+        274
+      ]
+    ],
+    "raw_bins": "<bin_141> <bin_138> <bin_420> <bin_267>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0040",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        377,
+        374,
+        864,
+        681
+      ]
+    ],
+    "raw_bins": "<bin_368> <bin_365> <bin_843> <bin_664>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0041",
+    "prompt": "give the accurate bbox of consolidation",
+    "boxes": [
+      [
+        289,
+        431,
+        476,
+        653
+      ]
+    ],
+    "raw_bins": "<bin_282> <bin_420> <bin_464> <bin_637>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0042",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        614,
+        614,
+        866,
+        937
+      ]
+    ],
+    "raw_bins": "<bin_599> <bin_599> <bin_845> <bin_914>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0043",
+    "prompt": "give the accurate bbox of consolidation",
+    "boxes": [
+      [
+        659,
+        559,
+        846,
+        875
+      ]
+    ],
+    "raw_bins": "<bin_643> <bin_545> <bin_825> <bin_854>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0044",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        96,
+        586,
+        374,
+        735
+      ]
+    ],
+    "raw_bins": "<bin_94> <bin_572> <bin_365> <bin_717>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0045",
+    "prompt": "give the accurate bbox of consolidation",
+    "boxes": [
+      [
+        565,
+        431,
+        846,
+        632
+      ]
+    ],
+    "raw_bins": "<bin_551> <bin_420> <bin_825> <bin_617>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0046",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        585,
+        402,
+        839,
+        593
+      ]
+    ],
+    "raw_bins": "<bin_571> <bin_392> <bin_819> <bin_579>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0047",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        176,
+        743,
+        349,
+        875
+      ]
+    ],
+    "raw_bins": "<bin_172> <bin_725> <bin_340> <bin_854>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0048",
+    "prompt": "give the accurate bbox of consolidation",
+    "boxes": [
+      [
+        170,
+        667,
+        390,
+        857
+      ]
+    ],
+    "raw_bins": "<bin_166> <bin_651> <bin_380> <bin_836>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0049",
+    "prompt": "give the accurate bbox of pneumonia",
+    "boxes": [
+      [
+        176,
+        623,
+        390,
+        875
+      ]
+    ],
+    "raw_bins": "<bin_172> <bin_608> <bin_380> <bin_854>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0050",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        803,
+        614,
+        876,
+        712
+      ]
+    ],
+    "raw_bins": "<bin_783> <bin_599> <bin_855> <bin_695>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0051",
+    "prompt": "give the accurate bbox of consolidation",
+    "boxes": [
+      [
+        601,
+        431,
+        846,
+        653
+      ]
+    ],
+    "raw_bins": "<bin_586> <bin_420> <bin_825> <bin_637>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0052",
+    "prompt": "give the accurate bbox of cardiomegaly",
+    "boxes": [
+      [
+        379,
+        416,
+        830,
+        669
+      ]
+    ],
+    "raw_bins": "<bin_370> <bin_406> <bin_810> <bin_653>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0053",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        605,
+        634,
+        864,
+        798
+      ]
+    ],
+    "raw_bins": "<bin_590> <bin_619> <bin_843> <bin_779>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0054",
+    "prompt": "give the accurate bbox of consolidation",
+    "boxes": [
+      [
+        602,
+        634,
+        866,
+        834
+      ]
+    ],
+    "raw_bins": "<bin_587> <bin_619> <bin_845> <bin_814>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0055",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        779,
+        638,
+        866,
+        712
+      ]
+    ],
+    "raw_bins": "<bin_760> <bin_622> <bin_845> <bin_695>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0056",
+    "prompt": "give the accurate bbox of consolidation",
+    "boxes": [
+      [
+        765,
+        625,
+        846,
+        712
+      ]
+    ],
+    "raw_bins": "<bin_746> <bin_610> <bin_825> <bin_695>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0057",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        833,
+        820,
+        905,
+        905
+      ]
+    ],
+    "raw_bins": "<bin_813> <bin_800> <bin_883> <bin_883>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0058",
+    "prompt": "give the accurate bbox of nodule",
+    "boxes": [
+      [
+        792,
+        632,
+        847,
+        653
+      ]
+    ],
+    "raw_bins": "<bin_773> <bin_617> <bin_826> <bin_637>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0059",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        160,
+        839,
+        223,
+        905
+      ]
+    ],
+    "raw_bins": "<bin_156> <bin_819> <bin_218> <bin_883>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0060",
+    "prompt": "give the accurate bbox of consolidation",
+    "boxes": [
+      [
+        324,
+        172,
+        409,
+        296
+      ]
+    ],
+    "raw_bins": "<bin_316> <bin_168> <bin_399> <bin_289>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0061",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        357,
+        178,
+        458,
+        339
+      ]
+    ],
+    "raw_bins": "<bin_348> <bin_174> <bin_447> <bin_331>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0062",
+    "prompt": "give the accurate bbox of nodule",
+    "boxes": [
+      [
+        324,
+        267,
+        356,
+        312
+      ]
+    ],
+    "raw_bins": "<bin_316> <bin_260> <bin_347> <bin_304>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0063",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        577,
+        148,
+        749,
+        296
+      ]
+    ],
+    "raw_bins": "<bin_563> <bin_144> <bin_731> <bin_289>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0064",
+    "prompt": "give the accurate bbox of consolidation",
+    "boxes": [
+      [
+        577,
+        144,
+        749,
+        296
+      ]
+    ],
+    "raw_bins": "<bin_563> <bin_140> <bin_731> <bin_289>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0065",
+    "prompt": "give the accurate bbox of pneumothorax",
+    "boxes": [
+      [
+        548,
+        94,
+        803,
+        274
+      ]
+    ],
+    "raw_bins": "<bin_535> <bin_92> <bin_783> <bin_267>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0066",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        833,
+        684,
+        895,
+        749
+      ]
+    ],
+    "raw_bins": "<bin_813> <bin_667> <bin_873> <bin_731>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0067",
+    "prompt": "give the accurate bbox of consolidation",
+    "boxes": [
+      [
+        632,
+        201,
+        803,
+        374
+      ]
+    ],
+    "raw_bins": "<bin_617> <bin_196> <bin_783> <bin_365>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0068",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        598,
+        220,
+        803,
+        402
+      ]
+    ],
+    "raw_bins": "<bin_583> <bin_215> <bin_783> <bin_392>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0069",
+    "prompt": "give the accurate bbox of pneumothorax",
+    "boxes": [
+      [
+        564,
+        114,
+        854,
+        296
+      ]
+    ],
+    "raw_bins": "<bin_550> <bin_111> <bin_833> <bin_289>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0070",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        694,
+        315,
+        797,
+        418
+      ]
+    ],
+    "raw_bins": "<bin_677> <bin_307> <bin_778> <bin_408>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0071",
+    "prompt": "give the accurate bbox of consolidation",
+    "boxes": [
+      [
+        736,
+        431,
+        846,
+        513
+      ]
+    ],
+    "raw_bins": "<bin_718> <bin_420> <bin_825> <bin_500>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0072",
+    "prompt": "give the accurate bbox of nodule",
+    "boxes": [
+      [
+        677,
+        301,
+        731,
+        379
+      ]
+    ],
+    "raw_bins": "<bin_660> <bin_294> <bin_713> <bin_370>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0073",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        285,
+        548,
+        476,
+        712
+      ]
+    ],
+    "raw_bins": "<bin_278> <bin_535> <bin_464> <bin_695>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0074",
+    "prompt": "give the accurate bbox of consolidation",
+    "boxes": [
+      [
+        565,
+        431,
+        846,
+        735
+      ]
+    ],
+    "raw_bins": "<bin_551> <bin_420> <bin_825> <bin_717>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0075",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        229,
+        652,
+        327,
+        735
+      ]
+    ],
+    "raw_bins": "<bin_223> <bin_636> <bin_319> <bin_717>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0076",
+    "prompt": "give the accurate bbox of pneumonia",
+    "boxes": [
+      [
+        547,
+        431,
+        841,
+        731
+      ]
+    ],
+    "raw_bins": "<bin_534> <bin_420> <bin_820> <bin_713>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0077",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        251,
+        335,
+        397,
+        438
+      ]
+    ],
+    "raw_bins": "<bin_245> <bin_327> <bin_387> <bin_427>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0078",
+    "prompt": "give the accurate bbox of consolidation",
+    "boxes": [
+      [
+        251,
+        340,
+        397,
+        462
+      ]
+    ],
+    "raw_bins": "<bin_245> <bin_332> <bin_387> <bin_451>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0079",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        172,
+        798,
+        223,
+        846
+      ]
+    ],
+    "raw_bins": "<bin_168> <bin_779> <bin_218> <bin_825>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0080",
+    "prompt": "give the accurate bbox of pneumonia",
+    "boxes": [
+      [
+        223,
+        340,
+        397,
+        462
+      ]
+    ],
+    "raw_bins": "<bin_218> <bin_332> <bin_387> <bin_451>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0081",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        149,
+        431,
+        462,
+        735
+      ]
+    ],
+    "raw_bins": "<bin_145> <bin_420> <bin_451> <bin_717>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0082",
+    "prompt": "give the accurate bbox of consolidation",
+    "boxes": [
+      [
+        158,
+        431,
+        438,
+        712
+      ]
+    ],
+    "raw_bins": "<bin_154> <bin_420> <bin_427> <bin_695>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0083",
+    "prompt": "give the accurate bbox of pneumonia",
+    "boxes": [
+      [
+        168,
+        416,
+        449,
+        735
+      ]
+    ],
+    "raw_bins": "<bin_164> <bin_406> <bin_438> <bin_717>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0084",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        144,
+        586,
+        267,
+        712
+      ]
+    ],
+    "raw_bins": "<bin_140> <bin_572> <bin_260> <bin_695>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0085",
+    "prompt": "give the accurate bbox of consolidation",
+    "boxes": [
+      [
+        555,
+        267,
+        820,
+        747
+      ]
+    ],
+    "raw_bins": "<bin_541> <bin_260> <bin_800> <bin_729>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0086",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        597,
+        614,
+        905,
+        820
+      ]
+    ],
+    "raw_bins": "<bin_582> <bin_599> <bin_883> <bin_800>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0087",
+    "prompt": "give the accurate bbox of consolidation",
+    "boxes": [
+      [
+        601,
+        559,
+        896,
+        749
+      ]
+    ],
+    "raw_bins": "<bin_586> <bin_545> <bin_874> <bin_731>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0088",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        629,
+        598,
+        895,
+        735
+      ]
+    ],
+    "raw_bins": "<bin_614> <bin_583> <bin_873> <bin_717>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0089",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        110,
+        517,
+        387,
+        924
+      ]
+    ],
+    "raw_bins": "<bin_107> <bin_504> <bin_378> <bin_901>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  },
+  {
+    "question_id": "map0090",
+    "prompt": "give the accurate bbox of consolidation",
+    "boxes": [
+      [
+        112,
+        478,
+        387,
+        875
+      ]
+    ],
+    "raw_bins": "<bin_109> <bin_466> <bin_378> <bin_854>",
+    "raw_text": "",
+    "size": [
+      1024,
+      1024
+    ]
+  }
+]

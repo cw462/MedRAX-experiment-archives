@@ -1,0 +1,154 @@
+[
+  {
+    "question_id": "iu_effusion_1845",
+    "images": [
+      "images/1845_IM-0548-4004.dcm.png"
+    ],
+    "view": "frontal",
+    "phrase": "pleural effusion"
+  },
+  {
+    "question_id": "iu_effusion_1792",
+    "images": [
+      "images/1792_IM-0515-1001.dcm.png"
+    ],
+    "view": "frontal",
+    "phrase": "pleural effusion"
+  },
+  {
+    "question_id": "iu_effusion_3666",
+    "images": [
+      "images/3666_IM-1824-1001.dcm.png"
+    ],
+    "view": "frontal",
+    "phrase": "pleural effusion"
+  },
+  {
+    "question_id": "iu_effusion_2752",
+    "images": [
+      "images/2752_IM-1202-0001-0001.dcm.png"
+    ],
+    "view": "frontal",
+    "phrase": "pleural effusion"
+  },
+  {
+    "question_id": "iu_effusion_1383",
+    "images": [
+      "images/1383_IM-0245-1001.dcm.png"
+    ],
+    "view": "frontal",
+    "phrase": "pleural effusion"
+  },
+  {
+    "question_id": "iu_effusion_3595",
+    "images": [
+      "images/3595_IM-1773-0001-0001.dcm.png"
+    ],
+    "view": "frontal",
+    "phrase": "pleural effusion"
+  },
+  {
+    "question_id": "iu_effusion_188",
+    "images": [
+      "images/188_IM-0569-1001.dcm.png"
+    ],
+    "view": "frontal",
+    "phrase": "pleural effusion"
+  },
+  {
+    "question_id": "iu_effusion_1678",
+    "images": [
+      "images/1678_IM-0447-0001-0001.dcm.png"
+    ],
+    "view": "frontal",
+    "phrase": "pleural effusion"
+  },
+  {
+    "question_id": "iu_effusion_3260",
+    "images": [
+      "images/3260_IM-1547-1001.dcm.png"
+    ],
+    "view": "frontal",
+    "phrase": "pleural effusion"
+  },
+  {
+    "question_id": "iu_effusion_3846",
+    "images": [
+      "images/3846_IM-1946-1001.dcm.png"
+    ],
+    "view": "frontal",
+    "phrase": "pleural effusion"
+  },
+  {
+    "question_id": "iu_effusion_2961",
+    "images": [
+      "images/2961_IM-1355-1001.dcm.png"
+    ],
+    "view": "frontal",
+    "phrase": "pleural effusion"
+  },
+  {
+    "question_id": "iu_effusion_677",
+    "images": [
+      "images/677_IM-2249-1001.dcm.png"
+    ],
+    "view": "frontal",
+    "phrase": "pleural effusion"
+  },
+  {
+    "question_id": "iu_effusion_1445",
+    "images": [
+      "images/1445_IM-0287-4004.dcm.png"
+    ],
+    "view": "frontal",
+    "phrase": "pleural effusion"
+  },
+  {
+    "question_id": "iu_effusion_3536",
+    "images": [
+      "images/3536_IM-1729-4004.dcm.png"
+    ],
+    "view": "frontal",
+    "phrase": "pleural effusion"
+  },
+  {
+    "question_id": "iu_effusion_576",
+    "images": [
+      "images/576_IM-2174-1001.dcm.png"
+    ],
+    "view": "frontal",
+    "phrase": "pleural effusion"
+  },
+  {
+    "question_id": "iu_effusion_1128",
+    "images": [
+      "images/1128_IM-0084-5001.dcm.png"
+    ],
+    "view": "frontal",
+    "phrase": "pleural effusion"
+  },
+  {
+    "question_id": "iu_effusion_1733",
+    "images": [
+      "images/1733_IM-0483-0001-0001.dcm.png"
+    ],
+    "view": "frontal",
+    "phrase": "pleural effusion"
+  },
+  {
+    "question_id": "iu_effusion_1704",
+    "images": [
+      "images/1704_IM-0464-1001.dcm.png"
+    ],
+    "view": "frontal",
+    "phrase": "pleural effusion"
+  },
+  {
+    "question_id": "iu_effusion_374",
+    "images": [
+      "images/374_IM-1868-1001.dcm.png"
+    ],
+    "view": "frontal",
+    "phrase": "pleural effusion"
+  }
+]

@@ -1,0 +1,15 @@
+﻿model,condition,dataset,exposure,n,baseline,added,corrected,regressed,net
+deepseek,joint,slake,all,114,98,101,12,9,3
+deepseek,joint,slake,supplied,78,64,68,10,6,4
+deepseek,joint,slake,not_supplied,36,34,33,2,3,-1
+deepseek,joint,vqarad,all,116,95,91,6,10,-4
+deepseek,joint,vqarad,supplied,14,13,12,0,1,-1
+deepseek,joint,vqarad,not_supplied,102,82,79,6,9,-3
+deepseek,joint,both,all,230,193,192,18,19,-1
+flash,xraydar,slake,all,114,102,108,9,3,6
+flash,xraydar,slake,supplied,81,71,76,7,2,5
+flash,xraydar,slake,not_supplied,33,31,32,2,1,1
+flash,xraydar,vqarad,all,116,95,92,7,10,-3
+flash,xraydar,vqarad,supplied,35,29,25,1,5,-4
+flash,xraydar,vqarad,not_supplied,81,66,67,6,5,1
+flash,xraydar,both,all,230,197,200,16,13,3

@@ -1,0 +1,13 @@
+﻿model,condition,questions,main_calls,tool_calls,failed_tool_calls
+qwen,original,19,50,19,1
+qwen,heatmap,19,47,13,0
+qwen,box,19,47,13,1
+qwen,joint,19,43,5,0
+qwen,xraydar,19,50,16,0
+qwen,previous_original,19,54,22,1
+deepseek,original,19,19,0,0
+deepseek,heatmap,19,19,0,0
+deepseek,box,19,19,0,0
+deepseek,joint,19,19,0,0
+deepseek,xraydar,19,19,0,0
+deepseek,previous_original,19,19,0,0

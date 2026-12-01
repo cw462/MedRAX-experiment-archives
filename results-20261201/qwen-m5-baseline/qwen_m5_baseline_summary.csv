@@ -1,0 +1,8 @@
+﻿dataset,subset,n,before,after,corrected,regressed,net
+chexbench,OpenI,380,258,255,45,48,-3
+chexbench,Rad-Restruct,115,73,83,17,7,10
+chexbench,SLAKE,123,117,114,2,5,-3
+chexbench,all,618,448,452,64,60,4
+slake,all,114,102,108,9,3,6
+vqarad,all,116,95,92,7,10,-3
+overall,all,848,645,652,80,73,7

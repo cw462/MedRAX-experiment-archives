@@ -1,0 +1,337 @@
+[
+  {
+    "question_id": "iu_effusion_1845",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        245,
+        1443,
+        419,
+        1597
+      ]
+    ],
+    "raw_bins": "<bin_98> <bin_704> <bin_168> <bin_779>",
+    "raw_text": "",
+    "size": [
+      2494,
+      2048
+    ]
+  },
+  {
+    "question_id": "iu_effusion_1792",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        1956,
+        1246,
+        2111,
+        1398
+      ]
+    ],
+    "raw_bins": "<bin_783> <bin_608> <bin_845> <bin_682>",
+    "raw_text": "",
+    "size": [
+      2496,
+      2048
+    ]
+  },
+  {
+    "question_id": "iu_effusion_3666",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        267,
+        939,
+        832,
+        1751
+      ]
+    ],
+    "raw_bins": "<bin_130> <bin_458> <bin_406> <bin_854>",
+    "raw_text": "",
+    "size": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "question_id": "iu_effusion_2752",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        480,
+        217,
+        1209,
+        1443
+      ]
+    ],
+    "raw_bins": "<bin_194> <bin_106> <bin_488> <bin_704>",
+    "raw_text": "",
+    "size": [
+      2474,
+      2048
+    ]
+  },
+  {
+    "question_id": "iu_effusion_1383",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        158,
+        1173,
+        361,
+        1470
+      ]
+    ],
+    "raw_bins": "<bin_77> <bin_572> <bin_176> <bin_717>",
+    "raw_text": "",
+    "size": [
+      2050,
+      2048
+    ]
+  },
+  {
+    "question_id": "iu_effusion_3595",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        1365,
+        1722,
+        1981,
+        1898
+      ]
+    ],
+    "raw_bins": "<bin_551> <bin_840> <bin_800> <bin_926>",
+    "raw_text": "",
+    "size": [
+      2474,
+      2048
+    ]
+  },
+  {
+    "question_id": "iu_effusion_188",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        1013,
+        939,
+        1634,
+        1692
+      ]
+    ],
+    "raw_bins": "<bin_494> <bin_458> <bin_797> <bin_825>",
+    "raw_text": "",
+    "size": [
+      2048,
+      2049
+    ]
+  },
+  {
+    "question_id": "iu_effusion_1678",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        154,
+        263,
+        855,
+        1634
+      ]
+    ],
+    "raw_bins": "<bin_75> <bin_106> <bin_417> <bin_660>",
+    "raw_text": "",
+    "size": [
+      2048,
+      2474
+    ]
+  },
+  {
+    "question_id": "iu_effusion_3260",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        1316,
+        775,
+        2109,
+        1587
+      ]
+    ],
+    "raw_bins": "<bin_526> <bin_378> <bin_843> <bin_774>",
+    "raw_text": "",
+    "size": [
+      2499,
+      2048
+    ]
+  },
+  {
+    "question_id": "iu_effusion_3846",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        1097,
+        866,
+        1753,
+        1360
+      ]
+    ],
+    "raw_bins": "<bin_535> <bin_420> <bin_855> <bin_660>",
+    "raw_text": "",
+    "size": [
+      2048,
+      2059
+    ]
+  },
+  {
+    "question_id": "iu_effusion_2961",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        228,
+        1205,
+        447,
+        1425
+      ]
+    ],
+    "raw_bins": "<bin_111> <bin_588> <bin_218> <bin_695>",
+    "raw_text": "",
+    "size": [
+      2048,
+      2048
+    ]
+  },
+  {
+    "question_id": "iu_effusion_677",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        291,
+        1209,
+        861,
+        1602
+      ]
+    ],
+    "raw_bins": "<bin_142> <bin_588> <bin_420> <bin_779>",
+    "raw_text": "",
+    "size": [
+      2048,
+      2054
+    ]
+  },
+  {
+    "question_id": "iu_effusion_1445",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        1497,
+        1015,
+        2136,
+        1560
+      ]
+    ],
+    "raw_bins": "<bin_599> <bin_495> <bin_855> <bin_761>",
+    "raw_text": "",
+    "size": [
+      2496,
+      2048
+    ]
+  },
+  {
+    "question_id": "iu_effusion_3536",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        1376,
+        1246,
+        2135,
+        1691
+      ]
+    ],
+    "raw_bins": "<bin_551> <bin_608> <bin_855> <bin_825>",
+    "raw_text": "",
+    "size": [
+      2494,
+      2048
+    ]
+  },
+  {
+    "question_id": "iu_effusion_576",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        350,
+        1210,
+        545,
+        1398
+      ]
+    ],
+    "raw_bins": "<bin_140> <bin_590> <bin_218> <bin_682>",
+    "raw_text": "",
+    "size": [
+      2496,
+      2048
+    ]
+  },
+  {
+    "question_id": "iu_effusion_1128",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        1667,
+        1564,
+        1874,
+        1891
+      ]
+    ],
+    "raw_bins": "<bin_813> <bin_637> <bin_914> <bin_770>",
+    "raw_text": "",
+    "size": [
+      2048,
+      2453
+    ]
+  },
+  {
+    "question_id": "iu_effusion_1733",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        1303,
+        402,
+        2263,
+        1831
+      ]
+    ],
+    "raw_bins": "<bin_526> <bin_196> <bin_914> <bin_893>",
+    "raw_text": "",
+    "size": [
+      2474,
+      2048
+    ]
+  },
+  {
+    "question_id": "iu_effusion_1704",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        166,
+        236,
+        927,
+        1499
+      ]
+    ],
+    "raw_bins": "<bin_75> <bin_115> <bin_420> <bin_731>",
+    "raw_text": "",
+    "size": [
+      2206,
+      2048
+    ]
+  },
+  {
+    "question_id": "iu_effusion_374",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [],
+    "raw_bins": "",
+    "raw_text": "Atelectasis, Lung Opacity, Pleural Effusion",
+    "size": [
+      2496,
+      2048
+    ]
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "model": "qwen",
+    "stratum": "frontal",
+    "n": 61,
+    "original_correct": 46,
+    "heatmap_correct": 45,
+    "corrected": 11,
+    "regressed": 12,
+    "net": -1,
+    "difference_pp": -1.64
+  },
+  {
+    "model": "qwen",
+    "stratum": "lateral",
+    "n": 59,
+    "original_correct": 30,
+    "heatmap_correct": 31,
+    "corrected": 8,
+    "regressed": 7,
+    "net": 1,
+    "difference_pp": 1.69
+  },
+  {
+    "model": "qwen",
+    "stratum": "all",
+    "n": 120,
+    "original_correct": 76,
+    "heatmap_correct": 76,
+    "corrected": 19,
+    "regressed": 19,
+    "net": 0,
+    "difference_pp": 0.0
+  },
+  {
+    "model": "deepseek",
+    "stratum": "frontal",
+    "n": 61,
+    "original_correct": 33,
+    "heatmap_correct": 38,
+    "corrected": 15,
+    "regressed": 10,
+    "net": 5,
+    "difference_pp": 8.2
+  },
+  {
+    "model": "deepseek",
+    "stratum": "lateral",
+    "n": 59,
+    "original_correct": 27,
+    "heatmap_correct": 27,
+    "corrected": 8,
+    "regressed": 8,
+    "net": 0,
+    "difference_pp": 0.0
+  },
+  {
+    "model": "deepseek",
+    "stratum": "all",
+    "n": 120,
+    "original_correct": 60,
+    "heatmap_correct": 65,
+    "corrected": 23,
+    "regressed": 18,
+    "net": 5,
+    "difference_pp": 4.17
+  }
+]

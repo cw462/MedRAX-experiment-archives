@@ -1,0 +1,2042 @@
+[
+  {
+    "ordinal": 1,
+    "question_id": "chexbench_openi_0002",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left base pulmonary atelectasis",
+      "B": "right base pulmonary atelectasis"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 2,
+    "question_id": "chexbench_openi_0004",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right base pulmonary atelectasis",
+      "B": "left base pulmonary atelectasis"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 3,
+    "question_id": "chexbench_openi_0007",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right pleural effusion",
+      "B": "left pleural effusion"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 4,
+    "question_id": "chexbench_openi_0008",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left lung opacity",
+      "B": "right lung opacity"
+    },
+    "reference": "B",
+    "answer": "A",
+    "choice": "A",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 5,
+    "question_id": "chexbench_openi_0010",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right lung opacity",
+      "B": "left lung opacity"
+    },
+    "reference": "B",
+    "answer": "A",
+    "choice": "A",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 6,
+    "question_id": "chexbench_openi_0011",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "large right pleural effusion",
+      "B": "large left pleural effusion"
+    },
+    "reference": "A",
+    "answer": "B",
+    "choice": "B",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 7,
+    "question_id": "chexbench_openi_0012",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "small left pleural effusion",
+      "B": "small right pleural effusion"
+    },
+    "reference": "B",
+    "answer": "A",
+    "choice": "A",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 8,
+    "question_id": "chexbench_openi_0015",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right base pulmonary atelectasis",
+      "B": "left base pulmonary atelectasis"
+    },
+    "reference": "B",
+    "answer": "A",
+    "choice": "A",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 9,
+    "question_id": "chexbench_openi_0019",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left lung opacity",
+      "B": "right lung opacity"
+    },
+    "reference": "A",
+    "answer": "B",
+    "choice": "B",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 10,
+    "question_id": "chexbench_openi_0021",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "small left pleural effusion",
+      "B": "small right pleural effusion"
+    },
+    "reference": "B",
+    "answer": "A",
+    "choice": "A",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 11,
+    "question_id": "chexbench_openi_0023",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left base pulmonary atelectasis",
+      "B": "right base pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 12,
+    "question_id": "chexbench_openi_0026",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left base pulmonary atelectasis",
+      "B": "right base pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 13,
+    "question_id": "chexbench_openi_0027",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left pleural effusion",
+      "B": "right pleural effusion"
+    },
+    "reference": "A",
+    "answer": "B",
+    "choice": "B",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 14,
+    "question_id": "chexbench_openi_0031",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "mild left lung pulmonary atelectasis",
+      "B": "mild right lung pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 15,
+    "question_id": "chexbench_openi_0032",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right base pulmonary atelectasis",
+      "B": "left base pulmonary atelectasis"
+    },
+    "reference": "B",
+    "answer": "A",
+    "choice": "A",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 16,
+    "question_id": "chexbench_openi_0034",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right base pulmonary atelectasis",
+      "B": "left base pulmonary atelectasis"
+    },
+    "reference": "B",
+    "answer": "A",
+    "choice": "A",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 17,
+    "question_id": "chexbench_openi_0040",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left lower lobe pulmonary atelectasis",
+      "B": "right lower lobe pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 18,
+    "question_id": "chexbench_openi_0041",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left lower lobe pulmonary atelectasis",
+      "B": "right lower lobe pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 19,
+    "question_id": "chexbench_openi_0042",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left base pulmonary atelectasis",
+      "B": "right base pulmonary atelectasis"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 20,
+    "question_id": "chexbench_openi_0043",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "small left pleural effusion",
+      "B": "small right pleural effusion"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 21,
+    "question_id": "chexbench_openi_0044",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "small left pleural effusion",
+      "B": "small right pleural effusion"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 22,
+    "question_id": "chexbench_openi_0045",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right base pulmonary atelectasis",
+      "B": "left base pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 23,
+    "question_id": "chexbench_openi_0051",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right base pulmonary atelectasis",
+      "B": "left base pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "B",
+    "choice": "B",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 24,
+    "question_id": "chexbench_openi_0053",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left base pulmonary atelectasis",
+      "B": "right base pulmonary atelectasis"
+    },
+    "reference": "B",
+    "answer": "A",
+    "choice": "A",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 25,
+    "question_id": "chexbench_openi_0054",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left base pulmonary atelectasis",
+      "B": "right base pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "B",
+    "choice": "B",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 26,
+    "question_id": "chexbench_openi_0055",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right upper lobe pulmonary atelectasis",
+      "B": "left upper lobe pulmonary atelectasis"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 27,
+    "question_id": "chexbench_openi_0056",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left upper lobe pulmonary atelectasis",
+      "B": "right upper lobe pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 28,
+    "question_id": "chexbench_openi_0058",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left lower lobe pulmonary atelectasis",
+      "B": "right lower lobe pulmonary atelectasis"
+    },
+    "reference": "B",
+    "answer": "A",
+    "choice": "A",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 29,
+    "question_id": "chexbench_openi_0062",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left base pulmonary atelectasis",
+      "B": "right base pulmonary atelectasis"
+    },
+    "reference": "B",
+    "answer": "A",
+    "choice": "A",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 30,
+    "question_id": "chexbench_openi_0063",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right upper lobe pulmonary atelectasis",
+      "B": "left upper lobe pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 31,
+    "question_id": "chexbench_openi_0064",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right base pulmonary atelectasis",
+      "B": "left base pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 32,
+    "question_id": "chexbench_openi_0065",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "pulmonary atelectasis in the right lung",
+      "B": "pulmonary atelectasis in the left lung"
+    },
+    "reference": "A",
+    "answer": "B",
+    "choice": "B",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 33,
+    "question_id": "chexbench_openi_0067",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right base pulmonary atelectasis",
+      "B": "left base pulmonary atelectasis"
+    },
+    "reference": "B",
+    "answer": "A",
+    "choice": "A",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 34,
+    "question_id": "chexbench_openi_0068",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left base pulmonary atelectasis",
+      "B": "right base pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "B",
+    "choice": "B",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 35,
+    "question_id": "chexbench_openi_0070",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left upper lobe pulmonary atelectasis",
+      "B": "right upper lobe pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "B",
+    "choice": "B",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 36,
+    "question_id": "chexbench_openi_0071",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "pulmonary atelectasis in the right lung",
+      "B": "pulmonary atelectasis in the left lung"
+    },
+    "reference": "A",
+    "answer": "B",
+    "choice": "B",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 37,
+    "question_id": "chexbench_openi_0073",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right lower lobe pulmonary atelectasis",
+      "B": "left lower lobe pulmonary atelectasis"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 38,
+    "question_id": "chexbench_openi_0076",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left upper lobe pulmonary atelectasis",
+      "B": "right upper lobe pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 39,
+    "question_id": "chexbench_openi_0080",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left pleural effusion",
+      "B": "right pleural effusion"
+    },
+    "reference": "B",
+    "answer": "A",
+    "choice": "A",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 40,
+    "question_id": "chexbench_openi_0092",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right lung opacity",
+      "B": "left lung opacity"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 41,
+    "question_id": "chexbench_openi_0093",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left base pulmonary atelectasis",
+      "B": "right base pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "B",
+    "choice": "B",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 42,
+    "question_id": "chexbench_openi_0095",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right lung opacity",
+      "B": "left lung opacity"
+    },
+    "reference": "B",
+    "answer": "A",
+    "choice": "A",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 43,
+    "question_id": "chexbench_openi_0096",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left upper lobe pulmonary atelectasis",
+      "B": "right upper lobe pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "B",
+    "choice": "B",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 44,
+    "question_id": "chexbench_openi_0097",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "mild left lung pulmonary atelectasis",
+      "B": "mild right lung pulmonary atelectasis"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 45,
+    "question_id": "chexbench_openi_0100",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left lower lobe pulmonary atelectasis",
+      "B": "right lower lobe pulmonary atelectasis"
+    },
+    "reference": "B",
+    "answer": "A",
+    "choice": "A",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 46,
+    "question_id": "chexbench_openi_0104",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left lung opacity",
+      "B": "right lung opacity"
+    },
+    "reference": "B",
+    "answer": "A",
+    "choice": "A",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 47,
+    "question_id": "chexbench_openi_0109",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "small left pleural effusion",
+      "B": "small right pleural effusion"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 48,
+    "question_id": "chexbench_openi_0111",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left base pulmonary atelectasis",
+      "B": "right base pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 49,
+    "question_id": "chexbench_openi_0112",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left lower lobe pulmonary atelectasis",
+      "B": "right lower lobe pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "B",
+    "choice": "B",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 50,
+    "question_id": "chexbench_openi_0117",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left base pulmonary atelectasis",
+      "B": "right base pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "B",
+    "choice": "B",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 51,
+    "question_id": "chexbench_openi_0120",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "small left pleural effusion",
+      "B": "small right pleural effusion"
+    },
+    "reference": "A",
+    "answer": "B",
+    "choice": "B",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 52,
+    "question_id": "chexbench_openi_0122",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right base pulmonary atelectasis",
+      "B": "left base pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 53,
+    "question_id": "chexbench_openi_0128",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right base pulmonary atelectasis",
+      "B": "left base pulmonary atelectasis"
+    },
+    "reference": "B",
+    "answer": "A",
+    "choice": "A",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 54,
+    "question_id": "chexbench_openi_0129",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left lower lobe pulmonary atelectasis",
+      "B": "right lower lobe pulmonary atelectasis"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 55,
+    "question_id": "chexbench_openi_0133",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left base pulmonary atelectasis",
+      "B": "right base pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "B",
+    "choice": "B",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 56,
+    "question_id": "chexbench_openi_0135",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right lower lobe pulmonary atelectasis",
+      "B": "left lower lobe pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 57,
+    "question_id": "chexbench_openi_0140",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right upper lobe pulmonary atelectasis",
+      "B": "left upper lobe pulmonary atelectasis"
+    },
+    "reference": "B",
+    "answer": "A",
+    "choice": "A",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 58,
+    "question_id": "chexbench_openi_0142",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left base pulmonary atelectasis",
+      "B": "right base pulmonary atelectasis"
+    },
+    "reference": "B",
+    "answer": "A",
+    "choice": "A",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 59,
+    "question_id": "chexbench_openi_0144",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left base pulmonary atelectasis",
+      "B": "right base pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "B",
+    "choice": "B",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 60,
+    "question_id": "chexbench_openi_0146",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right pleural effusion",
+      "B": "left pleural effusion"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 61,
+    "question_id": "chexbench_openi_0149",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right pleural effusion",
+      "B": "left pleural effusion"
+    },
+    "reference": "B",
+    "answer": "A",
+    "choice": "A",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 62,
+    "question_id": "chexbench_openi_0151",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right base pulmonary atelectasis",
+      "B": "left base pulmonary atelectasis"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 63,
+    "question_id": "chexbench_openi_0153",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left base pulmonary atelectasis",
+      "B": "right base pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 64,
+    "question_id": "chexbench_openi_0155",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "small left pleural effusion",
+      "B": "small right pleural effusion"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 65,
+    "question_id": "chexbench_openi_0157",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "small right pleural effusion",
+      "B": "small left pleural effusion"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 66,
+    "question_id": "chexbench_openi_0158",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "large right pleural effusion",
+      "B": "large left pleural effusion"
+    },
+    "reference": "A",
+    "answer": "B",
+    "choice": "B",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 67,
+    "question_id": "chexbench_openi_0159",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "small left pleural effusion",
+      "B": "small right pleural effusion"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 68,
+    "question_id": "chexbench_openi_0160",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left base pulmonary atelectasis",
+      "B": "right base pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "B",
+    "choice": "B",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 69,
+    "question_id": "chexbench_openi_0161",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right base pulmonary atelectasis",
+      "B": "left base pulmonary atelectasis"
+    },
+    "reference": "B",
+    "answer": "A",
+    "choice": "A",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 70,
+    "question_id": "chexbench_openi_0162",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left lung opacity",
+      "B": "right lung opacity"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 71,
+    "question_id": "chexbench_openi_0165",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left base pulmonary atelectasis",
+      "B": "right base pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "B",
+    "choice": "B",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 72,
+    "question_id": "chexbench_openi_0166",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left base pulmonary atelectasis",
+      "B": "right base pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 73,
+    "question_id": "chexbench_openi_0169",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right pleural effusion",
+      "B": "left pleural effusion"
+    },
+    "reference": "A",
+    "answer": "B",
+    "choice": "B",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 74,
+    "question_id": "chexbench_openi_0171",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "moderate right pleural effusion",
+      "B": "moderate left pleural effusion"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 75,
+    "question_id": "chexbench_openi_0172",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left base pulmonary atelectasis",
+      "B": "right base pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 76,
+    "question_id": "chexbench_openi_0174",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "pulmonary atelectasis in the right lung",
+      "B": "pulmonary atelectasis in the left lung"
+    },
+    "reference": "B",
+    "answer": "A",
+    "choice": "A",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 77,
+    "question_id": "chexbench_openi_0177",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left lower lobe pulmonary atelectasis",
+      "B": "right lower lobe pulmonary atelectasis"
+    },
+    "reference": "B",
+    "answer": "A",
+    "choice": "A",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 78,
+    "question_id": "chexbench_openi_0178",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left upper lobe pulmonary atelectasis",
+      "B": "right upper lobe pulmonary atelectasis"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 79,
+    "question_id": "chexbench_openi_0179",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "small left pleural effusion",
+      "B": "small right pleural effusion"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 80,
+    "question_id": "chexbench_openi_0183",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left base pulmonary atelectasis",
+      "B": "right base pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 81,
+    "question_id": "chexbench_openi_0187",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right pleural effusion",
+      "B": "left pleural effusion"
+    },
+    "reference": "A",
+    "answer": "B",
+    "choice": "B",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 82,
+    "question_id": "chexbench_openi_0188",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right base pulmonary atelectasis",
+      "B": "left base pulmonary atelectasis"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 83,
+    "question_id": "chexbench_openi_0191",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right lower lobe pulmonary atelectasis",
+      "B": "left lower lobe pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "B",
+    "choice": "B",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 84,
+    "question_id": "chexbench_openi_0192",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left base pulmonary atelectasis",
+      "B": "right base pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "B",
+    "choice": "B",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 85,
+    "question_id": "chexbench_openi_0194",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right base pulmonary atelectasis",
+      "B": "left base pulmonary atelectasis"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 86,
+    "question_id": "chexbench_openi_0201",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "small right pleural effusion",
+      "B": "small left pleural effusion"
+    },
+    "reference": "A",
+    "answer": "B",
+    "choice": "B",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 87,
+    "question_id": "chexbench_openi_0202",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "large right pleural effusion",
+      "B": "large left pleural effusion"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 88,
+    "question_id": "chexbench_openi_0206",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left base pleural effusion",
+      "B": "right base pleural effusion"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 89,
+    "question_id": "chexbench_openi_0207",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left base pulmonary atelectasis",
+      "B": "right base pulmonary atelectasis"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 90,
+    "question_id": "chexbench_openi_0208",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "small left pleural effusion",
+      "B": "small right pleural effusion"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 91,
+    "question_id": "chexbench_openi_0210",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "moderate right pleural effusion",
+      "B": "moderate left pleural effusion"
+    },
+    "reference": "A",
+    "answer": "B",
+    "choice": "B",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 92,
+    "question_id": "chexbench_openi_0211",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right base pulmonary atelectasis",
+      "B": "left base pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 93,
+    "question_id": "chexbench_openi_0215",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left pleural effusion",
+      "B": "right pleural effusion"
+    },
+    "reference": "B",
+    "answer": "A",
+    "choice": "A",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 94,
+    "question_id": "chexbench_openi_0217",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left pleural effusion",
+      "B": "right pleural effusion"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 95,
+    "question_id": "chexbench_openi_0218",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right lower lobe pulmonary atelectasis",
+      "B": "left lower lobe pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 96,
+    "question_id": "chexbench_openi_0219",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "small right pleural effusion",
+      "B": "small left pleural effusion"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 97,
+    "question_id": "chexbench_openi_0222",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "small right pleural effusion",
+      "B": "small left pleural effusion"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 98,
+    "question_id": "chexbench_openi_0223",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right base pulmonary atelectasis",
+      "B": "left base pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 99,
+    "question_id": "chexbench_openi_0224",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left base pulmonary atelectasis",
+      "B": "right base pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 100,
+    "question_id": "chexbench_openi_0226",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right base pulmonary atelectasis",
+      "B": "left base pulmonary atelectasis"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 101,
+    "question_id": "chexbench_openi_0231",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left base pulmonary atelectasis",
+      "B": "right base pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 102,
+    "question_id": "chexbench_openi_0233",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right pleural effusion",
+      "B": "left pleural effusion"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 103,
+    "question_id": "chexbench_openi_0235",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "small right pleural effusion",
+      "B": "small left pleural effusion"
+    },
+    "reference": "A",
+    "answer": "B",
+    "choice": "B",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 104,
+    "question_id": "chexbench_openi_0236",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right base pulmonary atelectasis",
+      "B": "left base pulmonary atelectasis"
+    },
+    "reference": "B",
+    "answer": "A",
+    "choice": "A",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 105,
+    "question_id": "chexbench_openi_0240",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left pleural effusion",
+      "B": "right pleural effusion"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 106,
+    "question_id": "chexbench_openi_0241",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "small right pleural effusion",
+      "B": "small left pleural effusion"
+    },
+    "reference": "A",
+    "answer": "B",
+    "choice": "B",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 107,
+    "question_id": "chexbench_openi_0243",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "large right pleural effusion",
+      "B": "large left pleural effusion"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 108,
+    "question_id": "chexbench_openi_0245",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right base pulmonary atelectasis",
+      "B": "left base pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 109,
+    "question_id": "chexbench_openi_0247",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "small left pleural effusion",
+      "B": "small right pleural effusion"
+    },
+    "reference": "B",
+    "answer": "A",
+    "choice": "A",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 110,
+    "question_id": "chexbench_openi_0248",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right lower lobe pulmonary atelectasis",
+      "B": "left lower lobe pulmonary atelectasis"
+    },
+    "reference": "B",
+    "answer": "A",
+    "choice": "A",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 111,
+    "question_id": "chexbench_openi_0250",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left base pulmonary atelectasis",
+      "B": "right base pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 112,
+    "question_id": "chexbench_openi_0253",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right base pulmonary atelectasis",
+      "B": "left base pulmonary atelectasis"
+    },
+    "reference": "B",
+    "answer": "A",
+    "choice": "A",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 113,
+    "question_id": "chexbench_openi_0254",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "small right pleural effusion",
+      "B": "small left pleural effusion"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 114,
+    "question_id": "chexbench_openi_0261",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right lower lobe pulmonary atelectasis",
+      "B": "left lower lobe pulmonary atelectasis"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 115,
+    "question_id": "chexbench_openi_0264",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "small right pleural effusion",
+      "B": "small left pleural effusion"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 116,
+    "question_id": "chexbench_openi_0269",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right lower lobe pulmonary atelectasis",
+      "B": "left lower lobe pulmonary atelectasis"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 117,
+    "question_id": "chexbench_openi_0274",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left base pulmonary atelectasis",
+      "B": "right base pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "A",
+    "choice": "A",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 118,
+    "question_id": "chexbench_openi_0278",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "left base pulmonary atelectasis",
+      "B": "right base pulmonary atelectasis"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 119,
+    "question_id": "chexbench_openi_0289",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "small right pleural effusion",
+      "B": "small left pleural effusion"
+    },
+    "reference": "B",
+    "answer": "B",
+    "choice": "B",
+    "correct": true,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  },
+  {
+    "ordinal": 120,
+    "question_id": "chexbench_openi_0290",
+    "question": "Which finding is in this chest X-ray?",
+    "options": {
+      "A": "right base pulmonary atelectasis",
+      "B": "left base pulmonary atelectasis"
+    },
+    "reference": "A",
+    "answer": "B",
+    "choice": "B",
+    "correct": false,
+    "same_image_ids": [],
+    "main_calls": 1,
+    "tool_calls": 0,
+    "failed_tool_calls": 0
+  }
+]

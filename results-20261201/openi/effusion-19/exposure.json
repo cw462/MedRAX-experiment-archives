@@ -1,0 +1,38 @@
+[
+  {
+    "model": "qwen",
+    "condition": "original",
+    "main_model": "qwen3.6-flash",
+    "first_requests": {
+      "frontal": 19
+    },
+    "images_in_first_request": 1
+  },
+  {
+    "model": "qwen",
+    "condition": "heatmap",
+    "main_model": "qwen3.6-flash",
+    "first_requests": {
+      "frontal": 19
+    },
+    "images_in_first_request": 2
+  },
+  {
+    "model": "deepseek",
+    "condition": "original",
+    "main_model": "deepseek-flash",
+    "first_requests": {
+      "frontal": 19
+    },
+    "images_in_first_request": 1
+  },
+  {
+    "model": "deepseek",
+    "condition": "heatmap",
+    "main_model": "deepseek-flash",
+    "first_requests": {
+      "frontal": 19
+    },
+    "images_in_first_request": 2
+  }
+]

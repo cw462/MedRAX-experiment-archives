@@ -1,0 +1,1993 @@
+[
+  {
+    "qid": "slake_11970",
+    "image": "images/xmlab124/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pleural effusion",
+      "consolidation"
+    ],
+    "maps": [
+      "map0000",
+      "map0001"
+    ],
+    "xraydar_labels": [
+      "cardiomegaly",
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "pleural_effusion",
+      "pneumothorax",
+      "interstitial_shadowing",
+      "emphysema"
+    ],
+    "xraydar_id": "img0000"
+  },
+  {
+    "qid": "slake_11971",
+    "image": "images/xmlab124/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0002",
+      "map0001"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0000"
+  },
+  {
+    "qid": "slake_11982",
+    "image": "images/xmlab130/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pleural effusion",
+      "consolidation"
+    ],
+    "maps": [
+      "map0003",
+      "map0004"
+    ],
+    "xraydar_labels": [
+      "cardiomegaly",
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "pleural_effusion",
+      "pneumothorax",
+      "interstitial_shadowing",
+      "emphysema"
+    ],
+    "xraydar_id": "img0001"
+  },
+  {
+    "qid": "slake_11986",
+    "image": "images/xmlab130/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0005",
+      "map0004"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0001"
+  },
+  {
+    "qid": "slake_11989",
+    "image": "images/xmlab135/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pleural effusion",
+      "consolidation"
+    ],
+    "maps": [
+      "map0006",
+      "map0007"
+    ],
+    "xraydar_labels": [
+      "cardiomegaly",
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "pleural_effusion",
+      "pneumothorax",
+      "interstitial_shadowing",
+      "emphysema"
+    ],
+    "xraydar_id": "img0002"
+  },
+  {
+    "qid": "slake_11993",
+    "image": "images/xmlab135/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0008",
+      "map0007"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0002"
+  },
+  {
+    "qid": "slake_11996",
+    "image": "images/xmlab142/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pleural effusion",
+      "consolidation"
+    ],
+    "maps": [
+      "map0009",
+      "map0010"
+    ],
+    "xraydar_labels": [
+      "cardiomegaly",
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "pleural_effusion",
+      "pneumothorax",
+      "interstitial_shadowing",
+      "emphysema"
+    ],
+    "xraydar_id": "img0003"
+  },
+  {
+    "qid": "slake_12000",
+    "image": "images/xmlab142/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0011",
+      "map0010"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0003"
+  },
+  {
+    "qid": "slake_12003",
+    "image": "images/xmlab147/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pleural effusion",
+      "consolidation"
+    ],
+    "maps": [
+      "map0012",
+      "map0013"
+    ],
+    "xraydar_labels": [
+      "cardiomegaly",
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "pleural_effusion",
+      "pneumothorax",
+      "interstitial_shadowing",
+      "emphysema"
+    ],
+    "xraydar_id": "img0004"
+  },
+  {
+    "qid": "slake_12007",
+    "image": "images/xmlab147/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0014",
+      "map0013"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0004"
+  },
+  {
+    "qid": "slake_12008",
+    "image": "images/xmlab147/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0014",
+      "map0013"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0004"
+  },
+  {
+    "qid": "slake_12011",
+    "image": "images/xmlab148/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pleural effusion",
+      "consolidation"
+    ],
+    "maps": [
+      "map0015",
+      "map0016"
+    ],
+    "xraydar_labels": [
+      "cardiomegaly",
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "pleural_effusion",
+      "pneumothorax",
+      "interstitial_shadowing",
+      "emphysema"
+    ],
+    "xraydar_id": "img0005"
+  },
+  {
+    "qid": "slake_12015",
+    "image": "images/xmlab148/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0017",
+      "map0016"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0005"
+  },
+  {
+    "qid": "slake_12018",
+    "image": "images/xmlab152/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pleural effusion",
+      "consolidation"
+    ],
+    "maps": [
+      "map0018",
+      "map0019"
+    ],
+    "xraydar_labels": [
+      "cardiomegaly",
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "pleural_effusion",
+      "pneumothorax",
+      "interstitial_shadowing",
+      "emphysema"
+    ],
+    "xraydar_id": "img0006"
+  },
+  {
+    "qid": "slake_12022",
+    "image": "images/xmlab152/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0020",
+      "map0019"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0006"
+  },
+  {
+    "qid": "slake_12025",
+    "image": "images/xmlab159/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pleural effusion",
+      "consolidation"
+    ],
+    "maps": [
+      "map0021",
+      "map0022"
+    ],
+    "xraydar_labels": [
+      "cardiomegaly",
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "pleural_effusion",
+      "pneumothorax",
+      "interstitial_shadowing",
+      "emphysema"
+    ],
+    "xraydar_id": "img0007"
+  },
+  {
+    "qid": "slake_12029",
+    "image": "images/xmlab159/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0023",
+      "map0022"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0007"
+  },
+  {
+    "qid": "slake_12030",
+    "image": "images/xmlab159/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0023",
+      "map0022"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0007"
+  },
+  {
+    "qid": "slake_12036",
+    "image": "images/xmlab160/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pleural effusion",
+      "consolidation"
+    ],
+    "maps": [
+      "map0024",
+      "map0025"
+    ],
+    "xraydar_labels": [
+      "cardiomegaly",
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "pleural_effusion",
+      "pneumothorax",
+      "interstitial_shadowing",
+      "emphysema"
+    ],
+    "xraydar_id": "img0008"
+  },
+  {
+    "qid": "slake_12037",
+    "image": "images/xmlab160/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0026",
+      "map0025"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0008"
+  },
+  {
+    "qid": "slake_12038",
+    "image": "images/xmlab160/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0026",
+      "map0025"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0008"
+  },
+  {
+    "qid": "slake_12041",
+    "image": "images/xmlab169/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pleural effusion",
+      "consolidation"
+    ],
+    "maps": [
+      "map0027",
+      "map0028"
+    ],
+    "xraydar_labels": [
+      "cardiomegaly",
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "pleural_effusion",
+      "pneumothorax",
+      "interstitial_shadowing",
+      "emphysema"
+    ],
+    "xraydar_id": "img0009"
+  },
+  {
+    "qid": "slake_12045",
+    "image": "images/xmlab169/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0029",
+      "map0028"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0009"
+  },
+  {
+    "qid": "slake_12046",
+    "image": "images/xmlab169/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0029",
+      "map0028"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0009"
+  },
+  {
+    "qid": "slake_12052",
+    "image": "images/xmlab173/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0030",
+      "map0031"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0010"
+  },
+  {
+    "qid": "slake_12053",
+    "image": "images/xmlab173/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pleural effusion",
+      "consolidation"
+    ],
+    "maps": [
+      "map0032",
+      "map0031"
+    ],
+    "xraydar_labels": [
+      "cardiomegaly",
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "pleural_effusion",
+      "pneumothorax",
+      "interstitial_shadowing",
+      "emphysema"
+    ],
+    "xraydar_id": "img0010"
+  },
+  {
+    "qid": "slake_12054",
+    "image": "images/xmlab173/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0030",
+      "map0031"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0010"
+  },
+  {
+    "qid": "slake_12068",
+    "image": "images/xmlab185/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pleural effusion",
+      "consolidation"
+    ],
+    "maps": [
+      "map0033",
+      "map0034"
+    ],
+    "xraydar_labels": [
+      "cardiomegaly",
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "pleural_effusion",
+      "pneumothorax",
+      "interstitial_shadowing",
+      "emphysema"
+    ],
+    "xraydar_id": "img0011"
+  },
+  {
+    "qid": "slake_12072",
+    "image": "images/xmlab185/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0035",
+      "map0034"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0011"
+  },
+  {
+    "qid": "slake_12073",
+    "image": "images/xmlab185/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pleural effusion",
+      "consolidation"
+    ],
+    "maps": [
+      "map0033",
+      "map0034"
+    ],
+    "xraydar_labels": [
+      "cardiomegaly",
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "pleural_effusion",
+      "pneumothorax",
+      "interstitial_shadowing",
+      "emphysema"
+    ],
+    "xraydar_id": "img0011"
+  },
+  {
+    "qid": "slake_12074",
+    "image": "images/xmlab185/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0035",
+      "map0034"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0011"
+  },
+  {
+    "qid": "slake_12267",
+    "image": "images/xmlab299/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0036",
+      "map0037"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0012"
+  },
+  {
+    "qid": "slake_12271",
+    "image": "images/xmlab299/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0036",
+      "map0037"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0012"
+  },
+  {
+    "qid": "slake_12272",
+    "image": "images/xmlab299/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pleural effusion",
+      "consolidation"
+    ],
+    "maps": [
+      "map0038",
+      "map0037"
+    ],
+    "xraydar_labels": [
+      "cardiomegaly",
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "pleural_effusion",
+      "pneumothorax",
+      "interstitial_shadowing",
+      "emphysema"
+    ],
+    "xraydar_id": "img0012"
+  },
+  {
+    "qid": "slake_12273",
+    "image": "images/xmlab299/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pneumothorax"
+    ],
+    "maps": [
+      "map0039"
+    ],
+    "xraydar_labels": [
+      "pneumothorax"
+    ],
+    "xraydar_id": "img0012"
+  },
+  {
+    "qid": "slake_12280",
+    "image": "images/xmlab304/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12285",
+    "image": "images/xmlab304/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12287",
+    "image": "images/xmlab304/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0040",
+      "map0041"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0013"
+  },
+  {
+    "qid": "slake_12288",
+    "image": "images/xmlab304/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis"
+    ],
+    "maps": [
+      "map0040"
+    ],
+    "xraydar_labels": [
+      "atelectasis"
+    ],
+    "xraydar_id": "img0013"
+  },
+  {
+    "qid": "slake_12294",
+    "image": "images/xmlab311/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12295",
+    "image": "images/xmlab311/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12297",
+    "image": "images/xmlab311/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0042",
+      "map0043"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0014"
+  },
+  {
+    "qid": "slake_12299",
+    "image": "images/xmlab311/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12300",
+    "image": "images/xmlab311/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12302",
+    "image": "images/xmlab311/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0042",
+      "map0043"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0014"
+  },
+  {
+    "qid": "slake_12303",
+    "image": "images/xmlab311/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [
+      "parenchymal_lesion"
+    ],
+    "xraydar_id": "img0014"
+  },
+  {
+    "qid": "slake_12310",
+    "image": "images/xmlab312/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12314",
+    "image": "images/xmlab312/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12316",
+    "image": "images/xmlab312/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pleural effusion",
+      "consolidation"
+    ],
+    "maps": [
+      "map0044",
+      "map0045"
+    ],
+    "xraydar_labels": [
+      "cardiomegaly",
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "pleural_effusion",
+      "pneumothorax",
+      "interstitial_shadowing",
+      "emphysema"
+    ],
+    "xraydar_id": "img0015"
+  },
+  {
+    "qid": "slake_12317",
+    "image": "images/xmlab312/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pleural effusion",
+      "consolidation"
+    ],
+    "maps": [
+      "map0044",
+      "map0045"
+    ],
+    "xraydar_labels": [
+      "cardiomegaly",
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "pleural_effusion",
+      "pneumothorax",
+      "interstitial_shadowing",
+      "emphysema"
+    ],
+    "xraydar_id": "img0015"
+  },
+  {
+    "qid": "slake_12318",
+    "image": "images/xmlab312/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis"
+    ],
+    "maps": [
+      "map0046"
+    ],
+    "xraydar_labels": [
+      "atelectasis"
+    ],
+    "xraydar_id": "img0015"
+  },
+  {
+    "qid": "slake_12324",
+    "image": "images/xmlab314/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12327",
+    "image": "images/xmlab314/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0047",
+      "map0048"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0016"
+  },
+  {
+    "qid": "slake_12332",
+    "image": "images/xmlab314/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0047",
+      "map0048"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0016"
+  },
+  {
+    "qid": "slake_12333",
+    "image": "images/xmlab314/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pneumonia"
+    ],
+    "maps": [
+      "map0049"
+    ],
+    "xraydar_labels": [
+      "consolidation"
+    ],
+    "xraydar_id": "img0016"
+  },
+  {
+    "qid": "slake_12340",
+    "image": "images/xmlab320/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12341",
+    "image": "images/xmlab320/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12347",
+    "image": "images/xmlab320/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pleural effusion",
+      "consolidation"
+    ],
+    "maps": [
+      "map0050",
+      "map0051"
+    ],
+    "xraydar_labels": [
+      "cardiomegaly",
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "pleural_effusion",
+      "pneumothorax",
+      "interstitial_shadowing",
+      "emphysema"
+    ],
+    "xraydar_id": "img0017"
+  },
+  {
+    "qid": "slake_12348",
+    "image": "images/xmlab320/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "cardiomegaly"
+    ],
+    "maps": [
+      "map0052"
+    ],
+    "xraydar_labels": [
+      "cardiomegaly"
+    ],
+    "xraydar_id": "img0017"
+  },
+  {
+    "qid": "slake_12355",
+    "image": "images/xmlab329/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12361",
+    "image": "images/xmlab329/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0053",
+      "map0054"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0018"
+  },
+  {
+    "qid": "slake_12363",
+    "image": "images/xmlab329/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [
+      "consolidation",
+      "interstitial_shadowing"
+    ],
+    "xraydar_id": "img0018"
+  },
+  {
+    "qid": "slake_12370",
+    "image": "images/xmlab338/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12376",
+    "image": "images/xmlab338/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0055",
+      "map0056"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0019"
+  },
+  {
+    "qid": "slake_12377",
+    "image": "images/xmlab338/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pleural effusion",
+      "consolidation"
+    ],
+    "maps": [
+      "map0057",
+      "map0056"
+    ],
+    "xraydar_labels": [
+      "cardiomegaly",
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "pleural_effusion",
+      "pneumothorax",
+      "interstitial_shadowing",
+      "emphysema"
+    ],
+    "xraydar_id": "img0019"
+  },
+  {
+    "qid": "slake_12378",
+    "image": "images/xmlab338/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "nodule"
+    ],
+    "maps": [
+      "map0058"
+    ],
+    "xraydar_labels": [
+      "parenchymal_lesion"
+    ],
+    "xraydar_id": "img0019"
+  },
+  {
+    "qid": "slake_12385",
+    "image": "images/xmlab344/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12391",
+    "image": "images/xmlab344/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pleural effusion",
+      "consolidation"
+    ],
+    "maps": [
+      "map0059",
+      "map0060"
+    ],
+    "xraydar_labels": [
+      "cardiomegaly",
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "pleural_effusion",
+      "pneumothorax",
+      "interstitial_shadowing",
+      "emphysema"
+    ],
+    "xraydar_id": "img0020"
+  },
+  {
+    "qid": "slake_12392",
+    "image": "images/xmlab344/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0061",
+      "map0060"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0020"
+  },
+  {
+    "qid": "slake_12393",
+    "image": "images/xmlab344/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "nodule"
+    ],
+    "maps": [
+      "map0062"
+    ],
+    "xraydar_labels": [
+      "parenchymal_lesion"
+    ],
+    "xraydar_id": "img0020"
+  },
+  {
+    "qid": "slake_12399",
+    "image": "images/xmlab350/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12400",
+    "image": "images/xmlab350/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12401",
+    "image": "images/xmlab350/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12406",
+    "image": "images/xmlab350/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0063",
+      "map0064"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0021"
+  },
+  {
+    "qid": "slake_12407",
+    "image": "images/xmlab350/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0063",
+      "map0064"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0021"
+  },
+  {
+    "qid": "slake_12408",
+    "image": "images/xmlab350/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pneumothorax"
+    ],
+    "maps": [
+      "map0065"
+    ],
+    "xraydar_labels": [
+      "pneumothorax"
+    ],
+    "xraydar_id": "img0021"
+  },
+  {
+    "qid": "slake_12414",
+    "image": "images/xmlab357/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12416",
+    "image": "images/xmlab357/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12421",
+    "image": "images/xmlab357/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pleural effusion",
+      "consolidation"
+    ],
+    "maps": [
+      "map0066",
+      "map0067"
+    ],
+    "xraydar_labels": [
+      "cardiomegaly",
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "pleural_effusion",
+      "pneumothorax",
+      "interstitial_shadowing",
+      "emphysema"
+    ],
+    "xraydar_id": "img0022"
+  },
+  {
+    "qid": "slake_12422",
+    "image": "images/xmlab357/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0068",
+      "map0067"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0022"
+  },
+  {
+    "qid": "slake_12423",
+    "image": "images/xmlab357/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pneumothorax"
+    ],
+    "maps": [
+      "map0069"
+    ],
+    "xraydar_labels": [
+      "pneumothorax"
+    ],
+    "xraydar_id": "img0022"
+  },
+  {
+    "qid": "slake_12429",
+    "image": "images/xmlab361/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12436",
+    "image": "images/xmlab361/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0070",
+      "map0071"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0023"
+  },
+  {
+    "qid": "slake_12437",
+    "image": "images/xmlab361/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0070",
+      "map0071"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0023"
+  },
+  {
+    "qid": "slake_12438",
+    "image": "images/xmlab361/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "nodule"
+    ],
+    "maps": [
+      "map0072"
+    ],
+    "xraydar_labels": [
+      "parenchymal_lesion"
+    ],
+    "xraydar_id": "img0023"
+  },
+  {
+    "qid": "slake_12444",
+    "image": "images/xmlab367/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12447",
+    "image": "images/xmlab367/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0073",
+      "map0074"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0024"
+  },
+  {
+    "qid": "slake_12451",
+    "image": "images/xmlab367/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pleural effusion",
+      "consolidation"
+    ],
+    "maps": [
+      "map0075",
+      "map0074"
+    ],
+    "xraydar_labels": [
+      "cardiomegaly",
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "pleural_effusion",
+      "pneumothorax",
+      "interstitial_shadowing",
+      "emphysema"
+    ],
+    "xraydar_id": "img0024"
+  },
+  {
+    "qid": "slake_12452",
+    "image": "images/xmlab367/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0073",
+      "map0074"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0024"
+  },
+  {
+    "qid": "slake_12453",
+    "image": "images/xmlab367/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pneumonia"
+    ],
+    "maps": [
+      "map0076"
+    ],
+    "xraydar_labels": [
+      "consolidation"
+    ],
+    "xraydar_id": "img0024"
+  },
+  {
+    "qid": "slake_12460",
+    "image": "images/xmlab374/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12465",
+    "image": "images/xmlab374/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12466",
+    "image": "images/xmlab374/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0077",
+      "map0078"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0025"
+  },
+  {
+    "qid": "slake_12467",
+    "image": "images/xmlab374/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pleural effusion",
+      "consolidation"
+    ],
+    "maps": [
+      "map0079",
+      "map0078"
+    ],
+    "xraydar_labels": [
+      "cardiomegaly",
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "pleural_effusion",
+      "pneumothorax",
+      "interstitial_shadowing",
+      "emphysema"
+    ],
+    "xraydar_id": "img0025"
+  },
+  {
+    "qid": "slake_12468",
+    "image": "images/xmlab374/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pneumonia"
+    ],
+    "maps": [
+      "map0080"
+    ],
+    "xraydar_labels": [
+      "consolidation"
+    ],
+    "xraydar_id": "img0025"
+  },
+  {
+    "qid": "slake_12475",
+    "image": "images/xmlab375/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12479",
+    "image": "images/xmlab375/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12482",
+    "image": "images/xmlab375/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0081",
+      "map0082"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0026"
+  },
+  {
+    "qid": "slake_12483",
+    "image": "images/xmlab375/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pneumonia"
+    ],
+    "maps": [
+      "map0083"
+    ],
+    "xraydar_labels": [
+      "consolidation"
+    ],
+    "xraydar_id": "img0026"
+  },
+  {
+    "qid": "slake_12489",
+    "image": "images/xmlab378/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12490",
+    "image": "images/xmlab378/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12496",
+    "image": "images/xmlab378/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0084",
+      "map0085"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0027"
+  },
+  {
+    "qid": "slake_12498",
+    "image": "images/xmlab378/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [
+      "consolidation",
+      "interstitial_shadowing"
+    ],
+    "xraydar_id": "img0027"
+  },
+  {
+    "qid": "slake_12504",
+    "image": "images/xmlab385/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12505",
+    "image": "images/xmlab385/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12510",
+    "image": "images/xmlab385/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12511",
+    "image": "images/xmlab385/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pleural effusion",
+      "consolidation"
+    ],
+    "maps": [
+      "map0086",
+      "map0087"
+    ],
+    "xraydar_labels": [
+      "cardiomegaly",
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "pleural_effusion",
+      "pneumothorax",
+      "interstitial_shadowing",
+      "emphysema"
+    ],
+    "xraydar_id": "img0028"
+  },
+  {
+    "qid": "slake_12512",
+    "image": "images/xmlab385/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "atelectasis",
+      "consolidation"
+    ],
+    "maps": [
+      "map0088",
+      "map0087"
+    ],
+    "xraydar_labels": [
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "interstitial_shadowing",
+      "emphysema",
+      "volume_loss"
+    ],
+    "xraydar_id": "img0028"
+  },
+  {
+    "qid": "slake_12513",
+    "image": "images/xmlab385/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pleural effusion"
+    ],
+    "maps": [
+      "map0086"
+    ],
+    "xraydar_labels": [
+      "pleural_effusion"
+    ],
+    "xraydar_id": "img0028"
+  },
+  {
+    "qid": "slake_12521",
+    "image": "images/xmlab386/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12524",
+    "image": "images/xmlab386/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12525",
+    "image": "images/xmlab386/source.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "slake_12527",
+    "image": "images/xmlab386/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pleural effusion",
+      "consolidation"
+    ],
+    "maps": [
+      "map0089",
+      "map0090"
+    ],
+    "xraydar_labels": [
+      "cardiomegaly",
+      "atelectasis",
+      "consolidation",
+      "parenchymal_lesion",
+      "pleural_effusion",
+      "pneumothorax",
+      "interstitial_shadowing",
+      "emphysema"
+    ],
+    "xraydar_id": "img0029"
+  },
+  {
+    "qid": "slake_12528",
+    "image": "images/xmlab386/source.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pleural effusion"
+    ],
+    "maps": [
+      "map0089"
+    ],
+    "xraydar_labels": [
+      "pleural_effusion"
+    ],
+    "xraydar_id": "img0029"
+  }
+]

@@ -1,0 +1,5124 @@
+[
+  {
+    "question_id": "map0000",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0000.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.21437194049358368,
+    "p95": 0.18274248838424678,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0001",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0001.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.166065976023674,
+    "p95": 0.059463524073362306,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0002",
+    "view": "frontal",
+    "phrase": "fracture",
+    "path": "map0002.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.21842805892229078,
+    "p95": 0.26803390234708785,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0003",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0003.png",
+    "size": [
+      436,
+      512
+    ],
+    "p05": -0.06737999618053436,
+    "p95": 0.1540365368127823,
+    "fraction_scored": 0.6502696745986238
+  },
+  {
+    "question_id": "map0004",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0004.png",
+    "size": [
+      436,
+      512
+    ],
+    "p05": -0.10289968550205231,
+    "p95": 0.0745735689997673,
+    "fraction_scored": 0.6502696745986238
+  },
+  {
+    "question_id": "map0005",
+    "view": "frontal",
+    "phrase": "cardiomegaly",
+    "path": "map0005.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.28956944346427915,
+    "p95": -0.05115537643432618,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0006",
+    "view": "frontal",
+    "phrase": "abnormal aortic knob",
+    "path": "map0006.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.1081903040409088,
+    "p95": 0.24875140190124512,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0007",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0007.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.1375618487596512,
+    "p95": 0.08024083971977229,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0008",
+    "view": "frontal",
+    "phrase": "pneumothorax",
+    "path": "map0008.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.04444498196244239,
+    "p95": 0.24915901422500605,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0009",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0009.png",
+    "size": [
+      500,
+      512
+    ],
+    "p05": -0.19774617850780488,
+    "p95": -0.03190536871552467,
+    "fraction_scored": 0.74597265625
+  },
+  {
+    "question_id": "map0010",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0010.png",
+    "size": [
+      500,
+      512
+    ],
+    "p05": -0.27148070335388186,
+    "p95": 0.04289795383810998,
+    "fraction_scored": 0.74597265625
+  },
+  {
+    "question_id": "map0011",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0011.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.2436686247587204,
+    "p95": -0.040193696320056926,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0012",
+    "view": "frontal",
+    "phrase": "pneumothorax",
+    "path": "map0012.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.30185636281967165,
+    "p95": 0.2961147546768188,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0013",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0013.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.13693653047084808,
+    "p95": 0.01152870692312717,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0014",
+    "view": "frontal",
+    "phrase": "pneumothorax",
+    "path": "map0014.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.06791709512472152,
+    "p95": 0.42335968017578113,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0015",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0015.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.2712168753147125,
+    "p95": 0.10087685734033584,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0016",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0016.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.12231484055519104,
+    "p95": 0.5087421059608458,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0017",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0017.png",
+    "size": [
+      511,
+      512
+    ],
+    "p05": -0.2636027932167053,
+    "p95": -0.01683921553194523,
+    "fraction_scored": 0.7637024522994129
+  },
+  {
+    "question_id": "map0018",
+    "view": "frontal",
+    "phrase": "pneumothorax",
+    "path": "map0018.png",
+    "size": [
+      511,
+      512
+    ],
+    "p05": -0.23954524397850036,
+    "p95": 0.24883588552474958,
+    "fraction_scored": 0.7637024522994129
+  },
+  {
+    "question_id": "map0019",
+    "view": "frontal",
+    "phrase": "hilar enlargement",
+    "path": "map0019.png",
+    "size": [
+      507,
+      512
+    ],
+    "p05": -0.07606313973665238,
+    "p95": 0.1826616555452347,
+    "fraction_scored": 0.7560134677021696
+  },
+  {
+    "question_id": "map0020",
+    "view": "frontal",
+    "phrase": "cardiomegaly",
+    "path": "map0020.png",
+    "size": [
+      511,
+      512
+    ],
+    "p05": -0.12471032440662384,
+    "p95": 0.11431428641080855,
+    "fraction_scored": 0.7637024522994129
+  },
+  {
+    "question_id": "map0021",
+    "view": "frontal",
+    "phrase": "abnormal aortic knob",
+    "path": "map0021.png",
+    "size": [
+      511,
+      512
+    ],
+    "p05": 0.008349899947643282,
+    "p95": 0.371306651830673,
+    "fraction_scored": 0.7637024522994129
+  },
+  {
+    "question_id": "map0022",
+    "view": "frontal",
+    "phrase": "hilar enlargement",
+    "path": "map0022.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.31393871158361436,
+    "p95": 0.16848348826169962,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0023",
+    "view": "frontal",
+    "phrase": "fracture",
+    "path": "map0023.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.10464702248573302,
+    "p95": 0.30859563946723934,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0024",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0024.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.22522347271442414,
+    "p95": 0.11918452382087703,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0025",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0025.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.14191893935203553,
+    "p95": 0.05289291590452194,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0026",
+    "view": "frontal",
+    "phrase": "fracture",
+    "path": "map0026.png",
+    "size": [
+      511,
+      512
+    ],
+    "p05": -0.14423747062683107,
+    "p95": 0.243952414393425,
+    "fraction_scored": 0.7637024522994129
+  },
+  {
+    "question_id": "map0027",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0027.png",
+    "size": [
+      509,
+      512
+    ],
+    "p05": -0.1651763677597046,
+    "p95": -0.001025085663423019,
+    "fraction_scored": 0.7598577173379175
+  },
+  {
+    "question_id": "map0028",
+    "view": "frontal",
+    "phrase": "pneumothorax",
+    "path": "map0028.png",
+    "size": [
+      509,
+      512
+    ],
+    "p05": -0.2617362797260284,
+    "p95": 0.18862564861774445,
+    "fraction_scored": 0.7598577173379175
+  },
+  {
+    "question_id": "map0029",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0029.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.1502615064382553,
+    "p95": 0.29515074491500853,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0030",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0030.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.1750435173511505,
+    "p95": 0.0502745695412159,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0031",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0031.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.2553455650806427,
+    "p95": 0.15752625167369833,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0032",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0032.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.1841559201478958,
+    "p95": 0.057203833013772964,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0033",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0033.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.15774768590927124,
+    "p95": 0.024888321757316537,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0034",
+    "view": "frontal",
+    "phrase": "pneumothorax",
+    "path": "map0034.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.18716790974140168,
+    "p95": 0.21624872386455535,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0035",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0035.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.19200502932071686,
+    "p95": -0.0336571678519249,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0036",
+    "view": "frontal",
+    "phrase": "pneumothorax",
+    "path": "map0036.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.10319977849721908,
+    "p95": 0.24896795153617848,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0037",
+    "view": "frontal",
+    "phrase": "fracture",
+    "path": "map0037.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.13290592208504676,
+    "p95": 0.2782127454876897,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0038",
+    "view": "frontal",
+    "phrase": "fracture",
+    "path": "map0038.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.08947998471558093,
+    "p95": 0.23063739091157912,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0039",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0039.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.14657483398914337,
+    "p95": 0.3110466361045837,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0040",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0040.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.10584288090467453,
+    "p95": 0.24079777896404267,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0041",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0041.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.16228924691677094,
+    "p95": 0.29061821103095986,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0042",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0042.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.13779108822345731,
+    "p95": 0.15062456130981441,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0043",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0043.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.14269511699676513,
+    "p95": 0.05209138616919506,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0044",
+    "view": "frontal",
+    "phrase": "pneumothorax",
+    "path": "map0044.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.14065139293670653,
+    "p95": 0.22611071467399593,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0045",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0045.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.1315668597817421,
+    "p95": -0.008198756445199261,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0046",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0046.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.15981917306780816,
+    "p95": 0.14506042450666407,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0047",
+    "view": "frontal",
+    "phrase": "hilar enlargement",
+    "path": "map0047.png",
+    "size": [
+      489,
+      512
+    ],
+    "p05": -0.1993626207113266,
+    "p95": 0.12070081382989883,
+    "fraction_scored": 0.728244024795501
+  },
+  {
+    "question_id": "map0048",
+    "view": "frontal",
+    "phrase": "fracture",
+    "path": "map0048.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.0656343761831522,
+    "p95": 0.2365507185459137,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0049",
+    "view": "frontal",
+    "phrase": "fracture",
+    "path": "map0049.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.1550856590270996,
+    "p95": 0.303951960802078,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0050",
+    "view": "frontal",
+    "phrase": "hilar enlargement",
+    "path": "map0050.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.20974336862564086,
+    "p95": 0.13448994457721677,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0051",
+    "view": "frontal",
+    "phrase": "fracture",
+    "path": "map0051.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.24322928190231324,
+    "p95": 0.24712365865707392,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0052",
+    "view": "frontal",
+    "phrase": "cardiomegaly",
+    "path": "map0052.png",
+    "size": [
+      532,
+      512
+    ],
+    "p05": -0.161717414855957,
+    "p95": 0.4251887768507003,
+    "fraction_scored": 0.7368421052631579
+  },
+  {
+    "question_id": "map0053",
+    "view": "frontal",
+    "phrase": "abnormal aortic knob",
+    "path": "map0053.png",
+    "size": [
+      532,
+      512
+    ],
+    "p05": -0.07604177594184873,
+    "p95": 0.3620877414941787,
+    "fraction_scored": 0.7368421052631579
+  },
+  {
+    "question_id": "map0054",
+    "view": "frontal",
+    "phrase": "fracture",
+    "path": "map0054.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.17865038365125654,
+    "p95": 0.14572875201702118,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0055",
+    "view": "frontal",
+    "phrase": "hilar enlargement",
+    "path": "map0055.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.0719989076256752,
+    "p95": 0.2161294154822825,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0056",
+    "view": "frontal",
+    "phrase": "cardiomegaly",
+    "path": "map0056.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.16798527240753172,
+    "p95": 0.051027795672416644,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0057",
+    "view": "frontal",
+    "phrase": "abnormal aortic knob",
+    "path": "map0057.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.01843150034546852,
+    "p95": 0.34697035551071165,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0058",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0058.png",
+    "size": [
+      435,
+      512
+    ],
+    "p05": -0.15632415786385537,
+    "p95": 0.0578955544158816,
+    "fraction_scored": 0.6483477011494253
+  },
+  {
+    "question_id": "map0059",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0059.png",
+    "size": [
+      435,
+      512
+    ],
+    "p05": -0.2024662896990776,
+    "p95": 0.08373464755713937,
+    "fraction_scored": 0.6483477011494253
+  },
+  {
+    "question_id": "map0060",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0060.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.14412220790982247,
+    "p95": 0.03439701516181228,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0061",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0061.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.1984718084335327,
+    "p95": 0.11883252635598178,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0062",
+    "view": "frontal",
+    "phrase": "cardiomegaly",
+    "path": "map0062.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.22806576937437056,
+    "p95": -0.062028572335839346,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0063",
+    "view": "frontal",
+    "phrase": "abnormal aortic knob",
+    "path": "map0063.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.04318857435137033,
+    "p95": 0.1992033645510673,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0064",
+    "view": "frontal",
+    "phrase": "fracture",
+    "path": "map0064.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.07022000961005687,
+    "p95": 0.2126537039875984,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0065",
+    "view": "frontal",
+    "phrase": "hilar enlargement",
+    "path": "map0065.png",
+    "size": [
+      618,
+      512
+    ],
+    "p05": -0.12731420695781706,
+    "p95": 0.2877865508198738,
+    "fraction_scored": 0.6343042071197411
+  },
+  {
+    "question_id": "map0066",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0066.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.11294536590576171,
+    "p95": 0.21687034070491776,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0067",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0067.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.2997376188635826,
+    "p95": 0.06396205723285675,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0068",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0068.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.13717230260372162,
+    "p95": 0.3689091205596923,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0069",
+    "view": "frontal",
+    "phrase": "pneumothorax",
+    "path": "map0069.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.062168168276548384,
+    "p95": 0.34989742636680593,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0070",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0070.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.24715038686990737,
+    "p95": 0.058391372300684447,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0071",
+    "view": "frontal",
+    "phrase": "pneumothorax",
+    "path": "map0071.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.2710375443100929,
+    "p95": 0.25741019546985616,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0072",
+    "view": "frontal",
+    "phrase": "fracture",
+    "path": "map0072.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.18182869851589198,
+    "p95": 0.23445644676685326,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0073",
+    "view": "frontal",
+    "phrase": "hilar enlargement",
+    "path": "map0073.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.2135095089673996,
+    "p95": 0.11410605460405343,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0074",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0074.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.17860021591186523,
+    "p95": -0.011720966547727585,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0075",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0075.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.17338460981845855,
+    "p95": 0.11417303681373585,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0076",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0076.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.20276162922382354,
+    "p95": -0.015683735813945547,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0077",
+    "view": "frontal",
+    "phrase": "pneumothorax",
+    "path": "map0077.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.08323508314788342,
+    "p95": 0.1604444086551666,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0078",
+    "view": "frontal",
+    "phrase": "fracture",
+    "path": "map0078.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.21746250167489048,
+    "p95": 0.18044143393635748,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0079",
+    "view": "frontal",
+    "phrase": "cardiomegaly",
+    "path": "map0079.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.10050324499607086,
+    "p95": 0.2826892793178558,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0080",
+    "view": "frontal",
+    "phrase": "abnormal aortic knob",
+    "path": "map0080.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.03171961531043053,
+    "p95": 0.2043156027793884,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0081",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0081.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.11304119117558002,
+    "p95": 0.252768090367317,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0082",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0082.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.17648006603121755,
+    "p95": 0.11049933359026896,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0083",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0083.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.1841091439127922,
+    "p95": 0.3196231380105018,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0084",
+    "view": "frontal",
+    "phrase": "pneumothorax",
+    "path": "map0084.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.127783340215683,
+    "p95": 0.2009666822850704,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0085",
+    "view": "frontal",
+    "phrase": "cardiomegaly",
+    "path": "map0085.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.14097531884908676,
+    "p95": 0.2655137464404106,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0086",
+    "view": "frontal",
+    "phrase": "abnormal aortic knob",
+    "path": "map0086.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.010772399744018911,
+    "p95": 0.4938720837235449,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0087",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0087.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.059512096643447865,
+    "p95": 0.33174932748079294,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0088",
+    "view": "frontal",
+    "phrase": "pneumothorax",
+    "path": "map0088.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": 0.0247770581394434,
+    "p95": 0.20245575606822955,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0089",
+    "view": "frontal",
+    "phrase": "fracture",
+    "path": "map0089.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.20495991110801698,
+    "p95": 0.17968974113464348,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0090",
+    "view": "frontal",
+    "phrase": "cardiomegaly",
+    "path": "map0090.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.19159725010395048,
+    "p95": 0.2852490782737731,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0091",
+    "view": "frontal",
+    "phrase": "abnormal aortic knob",
+    "path": "map0091.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.04955209791660309,
+    "p95": 0.2921381711959839,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0092",
+    "view": "frontal",
+    "phrase": "fracture",
+    "path": "map0092.png",
+    "size": [
+      498,
+      512
+    ],
+    "p05": -0.12690018117427826,
+    "p95": 0.19712693095207212,
+    "fraction_scored": 0.7421286709337349
+  },
+  {
+    "question_id": "map0093",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0093.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.0695737823843956,
+    "p95": 0.3467543795704839,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0094",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0094.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.12531435713171957,
+    "p95": 0.12617855742573722,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0095",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0095.png",
+    "size": [
+      531,
+      512
+    ],
+    "p05": -0.3470822513103485,
+    "p95": 0.1727939747273922,
+    "fraction_scored": 0.7382297551789078
+  },
+  {
+    "question_id": "map0096",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0096.png",
+    "size": [
+      531,
+      512
+    ],
+    "p05": -0.22016867995262146,
+    "p95": 0.051289090700447515,
+    "fraction_scored": 0.7382297551789078
+  },
+  {
+    "question_id": "map0097",
+    "view": "frontal",
+    "phrase": "fracture",
+    "path": "map0097.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.04132393188774586,
+    "p95": 0.36289826035499567,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0098",
+    "view": "frontal",
+    "phrase": "fracture",
+    "path": "map0098.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.1988277345895767,
+    "p95": 0.1667461395263672,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0099",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0099.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.18108814656734468,
+    "p95": 0.18782906532287588,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0100",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0100.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.04841141551733017,
+    "p95": 0.5082556515932081,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0101",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0101.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.12594925463199616,
+    "p95": 0.23705637156963347,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0102",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0102.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.2496198773384094,
+    "p95": 0.21399059593677516,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0103",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0103.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.16915693581104277,
+    "p95": 0.270819753408432,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0104",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0104.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.11449501514434815,
+    "p95": 0.05232258141040802,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0105",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0105.png",
+    "size": [
+      511,
+      512
+    ],
+    "p05": -0.16732245385646818,
+    "p95": 0.24803841412067412,
+    "fraction_scored": 0.7637024522994129
+  },
+  {
+    "question_id": "map0106",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0106.png",
+    "size": [
+      511,
+      512
+    ],
+    "p05": -0.10522213578224182,
+    "p95": 0.09577256739139547,
+    "fraction_scored": 0.7637024522994129
+  },
+  {
+    "question_id": "map0107",
+    "view": "frontal",
+    "phrase": "hilar enlargement",
+    "path": "map0107.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.21539539992809295,
+    "p95": 0.038762199133634566,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0108",
+    "view": "frontal",
+    "phrase": "fracture",
+    "path": "map0108.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.09711276441812515,
+    "p95": 0.2455844074487686,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0109",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0109.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.23649342656135558,
+    "p95": -0.024982037488371526,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0110",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0110.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.16986142545938493,
+    "p95": 0.06928205490112305,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0111",
+    "view": "frontal",
+    "phrase": "cardiomegaly",
+    "path": "map0111.png",
+    "size": [
+      510,
+      512
+    ],
+    "p05": -0.1851646676659584,
+    "p95": 0.21924594789743423,
+    "fraction_scored": 0.761780024509804
+  },
+  {
+    "question_id": "map0112",
+    "view": "frontal",
+    "phrase": "abnormal aortic knob",
+    "path": "map0112.png",
+    "size": [
+      510,
+      512
+    ],
+    "p05": -0.09853791445493698,
+    "p95": 0.31423045694828033,
+    "fraction_scored": 0.761780024509804
+  },
+  {
+    "question_id": "map0113",
+    "view": "frontal",
+    "phrase": "fracture",
+    "path": "map0113.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.10681140981614587,
+    "p95": 0.34273691773414605,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0114",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0114.png",
+    "size": [
+      510,
+      512
+    ],
+    "p05": -0.19560007750988007,
+    "p95": 0.3246493265032768,
+    "fraction_scored": 0.761780024509804
+  },
+  {
+    "question_id": "map0115",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0115.png",
+    "size": [
+      510,
+      512
+    ],
+    "p05": -0.16256136074662209,
+    "p95": 0.10307232663035393,
+    "fraction_scored": 0.761780024509804
+  },
+  {
+    "question_id": "map0116",
+    "view": "frontal",
+    "phrase": "cardiomegaly",
+    "path": "map0116.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.10403861068189144,
+    "p95": 0.43979175239801394,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0117",
+    "view": "frontal",
+    "phrase": "abnormal aortic knob",
+    "path": "map0117.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.03601747229695319,
+    "p95": 0.4281169429421425,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0118",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0118.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.10525831133127213,
+    "p95": 0.457235786318779,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0119",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0119.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.1610737159848213,
+    "p95": 0.12291229180991649,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0120",
+    "view": "frontal",
+    "phrase": "fracture",
+    "path": "map0120.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.25200190097093583,
+    "p95": 0.21295547038316726,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0121",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0121.png",
+    "size": [
+      423,
+      512
+    ],
+    "p05": -0.21641128659248351,
+    "p95": 0.12933097258210183,
+    "fraction_scored": 0.6321106678486997
+  },
+  {
+    "question_id": "map0122",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0122.png",
+    "size": [
+      423,
+      512
+    ],
+    "p05": 0.04966491255909205,
+    "p95": 0.48030110895633693,
+    "fraction_scored": 0.6321106678486997
+  },
+  {
+    "question_id": "map0123",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0123.png",
+    "size": [
+      495,
+      512
+    ],
+    "p05": -0.24732068479061126,
+    "p95": 0.0884820327162743,
+    "fraction_scored": 0.739776672979798
+  },
+  {
+    "question_id": "map0124",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0124.png",
+    "size": [
+      495,
+      512
+    ],
+    "p05": -0.18154100477695465,
+    "p95": 0.06121083348989487,
+    "fraction_scored": 0.739776672979798
+  },
+  {
+    "question_id": "map0125",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0125.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.20804597437381744,
+    "p95": 0.053893321007490114,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0126",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0126.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.05714371576905251,
+    "p95": 0.40022289156913754,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0127",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0127.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.22561376094818114,
+    "p95": 0.1452888160943985,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0128",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0128.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.1124693587422371,
+    "p95": 0.0861524924635887,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0129",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0129.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.17205821275711058,
+    "p95": 0.210322105884552,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0130",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0130.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.12255987972021103,
+    "p95": 0.18137550354003906,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0131",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0131.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.2662759810686111,
+    "p95": 0.04742472246289253,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0132",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0132.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.14551878198981283,
+    "p95": 0.10136315748095512,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0133",
+    "view": "frontal",
+    "phrase": "cardiomegaly",
+    "path": "map0133.png",
+    "size": [
+      421,
+      512
+    ],
+    "p05": -0.23083285465836526,
+    "p95": 0.25305548459291455,
+    "fraction_scored": 0.6282660332541568
+  },
+  {
+    "question_id": "map0134",
+    "view": "frontal",
+    "phrase": "abnormal aortic knob",
+    "path": "map0134.png",
+    "size": [
+      421,
+      512
+    ],
+    "p05": -0.1259123057126999,
+    "p95": 0.3598775297403334,
+    "fraction_scored": 0.6282660332541568
+  },
+  {
+    "question_id": "map0135",
+    "view": "frontal",
+    "phrase": "hilar enlargement",
+    "path": "map0135.png",
+    "size": [
+      511,
+      512
+    ],
+    "p05": -0.10757386386394499,
+    "p95": 0.29004549384117123,
+    "fraction_scored": 0.7637024522994129
+  },
+  {
+    "question_id": "map0136",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0136.png",
+    "size": [
+      436,
+      512
+    ],
+    "p05": -0.1101255714893341,
+    "p95": 0.4206487238407135,
+    "fraction_scored": 0.6502696745986238
+  },
+  {
+    "question_id": "map0137",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0137.png",
+    "size": [
+      436,
+      512
+    ],
+    "p05": -0.18610410392284393,
+    "p95": 0.05519162863492966,
+    "fraction_scored": 0.6502696745986238
+  },
+  {
+    "question_id": "map0138",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0138.png",
+    "size": [
+      508,
+      512
+    ],
+    "p05": -0.14698753505945206,
+    "p95": 0.447266086935997,
+    "fraction_scored": 0.757935531496063
+  },
+  {
+    "question_id": "map0139",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0139.png",
+    "size": [
+      508,
+      512
+    ],
+    "p05": -0.1315445713698864,
+    "p95": 0.1898772157728672,
+    "fraction_scored": 0.757935531496063
+  },
+  {
+    "question_id": "map0140",
+    "view": "frontal",
+    "phrase": "fracture",
+    "path": "map0140.png",
+    "size": [
+      423,
+      512
+    ],
+    "p05": -0.09483732692897316,
+    "p95": 0.31887325942516326,
+    "fraction_scored": 0.6321106678486997
+  },
+  {
+    "question_id": "map0141",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0141.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.02287299372255802,
+    "p95": 0.24813510477542877,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0142",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0142.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.10258926823735237,
+    "p95": 0.478815421462059,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0143",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0143.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.10246043838560581,
+    "p95": 0.49387630820274353,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0144",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0144.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.13941332325339317,
+    "p95": 0.14378728717565536,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0145",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0145.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.23323142901062965,
+    "p95": 0.17963150516152382,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0146",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0146.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.17034302279353142,
+    "p95": 0.25220947712659836,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0147",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0147.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.17943458259105682,
+    "p95": 0.22335298731923103,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0148",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0148.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.27492573857307434,
+    "p95": 0.11474098451435566,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0149",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0149.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.13631539419293404,
+    "p95": 0.02564301248639822,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0150",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0150.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.05105019826442003,
+    "p95": 0.19894161447882652,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0151",
+    "view": "frontal",
+    "phrase": "pneumonia",
+    "path": "map0151.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.12312909960746765,
+    "p95": 0.25305427610874176,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0152",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0152.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.20238150283694267,
+    "p95": -0.001335791195742786,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0153",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0153.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.0880783163011074,
+    "p95": 0.21016202494502068,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0154",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0154.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.26050548255443573,
+    "p95": 0.0682334303855896,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0155",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0155.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.1701032929122448,
+    "p95": 0.10211784020066261,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0156",
+    "view": "frontal",
+    "phrase": "pneumonia",
+    "path": "map0156.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.15758013725280762,
+    "p95": 0.19546154513955116,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0157",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0157.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.2641281336545944,
+    "p95": 0.11189712770283222,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0158",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0158.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.04197114333510399,
+    "p95": 0.15844408050179482,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0159",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0159.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.20440224930644035,
+    "p95": 0.13967259600758553,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0160",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0160.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.07007370702922344,
+    "p95": 0.309445820748806,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0161",
+    "view": "frontal",
+    "phrase": "pneumothorax",
+    "path": "map0161.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": 0.020253348164260387,
+    "p95": 0.4353453814983368,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0162",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0162.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.20117634534835815,
+    "p95": 0.16700531542301178,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0163",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0163.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.07898981124162674,
+    "p95": 0.27698785066604614,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0164",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0164.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.10221644304692745,
+    "p95": 0.1873687095940113,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0165",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0165.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.2050134390592575,
+    "p95": 0.06779146939516068,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0166",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0166.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.3052244633436203,
+    "p95": 0.189256951212883,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0167",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0167.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.17196105048060417,
+    "p95": 0.1540793888270855,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0168",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0168.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.21370168030261993,
+    "p95": 0.2274843566119671,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0169",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0169.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.2587704285979271,
+    "p95": 0.2779160514473915,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0170",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0170.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.21530533581972122,
+    "p95": -0.0003482054016785696,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0171",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0171.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.10199573263525963,
+    "p95": 0.2085431031882763,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0172",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0172.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.09145715273916721,
+    "p95": 0.13504711911082268,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0173",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0173.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.30203889310359955,
+    "p95": 0.05630344431847334,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0174",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0174.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.08637344650924206,
+    "p95": 0.466214619576931,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0175",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0175.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.13771024346351624,
+    "p95": 0.3612592741847038,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0176",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0176.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.05737215932458639,
+    "p95": 0.18065889179706573,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0177",
+    "view": "frontal",
+    "phrase": "pneumonia",
+    "path": "map0177.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.09096574038267136,
+    "p95": 0.42708294838666916,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0178",
+    "view": "frontal",
+    "phrase": "pneumonia",
+    "path": "map0178.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.06834891065955162,
+    "p95": 0.49281033128499985,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0179",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0179.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.17189577594399452,
+    "p95": 0.28598541021347046,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0180",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0180.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.3178454041481018,
+    "p95": 0.18167860433459282,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0181",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0181.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.01087028719484806,
+    "p95": 0.3413611724972725,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0182",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0182.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.2470109835267067,
+    "p95": 0.10391209274530411,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0183",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0183.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": 0.011622018413618207,
+    "p95": 0.48198430985212326,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0184",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0184.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.13336873054504395,
+    "p95": 0.5109850466251373,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0185",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0185.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.18865497782826424,
+    "p95": 0.19661837443709373,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0186",
+    "view": "frontal",
+    "phrase": "pneumothorax",
+    "path": "map0186.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.04130971059203148,
+    "p95": 0.5808106660842896,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0187",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0187.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.14186852425336838,
+    "p95": 0.021598869934678078,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0188",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0188.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.2667483687400818,
+    "p95": 0.07012347131967545,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0189",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0189.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.15784861519932747,
+    "p95": 0.26234356313943863,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0190",
+    "view": "frontal",
+    "phrase": "pneumonia",
+    "path": "map0190.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.07580333203077316,
+    "p95": 0.3022337406873703,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0191",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0191.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.26989341527223587,
+    "p95": 0.03517340775579214,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0192",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0192.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.09129299223423004,
+    "p95": 0.24113598093390465,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0193",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0193.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.2770262584090233,
+    "p95": 0.04923273157328367,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0194",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0194.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.020863105077296495,
+    "p95": 0.5380038917064667,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0195",
+    "view": "frontal",
+    "phrase": "nodule",
+    "path": "map0195.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": 0.04282263573259115,
+    "p95": 0.3482271432876587,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0196",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0196.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.14355336874723434,
+    "p95": 0.24877967685461044,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0197",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0197.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.26775967329740524,
+    "p95": 0.3108506575226784,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0198",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0198.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.03262985125184059,
+    "p95": 0.16294610872864723,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0199",
+    "view": "frontal",
+    "phrase": "pneumonia",
+    "path": "map0199.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.14838484302163124,
+    "p95": 0.1927734836935997,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0200",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0200.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.21394648030400276,
+    "p95": 0.33871930092573166,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0201",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0201.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.1853879913687706,
+    "p95": 0.2844679281115532,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0202",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0202.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.21053000912070274,
+    "p95": 0.10202740877866745,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0203",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0203.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.20978380367159843,
+    "p95": 0.3905516341328621,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0204",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0204.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.24305199459195137,
+    "p95": 0.17517976462841034,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0205",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0205.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.15499833598732948,
+    "p95": 0.1591985635459423,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0206",
+    "view": "frontal",
+    "phrase": "pneumonia",
+    "path": "map0206.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.06531866639852524,
+    "p95": 0.323203980922699,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0207",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0207.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.2202320545911789,
+    "p95": 0.1498023234307766,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0208",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0208.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.1560463160276413,
+    "p95": 0.24305594339966774,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0209",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0209.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.08721554465591908,
+    "p95": 0.22006531804800034,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0210",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0210.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.09563553333282471,
+    "p95": 0.21902936324477196,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0211",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0211.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.25550681352615356,
+    "p95": -0.021999686490744352,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0212",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0212.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.22734729573130608,
+    "p95": 0.02814173698425293,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0213",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0213.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.2822840064764023,
+    "p95": -0.0028963026124984026,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0214",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0214.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.11586094088852406,
+    "p95": 0.26979854702949524,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0215",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0215.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.1334180198609829,
+    "p95": 0.021749256644397974,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0216",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0216.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.19080212339758873,
+    "p95": 0.061409578658640385,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0217",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0217.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.0836154855787754,
+    "p95": 0.21251510456204414,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0218",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0218.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.15727220848202705,
+    "p95": 0.4151533395051956,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0219",
+    "view": "frontal",
+    "phrase": "pneumonia",
+    "path": "map0219.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.22906791418790817,
+    "p95": 0.4205918163061142,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0220",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0220.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.2931952029466629,
+    "p95": 0.07668212428689003,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0221",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0221.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.05071284528821707,
+    "p95": 0.5327769070863724,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0222",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0222.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.05748277809470892,
+    "p95": 0.3291221857070923,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0223",
+    "view": "frontal",
+    "phrase": "nodule",
+    "path": "map0223.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.07474828511476517,
+    "p95": 0.2058575190603733,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0224",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0224.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.030576139222830534,
+    "p95": 0.40947430580854416,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0225",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0225.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.1264554001390934,
+    "p95": 0.14581404253840446,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0226",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0226.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.12124383263289928,
+    "p95": 0.045921976678073406,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0227",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0227.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.11682246625423431,
+    "p95": 0.29998042434453964,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0228",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0228.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.23474577069282532,
+    "p95": 0.3854709267616272,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0229",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0229.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.11685165017843246,
+    "p95": 0.1492418237030506,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0230",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0230.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.16884129121899605,
+    "p95": 0.19953588396310806,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0231",
+    "view": "frontal",
+    "phrase": "pneumonia",
+    "path": "map0231.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.2663368433713913,
+    "p95": 0.27556902915239334,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0232",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0232.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.06104591768234968,
+    "p95": 0.12559175863862038,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0233",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0233.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.06742250919342041,
+    "p95": 0.4364983066916466,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0234",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0234.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.3181864693760872,
+    "p95": -0.06059345416724682,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0235",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0235.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.1244102269411087,
+    "p95": 0.17367181926965714,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0236",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0236.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.1186626497656107,
+    "p95": 0.0296172471717,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0237",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0237.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.2436973862349987,
+    "p95": 0.09194419719278812,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0238",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0238.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.28670167922973633,
+    "p95": 0.21758320555090904,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0239",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0239.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.10566564835608006,
+    "p95": 0.26638461649417877,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0240",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0240.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.08412978239357471,
+    "p95": 0.3193369284272194,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0241",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0241.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.24221499636769295,
+    "p95": -0.041234226897358894,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0242",
+    "view": "frontal",
+    "phrase": "consolidation",
+    "path": "map0242.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.2221466451883316,
+    "p95": 0.26650532335042953,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0243",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0243.png",
+    "size": [
+      1024,
+      1024
+    ],
+    "p05": -0.25378328561782837,
+    "p95": 0.1781797893345356,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0244",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0244.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.11663910262286663,
+    "p95": 0.4135613277554508,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0245",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0245.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.22748221084475517,
+    "p95": 0.18414800763130182,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0246",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0246.png",
+    "size": [
+      498,
+      512
+    ],
+    "p05": -0.047791169583797456,
+    "p95": 0.3021983206272125,
+    "fraction_scored": 0.7421286709337349
+  },
+  {
+    "question_id": "map0247",
+    "view": "lateral",
+    "phrase": "pleural effusion",
+    "path": "map0247.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.06719936579465866,
+    "p95": 0.29395701289176895,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0248",
+    "view": "lateral",
+    "phrase": "pleural effusion",
+    "path": "map0248.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.13549675196409225,
+    "p95": 0.17026693746447563,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0249",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0249.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.12276038452982903,
+    "p95": 0.3566157147288322,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0250",
+    "view": "lateral",
+    "phrase": "pleural effusion",
+    "path": "map0250.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.09155687317252158,
+    "p95": 0.38685487061738943,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0251",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0251.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.11821176707744598,
+    "p95": 0.5153696805238718,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0252",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0252.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.19030777364969254,
+    "p95": 0.3042413309216499,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0253",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0253.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.20253574550151826,
+    "p95": 0.07516174316406235,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0254",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0254.png",
+    "size": [
+      566,
+      512
+    ],
+    "p05": -0.2407859019935131,
+    "p95": 0.07330488413572309,
+    "fraction_scored": 0.6925795053003534
+  },
+  {
+    "question_id": "map0255",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0255.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.13705453351140023,
+    "p95": 0.4317226976156234,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0256",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0256.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.11089340932667255,
+    "p95": 0.34241049140691754,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0257",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0257.png",
+    "size": [
+      515,
+      512
+    ],
+    "p05": -0.2849911689758301,
+    "p95": 0.03407389782369099,
+    "fraction_scored": 0.7611650485436893
+  },
+  {
+    "question_id": "map0258",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0258.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.09877889156341553,
+    "p95": 0.44632685929536814,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0259",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0259.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.2437024772167206,
+    "p95": 0.30431108772754667,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0260",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0260.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.19069802314043044,
+    "p95": 0.37172227352857423,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0261",
+    "view": "lateral",
+    "phrase": "pleural effusion",
+    "path": "map0261.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.021012386307120323,
+    "p95": 0.13068496137857435,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0262",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0262.png",
+    "size": [
+      532,
+      512
+    ],
+    "p05": -0.21098150387406348,
+    "p95": 0.2108749292790889,
+    "fraction_scored": 0.7368421052631579
+  },
+  {
+    "question_id": "map0263",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0263.png",
+    "size": [
+      619,
+      512
+    ],
+    "p05": -0.08667212016880511,
+    "p95": 0.2784880548715591,
+    "fraction_scored": 0.6332794830371568
+  },
+  {
+    "question_id": "map0264",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0264.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.1312678076326847,
+    "p95": 0.25812501758337014,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0265",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0265.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.14881492853164674,
+    "p95": 0.3904971733689307,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0266",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0266.png",
+    "size": [
+      423,
+      512
+    ],
+    "p05": -0.08810104429721832,
+    "p95": 0.2569185674190521,
+    "fraction_scored": 0.6321106678486997
+  },
+  {
+    "question_id": "map0267",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0267.png",
+    "size": [
+      423,
+      512
+    ],
+    "p05": -0.18412496596574784,
+    "p95": 0.2075764864683151,
+    "fraction_scored": 0.6321106678486997
+  },
+  {
+    "question_id": "map0268",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0268.png",
+    "size": [
+      511,
+      512
+    ],
+    "p05": -0.20019175112247467,
+    "p95": 0.05478771403431891,
+    "fraction_scored": 0.7637024522994129
+  },
+  {
+    "question_id": "map0269",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0269.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.1634999431669712,
+    "p95": 0.44061828106641704,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0270",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0270.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.31314323246479037,
+    "p95": -0.0024804919841699743,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0271",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0271.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.20211820304393768,
+    "p95": 0.2950696036219594,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0272",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0272.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.08636655732989311,
+    "p95": 0.33508362025022503,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0273",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0273.png",
+    "size": [
+      618,
+      512
+    ],
+    "p05": -0.1419824793934822,
+    "p95": 0.5194071650505061,
+    "fraction_scored": 0.6343042071197411
+  },
+  {
+    "question_id": "map0274",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0274.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.1295188143849373,
+    "p95": 0.460991896688938,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0275",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0275.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.17260777652263642,
+    "p95": 0.06839149594306941,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0276",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0276.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.17534232139587402,
+    "p95": 0.33801935017108914,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0277",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0277.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.2865070402622223,
+    "p95": 0.13304124101996398,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0278",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0278.png",
+    "size": [
+      597,
+      512
+    ],
+    "p05": -0.216473139077425,
+    "p95": 0.04769063405692573,
+    "fraction_scored": 0.6566164154103853
+  },
+  {
+    "question_id": "map0279",
+    "view": "lateral",
+    "phrase": "pleural effusion",
+    "path": "map0279.png",
+    "size": [
+      618,
+      512
+    ],
+    "p05": -0.09924875907599925,
+    "p95": 0.23016939684748647,
+    "fraction_scored": 0.6343042071197411
+  },
+  {
+    "question_id": "map0280",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0280.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.1303423210978508,
+    "p95": 0.28600978553295114,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0281",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0281.png",
+    "size": [
+      515,
+      512
+    ],
+    "p05": -0.1486777327954769,
+    "p95": 0.3961212262511247,
+    "fraction_scored": 0.7611650485436893
+  },
+  {
+    "question_id": "map0282",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0282.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.25852943658828736,
+    "p95": 0.1600002020597458,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0283",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0283.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.18150113821029662,
+    "p95": 0.061880552768707235,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0284",
+    "view": "lateral",
+    "phrase": "pleural effusion",
+    "path": "map0284.png",
+    "size": [
+      514,
+      512
+    ],
+    "p05": -0.06251993402838707,
+    "p95": 0.17240298911929122,
+    "fraction_scored": 0.7626459143968871
+  },
+  {
+    "question_id": "map0285",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0285.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.18882029354572297,
+    "p95": 0.14029566943645472,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0286",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0286.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.18440091088414193,
+    "p95": -0.02525528473779562,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0287",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0287.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.273095653951168,
+    "p95": 0.04437367040663946,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0288",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0288.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.11144947558641434,
+    "p95": 0.24068251252174377,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0289",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0289.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.12133031450212002,
+    "p95": 0.2952676728367804,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0290",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0290.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.20121159553527831,
+    "p95": 0.2723381698131561,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0291",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0291.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.1438881829380989,
+    "p95": 0.14801730066537855,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0292",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0292.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.2566783010959625,
+    "p95": 0.1095217496156691,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0293",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0293.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.17212530598044395,
+    "p95": 0.40023743808269435,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0294",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0294.png",
+    "size": [
+      511,
+      512
+    ],
+    "p05": -0.20679755210876466,
+    "p95": 0.40672989487648004,
+    "fraction_scored": 0.7637024522994129
+  },
+  {
+    "question_id": "map0295",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0295.png",
+    "size": [
+      618,
+      512
+    ],
+    "p05": -0.17273963317275046,
+    "p95": 0.5445039868354795,
+    "fraction_scored": 0.6343042071197411
+  },
+  {
+    "question_id": "map0296",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0296.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.21234625577926636,
+    "p95": 0.16031856834888455,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0297",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0297.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.10582337751984597,
+    "p95": 0.29034032076597144,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0298",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0298.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.16326030492782592,
+    "p95": 0.196974954009056,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0299",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0299.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.2355019599199295,
+    "p95": 0.1503913730382919,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0300",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0300.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.20194151178002356,
+    "p95": 0.3090729475021361,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0301",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0301.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.049632727354764934,
+    "p95": 0.10640224367380141,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0302",
+    "view": "lateral",
+    "phrase": "pleural effusion",
+    "path": "map0302.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.1410517528653145,
+    "p95": 0.11509365737438194,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0303",
+    "view": "lateral",
+    "phrase": "pleural effusion",
+    "path": "map0303.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.016432635486125946,
+    "p95": 0.4560258716344833,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0304",
+    "view": "lateral",
+    "phrase": "pleural effusion",
+    "path": "map0304.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.10963941402733325,
+    "p95": 0.33967866897582977,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0305",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0305.png",
+    "size": [
+      606,
+      512
+    ],
+    "p05": -0.12451848052442072,
+    "p95": 0.5096140861511229,
+    "fraction_scored": 0.6468646864686468
+  },
+  {
+    "question_id": "map0306",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0306.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.1721503973007202,
+    "p95": 0.059446629881858795,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0307",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0307.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.16906318664550782,
+    "p95": 0.24398404061794277,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0308",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0308.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.12759290263056755,
+    "p95": 0.19600116685032842,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0309",
+    "view": "lateral",
+    "phrase": "pleural effusion",
+    "path": "map0309.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.08350173123180867,
+    "p95": 0.0620660489425063,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0310",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0310.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.06626523733139038,
+    "p95": 0.4407230198383331,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0311",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0311.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.22316807508468628,
+    "p95": 0.1622597247362133,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0312",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0312.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.21285478472709654,
+    "p95": 0.0018571798689663204,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0313",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0313.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.1306101217865944,
+    "p95": 0.43941178917884793,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0314",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0314.png",
+    "size": [
+      601,
+      512
+    ],
+    "p05": -0.10508396290242672,
+    "p95": 0.38366645872592914,
+    "fraction_scored": 0.6522462562396006
+  },
+  {
+    "question_id": "map0315",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0315.png",
+    "size": [
+      511,
+      512
+    ],
+    "p05": -0.1675293982028961,
+    "p95": 0.30503056049346916,
+    "fraction_scored": 0.7637024522994129
+  },
+  {
+    "question_id": "map0316",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0316.png",
+    "size": [
+      511,
+      512
+    ],
+    "p05": -0.19406816065311433,
+    "p95": 0.18986002206802363,
+    "fraction_scored": 0.7637024522994129
+  },
+  {
+    "question_id": "map0317",
+    "view": "lateral",
+    "phrase": "pleural effusion",
+    "path": "map0317.png",
+    "size": [
+      511,
+      512
+    ],
+    "p05": -0.031582310795784,
+    "p95": 0.12532982528209685,
+    "fraction_scored": 0.7637024522994129
+  },
+  {
+    "question_id": "map0318",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0318.png",
+    "size": [
+      613,
+      512
+    ],
+    "p05": -0.14854404404759408,
+    "p95": 0.41676810085773436,
+    "fraction_scored": 0.6394779771615008
+  },
+  {
+    "question_id": "map0319",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0319.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.21437094807624815,
+    "p95": 0.11943814791738985,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0320",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0320.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.15641826242208481,
+    "p95": 0.33074193298816673,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0321",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0321.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.21634587347507478,
+    "p95": 0.1456370294094085,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0322",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0322.png",
+    "size": [
+      423,
+      512
+    ],
+    "p05": -0.10163983218371868,
+    "p95": 0.18879263326525647,
+    "fraction_scored": 0.6321106678486997
+  },
+  {
+    "question_id": "map0323",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0323.png",
+    "size": [
+      493,
+      512
+    ],
+    "p05": -0.05077788233757019,
+    "p95": 0.28940993547439575,
+    "fraction_scored": 0.7359319536004056
+  },
+  {
+    "question_id": "map0324",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0324.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.17786891162395477,
+    "p95": 0.13006202280521392,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0325",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0325.png",
+    "size": [
+      495,
+      512
+    ],
+    "p05": -0.10957400947809219,
+    "p95": 0.307186359167099,
+    "fraction_scored": 0.739776672979798
+  },
+  {
+    "question_id": "map0326",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0326.png",
+    "size": [
+      423,
+      512
+    ],
+    "p05": -0.04992557298392057,
+    "p95": 0.3883141025900838,
+    "fraction_scored": 0.6321106678486997
+  },
+  {
+    "question_id": "map0327",
+    "view": "lateral",
+    "phrase": "pleural effusion",
+    "path": "map0327.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.02416895143687725,
+    "p95": 0.3200401887297626,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0328",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0328.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.19789471104741096,
+    "p95": 0.255782766640186,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0329",
+    "view": "lateral",
+    "phrase": "pleural effusion",
+    "path": "map0329.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.033126622438430786,
+    "p95": 0.3519867226481435,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0330",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0330.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.13065390288829803,
+    "p95": 0.13016482889652248,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0331",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0331.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.10572536550462246,
+    "p95": 0.31967214047908776,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0332",
+    "view": "lateral",
+    "phrase": "pleural effusion",
+    "path": "map0332.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.047106927260756486,
+    "p95": 0.24111528396606444,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0333",
+    "view": "lateral",
+    "phrase": "pleural effusion",
+    "path": "map0333.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.1690613403916359,
+    "p95": 0.030711432918906212,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0334",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0334.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.17774198949337006,
+    "p95": 0.28351996392011636,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0335",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0335.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.24711450934410095,
+    "p95": 0.15845019221305826,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0336",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0336.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.13742254674434662,
+    "p95": 0.1690145730972289,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0337",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0337.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.12296421825885773,
+    "p95": 0.2528868690133093,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0338",
+    "view": "lateral",
+    "phrase": "pleural effusion",
+    "path": "map0338.png",
+    "size": [
+      613,
+      512
+    ],
+    "p05": -0.023790370672941208,
+    "p95": 0.35463949888944607,
+    "fraction_scored": 0.6394779771615008
+  },
+  {
+    "question_id": "map0339",
+    "view": "lateral",
+    "phrase": "pleural effusion",
+    "path": "map0339.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.1964293085038662,
+    "p95": 0.040869227796792945,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0340",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0340.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.2565265655517578,
+    "p95": 0.11468882858753202,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0341",
+    "view": "lateral",
+    "phrase": "pleural effusion",
+    "path": "map0341.png",
+    "size": [
+      615,
+      512
+    ],
+    "p05": -0.013128562830388546,
+    "p95": 0.27037405669689174,
+    "fraction_scored": 0.6373983739837399
+  },
+  {
+    "question_id": "map0342",
+    "view": "lateral",
+    "phrase": "pleural effusion",
+    "path": "map0342.png",
+    "size": [
+      618,
+      512
+    ],
+    "p05": -0.06841606386005877,
+    "p95": 0.301737406849861,
+    "fraction_scored": 0.6343042071197411
+  },
+  {
+    "question_id": "map0343",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0343.png",
+    "size": [
+      491,
+      512
+    ],
+    "p05": -0.04080583155155182,
+    "p95": 0.37264955043792725,
+    "fraction_scored": 0.7320877354887984
+  },
+  {
+    "question_id": "map0344",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0344.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.11069034710526467,
+    "p95": 0.3557125270366668,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0345",
+    "view": "lateral",
+    "phrase": "pleural effusion",
+    "path": "map0345.png",
+    "size": [
+      515,
+      512
+    ],
+    "p05": -0.08738356083631516,
+    "p95": 0.13340838924050322,
+    "fraction_scored": 0.7611650485436893
+  },
+  {
+    "question_id": "map0346",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0346.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.18079051673412322,
+    "p95": 0.28026708960533137,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0347",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0347.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.11766114123165608,
+    "p95": 0.5625063508749008,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0348",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0348.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.12146005146205426,
+    "p95": 0.3907575711607933,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0349",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0349.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.1113980308175087,
+    "p95": 0.12484899312257766,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0350",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0350.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.203945130109787,
+    "p95": 0.23084449395537332,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0351",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0351.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.016000328585505486,
+    "p95": 0.4323002040386199,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0352",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0352.png",
+    "size": [
+      618,
+      512
+    ],
+    "p05": -0.07880729138851165,
+    "p95": 0.5913013279438016,
+    "fraction_scored": 0.6343042071197411
+  },
+  {
+    "question_id": "map0353",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0353.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.10081281214952469,
+    "p95": 0.2960839465260506,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0354",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0354.png",
+    "size": [
+      525,
+      512
+    ],
+    "p05": -0.2416095420718193,
+    "p95": 0.23665555715560904,
+    "fraction_scored": 0.7466666666666667
+  },
+  {
+    "question_id": "map0355",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "map0355.png",
+    "size": [
+      464,
+      512
+    ],
+    "p05": -0.06632490269839764,
+    "p95": 0.3281668722629547,
+    "fraction_scored": 0.69384765625
+  },
+  {
+    "question_id": "map0356",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0356.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.20946919545531273,
+    "p95": 0.34953662753105164,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0357",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0357.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.17507791817188262,
+    "p95": 0.15941011309623718,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0358",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0358.png",
+    "size": [
+      602,
+      512
+    ],
+    "p05": -0.12469033151865005,
+    "p95": 0.49211835861206044,
+    "fraction_scored": 0.6511627906976745
+  },
+  {
+    "question_id": "map0359",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0359.png",
+    "size": [
+      436,
+      512
+    ],
+    "p05": -0.2735685706138611,
+    "p95": 0.07139036804437637,
+    "fraction_scored": 0.6502696745986238
+  },
+  {
+    "question_id": "map0360",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0360.png",
+    "size": [
+      618,
+      512
+    ],
+    "p05": -0.08104685768485069,
+    "p95": 0.39984966069459854,
+    "fraction_scored": 0.6343042071197411
+  },
+  {
+    "question_id": "map0361",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0361.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.09566504508256912,
+    "p95": 0.20486038550734514,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0362",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0362.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.2701553016901016,
+    "p95": -0.003855222417042099,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0363",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0363.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.26769421994686127,
+    "p95": 0.06760090589523315,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0364",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0364.png",
+    "size": [
+      606,
+      512
+    ],
+    "p05": -0.18154316917061805,
+    "p95": 0.3956941246986387,
+    "fraction_scored": 0.6468646864686468
+  },
+  {
+    "question_id": "map0365",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0365.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.14795976355671883,
+    "p95": 0.08703163117170333,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0366",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0366.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.1544979490339756,
+    "p95": 0.005866277357563265,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0367",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0367.png",
+    "size": [
+      423,
+      512
+    ],
+    "p05": -0.16858719289302826,
+    "p95": 0.3049691066145892,
+    "fraction_scored": 0.6321106678486997
+  },
+  {
+    "question_id": "map0368",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0368.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.12154792100191116,
+    "p95": 0.3942533910274505,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0369",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0369.png",
+    "size": [
+      513,
+      512
+    ],
+    "p05": -0.14558974653482437,
+    "p95": 0.11533843129873268,
+    "fraction_scored": 0.7641325536062378
+  },
+  {
+    "question_id": "map0370",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0370.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.2398791342973709,
+    "p95": 0.11198086589574793,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0371",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0371.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.13043951913714405,
+    "p95": 0.3155257448554038,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0372",
+    "view": "lateral",
+    "phrase": "cardiomegaly",
+    "path": "map0372.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.0845437817275524,
+    "p95": 0.4929609447717666,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0373",
+    "view": "lateral",
+    "phrase": "cardiomegaly",
+    "path": "map0373.png",
+    "size": [
+      509,
+      512
+    ],
+    "p05": -0.11109415143728256,
+    "p95": 0.4557987451553344,
+    "fraction_scored": 0.7598577173379175
+  },
+  {
+    "question_id": "map0374",
+    "view": "lateral",
+    "phrase": "cardiomegaly",
+    "path": "map0374.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.09519934467971325,
+    "p95": 0.32290869951248147,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0375",
+    "view": "frontal",
+    "phrase": "cardiomegaly",
+    "path": "map0375.png",
+    "size": [
+      510,
+      512
+    ],
+    "p05": -0.10078779608011246,
+    "p95": 0.2857472598552704,
+    "fraction_scored": 0.761780024509804
+  },
+  {
+    "question_id": "map0376",
+    "view": "frontal",
+    "phrase": "cardiomegaly",
+    "path": "map0376.png",
+    "size": [
+      505,
+      512
+    ],
+    "p05": -0.13121788203716278,
+    "p95": 0.22622093558311462,
+    "fraction_scored": 0.7521697091584159
+  },
+  {
+    "question_id": "map0377",
+    "view": "lateral",
+    "phrase": "cardiomegaly",
+    "path": "map0377.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.15146035328507423,
+    "p95": 0.23396020159125328,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0378",
+    "view": "lateral",
+    "phrase": "cardiomegaly",
+    "path": "map0378.png",
+    "size": [
+      512,
+      512
+    ],
+    "p05": -0.12881868481636047,
+    "p95": 0.33039698749780616,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "map0379",
+    "view": "lateral",
+    "phrase": "cardiomegaly",
+    "path": "map0379.png",
+    "size": [
+      511,
+      512
+    ],
+    "p05": -0.09354856610298157,
+    "p95": 0.3168190598487852,
+    "fraction_scored": 0.7637024522994129
+  },
+  {
+    "question_id": "map0380",
+    "view": "frontal",
+    "phrase": "cardiomegaly",
+    "path": "map0380.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.20788019597530366,
+    "p95": 0.4196269452571868,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0381",
+    "view": "frontal",
+    "phrase": "cardiomegaly",
+    "path": "map0381.png",
+    "size": [
+      516,
+      512
+    ],
+    "p05": -0.10027626901865005,
+    "p95": 0.6045049101114273,
+    "fraction_scored": 0.7596899224806202
+  },
+  {
+    "question_id": "map0382",
+    "view": "frontal",
+    "phrase": "cardiomegaly",
+    "path": "map0382.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.0976182535290718,
+    "p95": 0.43177452683448786,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0383",
+    "view": "frontal",
+    "phrase": "atelectasis",
+    "path": "map0383.png",
+    "size": [
+      579,
+      512
+    ],
+    "p05": -0.1874676689505577,
+    "p95": 0.23128854110836922,
+    "fraction_scored": 0.6770293609671848
+  },
+  {
+    "question_id": "map0384",
+    "view": "lateral",
+    "phrase": "cardiomegaly",
+    "path": "map0384.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.18772718906402586,
+    "p95": 0.5413017690181726,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0385",
+    "view": "lateral",
+    "phrase": "cardiomegaly",
+    "path": "map0385.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.08875969126820564,
+    "p95": 0.40468188375234543,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0386",
+    "view": "frontal",
+    "phrase": "cardiomegaly",
+    "path": "map0386.png",
+    "size": [
+      506,
+      512
+    ],
+    "p05": -0.08984240628778935,
+    "p95": 0.6174482345581055,
+    "fraction_scored": 0.7540915266798419
+  },
+  {
+    "question_id": "map0387",
+    "view": "lateral",
+    "phrase": "atelectasis",
+    "path": "map0387.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.1438550055027008,
+    "p95": 0.24092360660433765,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0388",
+    "view": "lateral",
+    "phrase": "cardiomegaly",
+    "path": "map0388.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.09669616520404815,
+    "p95": 0.1960643619298931,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0389",
+    "view": "lateral",
+    "phrase": "cardiomegaly",
+    "path": "map0389.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.07388824224472046,
+    "p95": 0.5396076887845987,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0390",
+    "view": "frontal",
+    "phrase": "cardiomegaly",
+    "path": "map0390.png",
+    "size": [
+      420,
+      512
+    ],
+    "p05": -0.15503104031085968,
+    "p95": 0.6101089239120483,
+    "fraction_scored": 0.6263439360119047
+  },
+  {
+    "question_id": "map0391",
+    "view": "lateral",
+    "phrase": "cardiomegaly",
+    "path": "map0391.png",
+    "size": [
+      624,
+      512
+    ],
+    "p05": -0.09449042677879334,
+    "p95": 0.5138084024190901,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "map0392",
+    "view": "frontal",
+    "phrase": "cardiomegaly",
+    "path": "map0392.png",
+    "size": [
+      422,
+      512
+    ],
+    "p05": -0.1519613265991211,
+    "p95": 0.6101564168930054,
+    "fraction_scored": 0.6301882775473934
+  },
+  {
+    "question_id": "map0393",
+    "view": "frontal",
+    "phrase": "cardiomegaly",
+    "path": "map0393.png",
+    "size": [
+      419,
+      512
+    ],
+    "p05": -0.12018584087491035,
+    "p95": 0.3343469798564911,
+    "fraction_scored": 0.6244219868735084
+  }
+]

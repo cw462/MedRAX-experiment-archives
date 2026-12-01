@@ -1,0 +1,53 @@
+{
+  "dataset": "vqarad",
+  "arm": "R55-M4",
+  "questions": 116,
+  "correct": 91,
+  "accuracy_pct": 78.44827586206897,
+  "main_calls": 300,
+  "tool_calls": 234,
+  "tools_by_name": {
+    "chest_xray_expert": 85,
+    "maira2_grounded_report": 38,
+    "verify": 35,
+    "llava_med_qa": 41,
+    "roi_crop": 22,
+    "xray_phrase_grounding": 13
+  },
+  "failed_tool_calls": 4,
+  "model_usage_by_role": {
+    "R49-AGENT": {
+      "requests": 300,
+      "returned_models": [
+        "qwen3.7-plus"
+      ],
+      "prompt_tokens": 1489369,
+      "completion_tokens": 22017,
+      "cached_tokens": 547200,
+      "usage_cost_cny_proxy_known": "6.221680",
+      "cost_unknown_count": 0,
+      "elapsed_seconds_known": 757.6169954650104,
+      "elapsed_unknown_count": 0,
+      "provider_invoice": false,
+      "received": 300,
+      "failed": 0
+    },
+    "R55-VERIFY": {
+      "requests": 35,
+      "returned_models": [
+        "deepseek-v4.1-flash-1017"
+      ],
+      "prompt_tokens": 42360,
+      "completion_tokens": 68608,
+      "cached_tokens": 8960,
+      "usage_cost_cny_proxy_known": "0",
+      "cost_unknown_count": 35,
+      "elapsed_seconds_known": 482.71259931474924,
+      "elapsed_unknown_count": 0,
+      "provider_invoice": false,
+      "received": 35,
+      "failed": 0
+    }
+  },
+  "saved_prefix_questions": 0
+}

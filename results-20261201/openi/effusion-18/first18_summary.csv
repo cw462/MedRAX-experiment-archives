@@ -1,0 +1,9 @@
+﻿model,condition,n,correct,accuracy_pct,corrected,regressed,net,second_n,second_correct
+qwen,original,18,13,72.2,0,0,0,19,17
+qwen,heatmap,18,13,72.2,3,3,0,19,16
+qwen,joint,18,15,83.3,2,0,2,19,15
+qwen,xraydar,18,14,77.8,3,2,1,19,19
+deepseek,original,18,11,61.1,0,0,0,19,13
+deepseek,heatmap,18,12,66.7,3,2,1,19,16
+deepseek,joint,18,15,83.3,4,0,4,19,16
+deepseek,xraydar,18,11,61.1,1,1,0,19,16

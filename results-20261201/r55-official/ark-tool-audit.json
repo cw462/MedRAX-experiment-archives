@@ -1,0 +1,329 @@
+{
+  "checked_at": "2026-11-28T16:29:30+08:00",
+  "method": "A case is grouped by the model used for its first successful solver response. A tool round trip requires a tool named in the preceding response JSON and a fresh completed observation in the subsequent request. Native schema and native calls are counted separately. A restarted case can span both providers.",
+  "branches": [
+    {
+      "model": "flash",
+      "method": "M5",
+      "dataset": "chexbench",
+      "case_counts": {
+        "qwen3.6-flash/cases_started": 618,
+        "qwen3.6-flash/predictions": 618,
+        "qwen3.6-flash/cases_tool": 580,
+        "qwen3.6-flash/tool_count": 743
+      },
+      "requests": {
+        "qwen3.6-flash/responses": 1798,
+        "qwen3.6-flash/native_schema": 0,
+        "qwen3.6-flash/native_tool_response": 0,
+        "qwen3.6-flash/contains_completed_obs": 1136
+      },
+      "roundtrips": {
+        "qwen3.6-flash/qwen3.6-flash/rounds": 640,
+        "qwen3.6-flash/qwen3.6-flash/tools": 730
+      },
+      "ark_backend": {},
+      "ark_result_source": {},
+      "example": null
+    },
+    {
+      "model": "flash",
+      "method": "M10",
+      "dataset": "chexbench",
+      "case_counts": {
+        "qwen3.6-flash/cases_started": 587,
+        "qwen3.6-flash/predictions": 586,
+        "qwen3.6-flash/cases_tool": 428,
+        "qwen3.6-flash/tool_count": 592
+      },
+      "requests": {
+        "qwen3.6-flash/responses": 1610,
+        "qwen3.6-flash/native_schema": 0,
+        "qwen3.6-flash/native_tool_response": 0,
+        "qwen3.6-flash/contains_completed_obs": 855
+      },
+      "roundtrips": {
+        "qwen3.6-flash/qwen3.6-flash/rounds": 533,
+        "qwen3.6-flash/qwen3.6-flash/tools": 577
+      },
+      "ark_backend": {},
+      "ark_result_source": {},
+      "example": null
+    },
+    {
+      "model": "deepseek",
+      "method": "M11",
+      "dataset": "chexbench",
+      "case_counts": {
+        "deepseek-flash/cases_started": 195,
+        "deepseek-flash/predictions": 195,
+        "deepseek-flash/cases_tool": 114,
+        "deepseek-flash/tool_count": 337,
+        "deepseek-v4-1-flash-261017/cases_started": 423,
+        "deepseek-v4-1-flash-261017/predictions": 423,
+        "deepseek-v4-1-flash-261017/cases_tool": 2,
+        "deepseek-v4-1-flash-261017/tool_count": 4
+      },
+      "requests": {
+        "deepseek-flash/responses": 367,
+        "deepseek-flash/native_schema": 0,
+        "deepseek-flash/native_tool_response": 0,
+        "deepseek-flash/contains_completed_obs": 163,
+        "deepseek-v4-1-flash-261017/responses": 425,
+        "deepseek-v4-1-flash-261017/native_schema": 0,
+        "deepseek-v4-1-flash-261017/native_tool_response": 0,
+        "deepseek-v4-1-flash-261017/contains_completed_obs": 2
+      },
+      "roundtrips": {
+        "deepseek-flash/deepseek-flash/rounds": 159,
+        "deepseek-flash/deepseek-flash/tools": 336,
+        "deepseek-v4-1-flash-261017/deepseek-v4-1-flash-261017/rounds": 2,
+        "deepseek-v4-1-flash-261017/deepseek-v4-1-flash-261017/tools": 4
+      },
+      "ark_backend": {
+        "chest_xray_expert": 2,
+        "maira2_grounded_report": 2
+      },
+      "ark_result_source": {
+        "real_execution": 4
+      },
+      "example": [
+        "chexbench_slake_0104",
+        1,
+        2,
+        [
+          [
+            "chest_xray_expert",
+            "completed",
+            false,
+            true
+          ],
+          [
+            "maira2_grounded_report",
+            "completed",
+            false,
+            true
+          ]
+        ]
+      ]
+    },
+    {
+      "model": "deepseek",
+      "method": "M3",
+      "dataset": "slake",
+      "case_counts": {
+        "deepseek-flash/cases_started": 93,
+        "deepseek-flash/predictions": 93,
+        "deepseek-flash/cases_tool": 33,
+        "deepseek-flash/tool_count": 119,
+        "deepseek-v4-1-flash-261017/cases_started": 21,
+        "deepseek-v4-1-flash-261017/predictions": 21,
+        "deepseek-v4-1-flash-261017/cases_tool": 0,
+        "deepseek-v4-1-flash-261017/tool_count": 0
+      },
+      "requests": {
+        "deepseek-flash/responses": 145,
+        "deepseek-flash/native_schema": 0,
+        "deepseek-flash/native_tool_response": 0,
+        "deepseek-flash/contains_completed_obs": 51,
+        "deepseek-v4-1-flash-261017/responses": 22,
+        "deepseek-v4-1-flash-261017/native_schema": 0,
+        "deepseek-v4-1-flash-261017/native_tool_response": 0,
+        "deepseek-v4-1-flash-261017/contains_completed_obs": 1
+      },
+      "roundtrips": {
+        "deepseek-flash/deepseek-flash/rounds": 50,
+        "deepseek-flash/deepseek-flash/tools": 115,
+        "deepseek-flash/deepseek-v4-1-flash-261017/rounds": 1,
+        "deepseek-flash/deepseek-v4-1-flash-261017/tools": 3
+      },
+      "ark_backend": {},
+      "ark_result_source": {},
+      "example": null
+    },
+    {
+      "model": "flash",
+      "method": "M10",
+      "dataset": "slake",
+      "case_counts": {
+        "qwen3.6-flash/cases_started": 114,
+        "qwen3.6-flash/predictions": 114,
+        "qwen3.6-flash/cases_tool": 94,
+        "qwen3.6-flash/tool_count": 97
+      },
+      "requests": {
+        "qwen3.6-flash/responses": 306,
+        "qwen3.6-flash/native_schema": 0,
+        "qwen3.6-flash/native_tool_response": 0,
+        "qwen3.6-flash/contains_completed_obs": 184
+      },
+      "roundtrips": {
+        "qwen3.6-flash/qwen3.6-flash/rounds": 95,
+        "qwen3.6-flash/qwen3.6-flash/tools": 95
+      },
+      "ark_backend": {},
+      "ark_result_source": {},
+      "example": null
+    },
+    {
+      "model": "flash",
+      "method": "M10",
+      "dataset": "vqarad",
+      "case_counts": {
+        "qwen3.6-flash/cases_started": 116,
+        "qwen3.6-flash/predictions": 116,
+        "qwen3.6-flash/cases_tool": 87,
+        "qwen3.6-flash/tool_count": 128
+      },
+      "requests": {
+        "qwen3.6-flash/responses": 294,
+        "qwen3.6-flash/native_schema": 0,
+        "qwen3.6-flash/native_tool_response": 0,
+        "qwen3.6-flash/contains_completed_obs": 171
+      },
+      "roundtrips": {
+        "qwen3.6-flash/qwen3.6-flash/rounds": 93,
+        "qwen3.6-flash/qwen3.6-flash/tools": 124
+      },
+      "ark_backend": {},
+      "ark_result_source": {},
+      "example": null
+    },
+    {
+      "model": "deepseek",
+      "method": "M3",
+      "dataset": "vqarad",
+      "case_counts": {
+        "deepseek-flash/cases_started": 52,
+        "deepseek-flash/predictions": 52,
+        "deepseek-flash/cases_tool": 24,
+        "deepseek-flash/tool_count": 80,
+        "deepseek-v4-1-flash-261017/cases_started": 64,
+        "deepseek-v4-1-flash-261017/predictions": 64,
+        "deepseek-v4-1-flash-261017/cases_tool": 1,
+        "deepseek-v4-1-flash-261017/tool_count": 4
+      },
+      "requests": {
+        "deepseek-flash/responses": 90,
+        "deepseek-flash/native_schema": 0,
+        "deepseek-flash/native_tool_response": 0,
+        "deepseek-flash/contains_completed_obs": 37,
+        "deepseek-v4-1-flash-261017/responses": 66,
+        "deepseek-v4-1-flash-261017/native_schema": 0,
+        "deepseek-v4-1-flash-261017/native_tool_response": 0,
+        "deepseek-v4-1-flash-261017/contains_completed_obs": 2
+      },
+      "roundtrips": {
+        "deepseek-flash/deepseek-flash/rounds": 36,
+        "deepseek-flash/deepseek-flash/tools": 77,
+        "deepseek-flash/deepseek-v4-1-flash-261017/rounds": 1,
+        "deepseek-flash/deepseek-v4-1-flash-261017/tools": 2,
+        "deepseek-v4-1-flash-261017/deepseek-v4-1-flash-261017/rounds": 1,
+        "deepseek-v4-1-flash-261017/deepseek-v4-1-flash-261017/tools": 4
+      },
+      "ark_backend": {
+        "chest_xray_expert": 1,
+        "llava_rad": 1,
+        "medvlm_r1": 1,
+        "xray_phrase_grounding": 1
+      },
+      "ark_result_source": {
+        "real_execution": 4
+      },
+      "example": [
+        "vqarad_1547",
+        1,
+        2,
+        [
+          [
+            "chest_xray_expert",
+            "completed",
+            false,
+            true
+          ],
+          [
+            "llava_rad",
+            "completed",
+            false,
+            true
+          ],
+          [
+            "medvlm_r1",
+            "completed",
+            false,
+            true
+          ],
+          [
+            "xray_phrase_grounding",
+            "completed",
+            false,
+            true
+          ]
+        ]
+      ]
+    },
+    {
+      "model": "deepseek",
+      "method": "M4",
+      "dataset": "slake",
+      "case_counts": {
+        "deepseek-flash/cases_started": 62,
+        "deepseek-flash/predictions": 62,
+        "deepseek-flash/cases_tool": 20,
+        "deepseek-flash/tool_count": 86,
+        "deepseek-v4-1-flash-261017/cases_started": 52,
+        "deepseek-v4-1-flash-261017/predictions": 52,
+        "deepseek-v4-1-flash-261017/cases_tool": 10,
+        "deepseek-v4-1-flash-261017/tool_count": 27
+      },
+      "requests": {
+        "deepseek-flash/responses": 95,
+        "deepseek-flash/native_schema": 0,
+        "deepseek-flash/native_tool_response": 0,
+        "deepseek-flash/contains_completed_obs": 28,
+        "deepseek-v4-1-flash-261017/responses": 63,
+        "deepseek-v4-1-flash-261017/native_schema": 0,
+        "deepseek-v4-1-flash-261017/native_tool_response": 0,
+        "deepseek-v4-1-flash-261017/contains_completed_obs": 11
+      },
+      "roundtrips": {
+        "deepseek-flash/deepseek-flash/rounds": 27,
+        "deepseek-flash/deepseek-flash/tools": 81,
+        "deepseek-flash/deepseek-v4-1-flash-261017/rounds": 1,
+        "deepseek-flash/deepseek-v4-1-flash-261017/tools": 3,
+        "deepseek-v4-1-flash-261017/deepseek-v4-1-flash-261017/rounds": 10,
+        "deepseek-v4-1-flash-261017/deepseek-v4-1-flash-261017/tools": 25
+      },
+      "ark_backend": {
+        "maira2_grounded_report": 6,
+        "chest_xray_expert": 10,
+        "roi_crop": 4,
+        "llava_rad": 2,
+        "medvlm_r1": 1,
+        "xray_phrase_grounding": 2
+      },
+      "ark_result_source": {
+        "real_execution": 25
+      },
+      "example": [
+        "slake_12377",
+        1,
+        2,
+        [
+          [
+            "maira2_grounded_report",
+            "completed",
+            false,
+            true
+          ],
+          [
+            "chest_xray_expert",
+            "completed",
+            false,
+            true
+          ]
+        ]
+      ]
+    }
+  ]
+}

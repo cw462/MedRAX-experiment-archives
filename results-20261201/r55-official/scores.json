@@ -1,0 +1,731 @@
+{
+  "counts": {
+    "openi": 380,
+    "rad_restruct": 115,
+    "chex_slake": 123,
+    "slake": 114,
+    "vqarad": 116
+  },
+  "rows": [
+    {
+      "model": "flash",
+      "method": "ReAct",
+      "tools": 7,
+      "correct": {
+        "rad_restruct": 76,
+        "chex_slake": 112,
+        "openi": 257,
+        "slake": 99,
+        "vqarad": 85
+      },
+      "formal": {
+        "rad_restruct": 76,
+        "chex_slake": 112,
+        "openi": 257,
+        "slake": 99,
+        "vqarad": 85
+      },
+      "overall": 629,
+      "original": 629,
+      "scope": "official",
+      "laterality_correct": 21,
+      "laterality_original": 21
+    },
+    {
+      "model": "flash",
+      "method": "CRITIC",
+      "tools": 7,
+      "correct": {
+        "rad_restruct": 80,
+        "chex_slake": 113,
+        "openi": 251,
+        "slake": 100,
+        "vqarad": 93
+      },
+      "formal": {
+        "rad_restruct": 80,
+        "chex_slake": 113,
+        "openi": 251,
+        "slake": 100,
+        "vqarad": 93
+      },
+      "overall": 637,
+      "original": 637,
+      "scope": "official",
+      "laterality_correct": 19,
+      "laterality_original": 19
+    },
+    {
+      "model": "flash",
+      "method": "Reflexion",
+      "tools": 7,
+      "correct": {
+        "rad_restruct": 77,
+        "chex_slake": 111,
+        "openi": 262,
+        "slake": 99,
+        "vqarad": 87
+      },
+      "formal": {
+        "rad_restruct": 77,
+        "chex_slake": 111,
+        "openi": 262,
+        "slake": 99,
+        "vqarad": 87
+      },
+      "overall": 636,
+      "original": 636,
+      "scope": "official",
+      "laterality_correct": 23,
+      "laterality_original": 23
+    },
+    {
+      "model": "flash",
+      "method": "M2",
+      "tools": 7,
+      "correct": {
+        "rad_restruct": 75,
+        "chex_slake": 113,
+        "openi": 236,
+        "slake": 108,
+        "vqarad": 89
+      },
+      "formal": {
+        "rad_restruct": 75,
+        "chex_slake": 113,
+        "openi": 236,
+        "slake": 108,
+        "vqarad": 89
+      },
+      "overall": 621,
+      "original": 621,
+      "scope": "official",
+      "laterality_correct": 16,
+      "laterality_original": 16
+    },
+    {
+      "model": "flash",
+      "method": "M5",
+      "tools": 7,
+      "correct": {
+        "rad_restruct": 73,
+        "chex_slake": 117,
+        "openi": 251,
+        "slake": 102,
+        "vqarad": 95
+      },
+      "formal": {
+        "rad_restruct": 73,
+        "chex_slake": 117,
+        "openi": 251,
+        "slake": 102,
+        "vqarad": 95
+      },
+      "overall": 638,
+      "original": 638,
+      "scope": "official",
+      "laterality_correct": 18,
+      "laterality_original": 18
+    },
+    {
+      "model": "flash",
+      "method": "M5",
+      "tools": 7,
+      "correct": {
+        "rad_restruct": 73,
+        "chex_slake": 117,
+        "openi": 258,
+        "slake": 102,
+        "vqarad": 95
+      },
+      "formal": {
+        "rad_restruct": 73,
+        "chex_slake": 117,
+        "openi": 258,
+        "slake": 102,
+        "vqarad": 95
+      },
+      "overall": 645,
+      "original": 645,
+      "scope": "prior_ark_mix",
+      "laterality_correct": 19,
+      "laterality_original": 19
+    },
+    {
+      "model": "flash",
+      "method": "CXRAgent",
+      "tools": 7,
+      "correct": {
+        "rad_restruct": 74,
+        "chex_slake": 114,
+        "openi": 247,
+        "slake": 105,
+        "vqarad": 89
+      },
+      "formal": {
+        "rad_restruct": 33,
+        "chex_slake": 85,
+        "openi": 88,
+        "slake": 105,
+        "vqarad": 89
+      },
+      "overall": 629,
+      "original": 400,
+      "scope": "official",
+      "laterality_correct": 16,
+      "laterality_original": 4
+    },
+    {
+      "model": "flash",
+      "method": "M10",
+      "tools": 7,
+      "correct": {
+        "rad_restruct": 77,
+        "chex_slake": 117,
+        "openi": 239,
+        "slake": 101,
+        "vqarad": 93
+      },
+      "formal": {
+        "rad_restruct": 77,
+        "chex_slake": 117,
+        "openi": 239,
+        "slake": 101,
+        "vqarad": 93
+      },
+      "overall": 627,
+      "original": 627,
+      "scope": "official",
+      "laterality_correct": 18,
+      "laterality_original": 18
+    },
+    {
+      "model": "flash",
+      "method": "M10",
+      "tools": 7,
+      "correct": {
+        "rad_restruct": 80,
+        "chex_slake": 118,
+        "openi": 262,
+        "slake": 101,
+        "vqarad": 92
+      },
+      "formal": {
+        "rad_restruct": 80,
+        "chex_slake": 118,
+        "openi": 262,
+        "slake": 101,
+        "vqarad": 92
+      },
+      "overall": 653,
+      "original": 653,
+      "scope": "prior_ark_mix",
+      "laterality_correct": 20,
+      "laterality_original": 20
+    },
+    {
+      "model": "flash",
+      "method": "MedAgents",
+      "tools": 0,
+      "correct": {
+        "rad_restruct": 77,
+        "chex_slake": 112,
+        "openi": 244,
+        "slake": 103,
+        "vqarad": 92
+      },
+      "formal": {
+        "rad_restruct": 77,
+        "chex_slake": 112,
+        "openi": 244,
+        "slake": 103,
+        "vqarad": 92
+      },
+      "overall": 628,
+      "original": 628,
+      "scope": "official",
+      "laterality_correct": 22,
+      "laterality_original": 22
+    },
+    {
+      "model": "flash",
+      "method": "MDAgents",
+      "tools": 0,
+      "correct": {
+        "rad_restruct": 73,
+        "chex_slake": 113,
+        "openi": 242,
+        "slake": 95,
+        "vqarad": 88
+      },
+      "formal": {
+        "rad_restruct": 73,
+        "chex_slake": 113,
+        "openi": 242,
+        "slake": 95,
+        "vqarad": 88
+      },
+      "overall": 611,
+      "original": 611,
+      "scope": "official",
+      "laterality_correct": 23,
+      "laterality_original": 23
+    },
+    {
+      "model": "deepseek",
+      "method": "ReAct",
+      "tools": 7,
+      "correct": {
+        "rad_restruct": 78,
+        "chex_slake": 102,
+        "openi": 214,
+        "slake": 87,
+        "vqarad": 86
+      },
+      "formal": {
+        "rad_restruct": 78,
+        "chex_slake": 102,
+        "openi": 214,
+        "slake": 87,
+        "vqarad": 86
+      },
+      "overall": 567,
+      "original": 567,
+      "scope": "official",
+      "laterality_correct": 24,
+      "laterality_original": 24
+    },
+    {
+      "model": "deepseek",
+      "method": "CRITIC",
+      "tools": 7,
+      "correct": {
+        "rad_restruct": 77,
+        "chex_slake": 104,
+        "openi": 237,
+        "slake": 92,
+        "vqarad": 91
+      },
+      "formal": {
+        "rad_restruct": 77,
+        "chex_slake": 104,
+        "openi": 237,
+        "slake": 92,
+        "vqarad": 91
+      },
+      "overall": 601,
+      "original": 601,
+      "scope": "official",
+      "laterality_correct": 25,
+      "laterality_original": 25
+    },
+    {
+      "model": "deepseek",
+      "method": "Reflexion",
+      "tools": 7,
+      "correct": {
+        "rad_restruct": 78,
+        "chex_slake": 100,
+        "openi": 237,
+        "slake": 86,
+        "vqarad": 83
+      },
+      "formal": {
+        "rad_restruct": 78,
+        "chex_slake": 100,
+        "openi": 237,
+        "slake": 86,
+        "vqarad": 83
+      },
+      "overall": 584,
+      "original": 584,
+      "scope": "official",
+      "laterality_correct": 28,
+      "laterality_original": 28
+    },
+    {
+      "model": "deepseek",
+      "method": "M2",
+      "tools": 7,
+      "correct": {
+        "rad_restruct": 78,
+        "chex_slake": 110,
+        "openi": 238,
+        "slake": 99,
+        "vqarad": 100
+      },
+      "formal": {
+        "rad_restruct": 78,
+        "chex_slake": 110,
+        "openi": 238,
+        "slake": 99,
+        "vqarad": 100
+      },
+      "overall": 625,
+      "original": 625,
+      "scope": "official",
+      "laterality_correct": 20,
+      "laterality_original": 20
+    },
+    {
+      "model": "deepseek",
+      "method": "M5",
+      "tools": 7,
+      "correct": {
+        "rad_restruct": 74,
+        "chex_slake": 110,
+        "openi": 248,
+        "slake": 98,
+        "vqarad": 95
+      },
+      "formal": {
+        "rad_restruct": 74,
+        "chex_slake": 110,
+        "openi": 248,
+        "slake": 98,
+        "vqarad": 95
+      },
+      "overall": 625,
+      "original": 625,
+      "scope": "official",
+      "laterality_correct": 25,
+      "laterality_original": 25
+    },
+    {
+      "model": "deepseek",
+      "method": "CXRAgent",
+      "tools": 7,
+      "correct": {
+        "rad_restruct": 74,
+        "chex_slake": 105,
+        "openi": 242,
+        "slake": 75,
+        "vqarad": 88
+      },
+      "formal": {
+        "rad_restruct": 74,
+        "chex_slake": 105,
+        "openi": 241,
+        "slake": 75,
+        "vqarad": 88
+      },
+      "overall": 584,
+      "original": 583,
+      "scope": "official",
+      "laterality_correct": 24,
+      "laterality_original": 23
+    },
+    {
+      "model": "deepseek",
+      "method": "M3",
+      "tools": 7,
+      "correct": {
+        "rad_restruct": 78,
+        "chex_slake": 117,
+        "openi": 254,
+        "slake": 98,
+        "vqarad": 94
+      },
+      "formal": {
+        "rad_restruct": 78,
+        "chex_slake": 117,
+        "openi": 254,
+        "slake": 98,
+        "vqarad": 94
+      },
+      "overall": 641,
+      "original": 641,
+      "scope": "official",
+      "laterality_correct": 24,
+      "laterality_original": 24
+    },
+    {
+      "model": "deepseek",
+      "method": "M3",
+      "tools": 7,
+      "correct": {
+        "rad_restruct": 78,
+        "chex_slake": 117,
+        "openi": 254,
+        "slake": 97,
+        "vqarad": 94
+      },
+      "formal": {
+        "rad_restruct": 78,
+        "chex_slake": 117,
+        "openi": 254,
+        "slake": 97,
+        "vqarad": 94
+      },
+      "overall": 640,
+      "original": 640,
+      "scope": "prior_ark_mix",
+      "laterality_correct": 24,
+      "laterality_original": 24
+    },
+    {
+      "model": "deepseek",
+      "method": "M4",
+      "tools": 7,
+      "correct": {
+        "rad_restruct": 80,
+        "chex_slake": 113,
+        "openi": 240,
+        "slake": 101,
+        "vqarad": 97
+      },
+      "formal": {
+        "rad_restruct": 80,
+        "chex_slake": 113,
+        "openi": 240,
+        "slake": 101,
+        "vqarad": 97
+      },
+      "overall": 631,
+      "original": 631,
+      "scope": "official",
+      "laterality_correct": 26,
+      "laterality_original": 26
+    },
+    {
+      "model": "deepseek",
+      "method": "M4",
+      "tools": 7,
+      "correct": {
+        "rad_restruct": 80,
+        "chex_slake": 113,
+        "openi": 240,
+        "slake": 99,
+        "vqarad": 97
+      },
+      "formal": {
+        "rad_restruct": 80,
+        "chex_slake": 113,
+        "openi": 240,
+        "slake": 99,
+        "vqarad": 97
+      },
+      "overall": 629,
+      "original": 629,
+      "scope": "prior_ark_mix",
+      "laterality_correct": 26,
+      "laterality_original": 26
+    },
+    {
+      "model": "deepseek",
+      "method": "M10",
+      "tools": 7,
+      "correct": {
+        "rad_restruct": 79,
+        "chex_slake": 118,
+        "openi": 252,
+        "slake": 95,
+        "vqarad": 97
+      },
+      "formal": {
+        "rad_restruct": 79,
+        "chex_slake": 118,
+        "openi": 252,
+        "slake": 95,
+        "vqarad": 97
+      },
+      "overall": 641,
+      "original": 641,
+      "scope": "official",
+      "laterality_correct": 22,
+      "laterality_original": 22
+    },
+    {
+      "model": "deepseek",
+      "method": "M11",
+      "tools": 7,
+      "correct": {
+        "rad_restruct": 76,
+        "chex_slake": 89,
+        "openi": 256,
+        "slake": 102,
+        "vqarad": 95
+      },
+      "formal": {
+        "rad_restruct": 76,
+        "chex_slake": 89,
+        "openi": 256,
+        "slake": 102,
+        "vqarad": 95
+      },
+      "overall": 618,
+      "original": 618,
+      "scope": "official",
+      "laterality_correct": 26,
+      "laterality_original": 26
+    },
+    {
+      "model": "deepseek",
+      "method": "M11",
+      "tools": 7,
+      "correct": {
+        "rad_restruct": 76,
+        "chex_slake": 91,
+        "openi": 202,
+        "slake": 102,
+        "vqarad": 95
+      },
+      "formal": {
+        "rad_restruct": 76,
+        "chex_slake": 91,
+        "openi": 202,
+        "slake": 102,
+        "vqarad": 95
+      },
+      "overall": 566,
+      "original": 566,
+      "scope": "prior_ark_mix",
+      "laterality_correct": 17,
+      "laterality_original": 17
+    },
+    {
+      "model": "deepseek",
+      "method": "MedAgents",
+      "tools": 0,
+      "correct": {
+        "rad_restruct": 79,
+        "chex_slake": 99,
+        "openi": 207,
+        "slake": 86,
+        "vqarad": 90
+      },
+      "formal": {
+        "rad_restruct": 79,
+        "chex_slake": 99,
+        "openi": 207,
+        "slake": 86,
+        "vqarad": 90
+      },
+      "overall": 561,
+      "original": 561,
+      "scope": "official",
+      "laterality_correct": 13,
+      "laterality_original": 13
+    },
+    {
+      "model": "deepseek",
+      "method": "MDAgents",
+      "tools": 0,
+      "correct": {
+        "rad_restruct": 79,
+        "chex_slake": 100,
+        "openi": 216,
+        "slake": 87,
+        "vqarad": 94
+      },
+      "formal": {
+        "rad_restruct": 79,
+        "chex_slake": 100,
+        "openi": 216,
+        "slake": 87,
+        "vqarad": 94
+      },
+      "overall": 576,
+      "original": 576,
+      "scope": "official",
+      "laterality_correct": 17,
+      "laterality_original": 17
+    },
+    {
+      "model": "flash",
+      "method": "ReAct",
+      "tools": 8,
+      "correct": {
+        "rad_restruct": 76,
+        "chex_slake": 113,
+        "openi": 242,
+        "slake": 94,
+        "vqarad": 87
+      },
+      "formal": {
+        "rad_restruct": 76,
+        "chex_slake": 113,
+        "openi": 242,
+        "slake": 94,
+        "vqarad": 87
+      },
+      "overall": 612,
+      "original": 612,
+      "scope": "eight_tool_reference",
+      "laterality_correct": 17,
+      "laterality_original": 17
+    },
+    {
+      "model": "flash",
+      "method": "M5",
+      "tools": 8,
+      "correct": {
+        "rad_restruct": 79,
+        "chex_slake": 120,
+        "openi": 252,
+        "slake": 108,
+        "vqarad": 99
+      },
+      "formal": {
+        "rad_restruct": 79,
+        "chex_slake": 120,
+        "openi": 252,
+        "slake": 108,
+        "vqarad": 99
+      },
+      "overall": 658,
+      "original": 658,
+      "scope": "eight_tool_reference",
+      "laterality_correct": 18,
+      "laterality_original": 18
+    },
+    {
+      "model": "flash",
+      "method": "CXRAgent",
+      "tools": 8,
+      "correct": {
+        "rad_restruct": 79,
+        "chex_slake": 111,
+        "openi": 246,
+        "slake": 106,
+        "vqarad": 89
+      },
+      "formal": {
+        "rad_restruct": 33,
+        "chex_slake": 77,
+        "openi": 103,
+        "slake": 106,
+        "vqarad": 89
+      },
+      "overall": 631,
+      "original": 408,
+      "scope": "eight_tool_reference",
+      "laterality_correct": 22,
+      "laterality_original": 7
+    },
+    {
+      "model": "deepseek",
+      "method": "CXRAgent",
+      "tools": 8,
+      "correct": {
+        "rad_restruct": 77,
+        "chex_slake": 107,
+        "openi": 238,
+        "slake": 71,
+        "vqarad": 86
+      },
+      "formal": {
+        "rad_restruct": 76,
+        "chex_slake": 107,
+        "openi": 236,
+        "slake": 71,
+        "vqarad": 86
+      },
+      "overall": 579,
+      "original": 576,
+      "scope": "eight_tool_reference",
+      "laterality_correct": 23,
+      "laterality_original": 22
+    }
+  ]
+}

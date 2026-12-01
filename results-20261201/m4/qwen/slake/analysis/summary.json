@@ -1,0 +1,51 @@
+{
+  "dataset": "slake",
+  "arm": "R55-M4",
+  "questions": 114,
+  "correct": 107,
+  "accuracy_pct": 93.85964912280701,
+  "main_calls": 235,
+  "tool_calls": 112,
+  "tools_by_name": {
+    "chest_xray_expert": 64,
+    "maira2_grounded_report": 14,
+    "verify": 32,
+    "xray_phrase_grounding": 2
+  },
+  "failed_tool_calls": 2,
+  "model_usage_by_role": {
+    "R49-AGENT": {
+      "requests": 235,
+      "returned_models": [
+        "qwen3.7-plus"
+      ],
+      "prompt_tokens": 1490015,
+      "completion_tokens": 15505,
+      "cached_tokens": 580608,
+      "usage_cost_cny_proxy_known": "6.146120",
+      "cost_unknown_count": 0,
+      "elapsed_seconds_known": 673.3152655605227,
+      "elapsed_unknown_count": 0,
+      "provider_invoice": false,
+      "received": 235,
+      "failed": 0
+    },
+    "R55-VERIFY": {
+      "requests": 32,
+      "returned_models": [
+        "deepseek-v4.1-flash-1017"
+      ],
+      "prompt_tokens": 95300,
+      "completion_tokens": 85944,
+      "cached_tokens": 8192,
+      "usage_cost_cny_proxy_known": "0",
+      "cost_unknown_count": 32,
+      "elapsed_seconds_known": 625.3233221936971,
+      "elapsed_unknown_count": 0,
+      "provider_invoice": false,
+      "received": 32,
+      "failed": 1
+    }
+  },
+  "saved_prefix_questions": 0
+}

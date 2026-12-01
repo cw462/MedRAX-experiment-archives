@@ -1,0 +1,249 @@
+[
+  {
+    "question_id": "iu_effusion_1845",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "iu_effusion_1845.png",
+    "size": [
+      2048,
+      2494
+    ],
+    "p05": -0.15888897329568863,
+    "p95": 0.0918674062937498,
+    "fraction_scored": 0.6287089013632718
+  },
+  {
+    "question_id": "iu_effusion_1792",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "iu_effusion_1792.png",
+    "size": [
+      2048,
+      2496
+    ],
+    "p05": -0.1563364550471306,
+    "p95": 0.07651431523263454,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "iu_effusion_3666",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "iu_effusion_3666.png",
+    "size": [
+      2048,
+      2048
+    ],
+    "p05": -0.09775853678584098,
+    "p95": 0.3452443867921825,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "iu_effusion_2752",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "iu_effusion_2752.png",
+    "size": [
+      2048,
+      2474
+    ],
+    "p05": -0.018562260176986454,
+    "p95": 0.33052773624658566,
+    "fraction_scored": 0.6337914308811641
+  },
+  {
+    "question_id": "iu_effusion_1383",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "iu_effusion_1383.png",
+    "size": [
+      2048,
+      2050
+    ],
+    "p05": -0.08913926742970943,
+    "p95": 0.38126830607652623,
+    "fraction_scored": 0.7648780487804878
+  },
+  {
+    "question_id": "iu_effusion_3595",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "iu_effusion_3595.png",
+    "size": [
+      2048,
+      2474
+    ],
+    "p05": -0.04827131424099207,
+    "p95": 0.4285148084163666,
+    "fraction_scored": 0.6337914308811641
+  },
+  {
+    "question_id": "iu_effusion_188",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "iu_effusion_188.png",
+    "size": [
+      2049,
+      2048
+    ],
+    "p05": -0.019845241867005824,
+    "p95": 0.36712007224559773,
+    "fraction_scored": 0.7652513421181064
+  },
+  {
+    "question_id": "iu_effusion_1678",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "iu_effusion_1678.png",
+    "size": [
+      2474,
+      2048
+    ],
+    "p05": -0.03076206147670746,
+    "p95": 0.31143021881580346,
+    "fraction_scored": 0.6337914308811641
+  },
+  {
+    "question_id": "iu_effusion_3260",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "iu_effusion_3260.png",
+    "size": [
+      2048,
+      2499
+    ],
+    "p05": -0.05273529682308435,
+    "p95": 0.386757487058639,
+    "fraction_scored": 0.6274509803921569
+  },
+  {
+    "question_id": "iu_effusion_3846",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "iu_effusion_3846.png",
+    "size": [
+      2059,
+      2048
+    ],
+    "p05": -0.05601016841828823,
+    "p95": 0.3474050298333166,
+    "fraction_scored": 0.7615347255949491
+  },
+  {
+    "question_id": "iu_effusion_2961",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "iu_effusion_2961.png",
+    "size": [
+      2048,
+      2048
+    ],
+    "p05": -0.050482744723558425,
+    "p95": 0.4093487247824668,
+    "fraction_scored": 0.765625
+  },
+  {
+    "question_id": "iu_effusion_677",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "iu_effusion_677.png",
+    "size": [
+      2054,
+      2048
+    ],
+    "p05": -0.06473750844597816,
+    "p95": 0.37647499740123747,
+    "fraction_scored": 0.7633885102239533
+  },
+  {
+    "question_id": "iu_effusion_1445",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "iu_effusion_1445.png",
+    "size": [
+      2048,
+      2496
+    ],
+    "p05": -0.25449861437082283,
+    "p95": 0.31394822597503613,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "iu_effusion_3536",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "iu_effusion_3536.png",
+    "size": [
+      2048,
+      2494
+    ],
+    "p05": -0.11441417559981346,
+    "p95": 0.17305050566792476,
+    "fraction_scored": 0.6287089013632718
+  },
+  {
+    "question_id": "iu_effusion_576",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "iu_effusion_576.png",
+    "size": [
+      2048,
+      2496
+    ],
+    "p05": -0.1152372345328331,
+    "p95": 0.10335437729954713,
+    "fraction_scored": 0.6282051282051282
+  },
+  {
+    "question_id": "iu_effusion_1128",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "iu_effusion_1128.png",
+    "size": [
+      2453,
+      2048
+    ],
+    "p05": -0.0966679647564888,
+    "p95": 0.34610585719346937,
+    "fraction_scored": 0.6392172849571953
+  },
+  {
+    "question_id": "iu_effusion_1733",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "iu_effusion_1733.png",
+    "size": [
+      2048,
+      2474
+    ],
+    "p05": -0.1131954200565815,
+    "p95": 0.4678670704364776,
+    "fraction_scored": 0.6337914308811641
+  },
+  {
+    "question_id": "iu_effusion_1704",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "iu_effusion_1704.png",
+    "size": [
+      2048,
+      2206
+    ],
+    "p05": -0.11320453137159348,
+    "p95": 0.37701869457960085,
+    "fraction_scored": 0.7107887579329103
+  },
+  {
+    "question_id": "iu_effusion_374",
+    "view": "frontal",
+    "phrase": "pleural effusion",
+    "path": "iu_effusion_374.png",
+    "size": [
+      2048,
+      2496
+    ],
+    "p05": -0.05897119678556918,
+    "p95": 0.2339301474392412,
+    "fraction_scored": 0.6282051282051282
+  }
+]

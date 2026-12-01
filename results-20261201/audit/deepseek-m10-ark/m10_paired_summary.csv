@@ -1,0 +1,9 @@
+﻿control,dataset,n,before,after,corrected,regressed,net
+M10 baseline,chexbench,618,449,411,91,129,-38
+M10 baseline,slake,114,95,101,14,8,6
+M10 baseline,vqarad,116,97,95,9,11,-2
+M10 baseline,overall,848,641,607,114,148,-34
+M5 with heatmaps and boxes,chexbench,618,449,411,80,118,-38
+M5 with heatmaps and boxes,slake,114,101,101,5,5,0
+M5 with heatmaps and boxes,vqarad,116,91,95,8,4,4
+M5 with heatmaps and boxes,overall,848,641,607,93,127,-34

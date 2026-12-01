@@ -1,0 +1,10 @@
+﻿group,questions,before_correct,after_correct,corrected,regressed,before_tools,after_tools,before_main_calls,after_main_calls,net
+overall,848,641,637,70,74,2228,2107,1797,1756,-4
+chexbench,618,449,438,57,68,1904,1818,1419,1393,-11
+slake,114,98,102,5,1,141,102,177,163,4
+vqarad,116,94,97,8,5,183,187,201,200,3
+chex_openi,380,254,240,44,58,1436,1361,982,978,-14
+chex_rad_restruct,115,78,80,10,8,346,377,261,256,2
+chex_slake,123,117,118,3,2,122,80,176,159,1
+received_spatial_evidence,421,311,310,41,42,1155,1034,892,844,-1
+no_spatial_evidence,427,330,327,29,32,1073,1073,905,912,-3

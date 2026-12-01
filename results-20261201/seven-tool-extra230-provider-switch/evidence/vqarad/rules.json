@@ -1,0 +1,1172 @@
+[
+  {
+    "qid": "vqarad_10",
+    "image": "images/synpic42202.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_12",
+    "image": "images/synpic29265.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_23",
+    "image": "images/synpic42202.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_31",
+    "image": "images/synpic21776.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_32",
+    "image": "images/synpic21776.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_33",
+    "image": "images/synpic25821.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_34",
+    "image": "images/synpic25821.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_35",
+    "image": "images/synpic25821.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_36",
+    "image": "images/synpic25821.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_41",
+    "image": "images/synpic40272.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_104",
+    "image": "images/synpic16174.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [
+      "hemidiaphragm_elevated"
+    ],
+    "xraydar_id": "img0000"
+  },
+  {
+    "qid": "vqarad_105",
+    "image": "images/synpic16174.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_112",
+    "image": "images/synpic21776.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_113",
+    "image": "images/synpic21776.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_116",
+    "image": "images/synpic40272.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_117",
+    "image": "images/synpic40272.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_123",
+    "image": "images/synpic52767.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_124",
+    "image": "images/synpic52767.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_136",
+    "image": "images/synpic33422.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pneumothorax"
+    ],
+    "maps": [
+      "map0000"
+    ],
+    "xraydar_labels": [
+      "pneumothorax"
+    ],
+    "xraydar_id": "img0001"
+  },
+  {
+    "qid": "vqarad_137",
+    "image": "images/synpic33422.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_161",
+    "image": "images/synpic33422.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_162",
+    "image": "images/synpic33422.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_165",
+    "image": "images/synpic40272.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_166",
+    "image": "images/synpic40272.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_185",
+    "image": "images/synpic31400.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_258",
+    "image": "images/synpic49914.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_259",
+    "image": "images/synpic49914.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_298",
+    "image": "images/synpic32933.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_299",
+    "image": "images/synpic32933.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [
+      "hemidiaphragm_elevated"
+    ],
+    "xraydar_id": "img0002"
+  },
+  {
+    "qid": "vqarad_325",
+    "image": "images/synpic39532.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_326",
+    "image": "images/synpic39532.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pneumothorax"
+    ],
+    "maps": [
+      "map0001"
+    ],
+    "xraydar_labels": [
+      "pneumothorax"
+    ],
+    "xraydar_id": "img0003"
+  },
+  {
+    "qid": "vqarad_370",
+    "image": "images/synpic17664.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [
+      "hemidiaphragm_elevated"
+    ],
+    "xraydar_id": "img0004"
+  },
+  {
+    "qid": "vqarad_371",
+    "image": "images/synpic17664.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [
+      "hemidiaphragm_elevated"
+    ],
+    "xraydar_id": "img0004"
+  },
+  {
+    "qid": "vqarad_374",
+    "image": "images/synpic24390.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_376",
+    "image": "images/synpic23803.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [
+      "hemidiaphragm_elevated"
+    ],
+    "xraydar_id": "img0005"
+  },
+  {
+    "qid": "vqarad_377",
+    "image": "images/synpic23803.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [
+      "hemidiaphragm_elevated"
+    ],
+    "xraydar_id": "img0005"
+  },
+  {
+    "qid": "vqarad_394",
+    "image": "images/synpic19782.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_415",
+    "image": "images/synpic45557.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_441",
+    "image": "images/synpic34449.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_446",
+    "image": "images/synpic13385.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pneumothorax"
+    ],
+    "maps": [
+      "map0002"
+    ],
+    "xraydar_labels": [
+      "pneumothorax"
+    ],
+    "xraydar_id": "img0006"
+  },
+  {
+    "qid": "vqarad_456",
+    "image": "images/synpic45557.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_481",
+    "image": "images/synpic24538.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_515",
+    "image": "images/synpic52951.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_574",
+    "image": "images/synpic16810.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_648",
+    "image": "images/synpic32962.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_649",
+    "image": "images/synpic32962.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_650",
+    "image": "images/synpic32962.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_651",
+    "image": "images/synpic32962.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_654",
+    "image": "images/synpic18651.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_655",
+    "image": "images/synpic18651.jpg",
+    "view": "frontal",
+    "phrases": [
+      "cardiomegaly"
+    ],
+    "maps": [
+      "map0003"
+    ],
+    "xraydar_labels": [
+      "cardiomegaly"
+    ],
+    "xraydar_id": "img0007"
+  },
+  {
+    "qid": "vqarad_664",
+    "image": "images/synpic46539.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_665",
+    "image": "images/synpic46539.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pleural effusion"
+    ],
+    "maps": [
+      "map0004"
+    ],
+    "xraydar_labels": [
+      "pleural_effusion"
+    ],
+    "xraydar_id": "img0008"
+  },
+  {
+    "qid": "vqarad_685",
+    "image": "images/synpic31259.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [
+      "parenchymal_lesion"
+    ],
+    "xraydar_id": "img0009"
+  },
+  {
+    "qid": "vqarad_686",
+    "image": "images/synpic31259.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [
+      "parenchymal_lesion"
+    ],
+    "xraydar_id": "img0009"
+  },
+  {
+    "qid": "vqarad_727",
+    "image": "images/synpic46976.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_728",
+    "image": "images/synpic46976.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_791",
+    "image": "images/synpic28355.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pneumothorax"
+    ],
+    "maps": [
+      "map0005"
+    ],
+    "xraydar_labels": [
+      "pneumothorax"
+    ],
+    "xraydar_id": "img0010"
+  },
+  {
+    "qid": "vqarad_847",
+    "image": "images/synpic16170.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_923",
+    "image": "images/synpic40520.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_924",
+    "image": "images/synpic40520.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_982",
+    "image": "images/synpic42805.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_988",
+    "image": "images/synpic31256.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_989",
+    "image": "images/synpic31256.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_992",
+    "image": "images/synpic31394.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_1062",
+    "image": "images/synpic17738.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_1063",
+    "image": "images/synpic17738.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_1121",
+    "image": "images/synpic16221.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_1130",
+    "image": "images/synpic45610.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_1131",
+    "image": "images/synpic45610.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_1141",
+    "image": "images/synpic33429.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pneumothorax"
+    ],
+    "maps": [
+      "map0006"
+    ],
+    "xraydar_labels": [
+      "pneumothorax"
+    ],
+    "xraydar_id": "img0011"
+  },
+  {
+    "qid": "vqarad_1142",
+    "image": "images/synpic33429.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_1203",
+    "image": "images/synpic33481.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_1226",
+    "image": "images/synpic33302.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pneumothorax"
+    ],
+    "maps": [
+      "map0007"
+    ],
+    "xraydar_labels": [
+      "pneumothorax"
+    ],
+    "xraydar_id": "img0012"
+  },
+  {
+    "qid": "vqarad_1227",
+    "image": "images/synpic33302.jpg",
+    "view": "frontal",
+    "phrases": [
+      "pneumothorax"
+    ],
+    "maps": [
+      "map0007"
+    ],
+    "xraydar_labels": [
+      "pneumothorax"
+    ],
+    "xraydar_id": "img0012"
+  },
+  {
+    "qid": "vqarad_1236",
+    "image": "images/synpic45610.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [
+      "hemidiaphragm_elevated"
+    ],
+    "xraydar_id": "img0013"
+  },
+  {
+    "qid": "vqarad_1237",
+    "image": "images/synpic45610.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [
+      "hemidiaphragm_elevated"
+    ],
+    "xraydar_id": "img0013"
+  },
+  {
+    "qid": "vqarad_1247",
+    "image": "images/synpic31217.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_1256",
+    "image": "images/synpic27646.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_1279",
+    "image": "images/synpic27646.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [
+      "parenchymal_lesion"
+    ],
+    "xraydar_id": "img0014"
+  },
+  {
+    "qid": "vqarad_1280",
+    "image": "images/synpic27646.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [
+      "parenchymal_lesion"
+    ],
+    "xraydar_id": "img0014"
+  },
+  {
+    "qid": "vqarad_1301",
+    "image": "images/synpic29263.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_1302",
+    "image": "images/synpic29263.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_1354",
+    "image": "images/synpic52988.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_1355",
+    "image": "images/synpic52988.jpg",
+    "view": "frontal",
+    "phrases": [
+      "cardiomegaly"
+    ],
+    "maps": [
+      "map0008"
+    ],
+    "xraydar_labels": [
+      "cardiomegaly"
+    ],
+    "xraydar_id": "img0015"
+  },
+  {
+    "qid": "vqarad_1394",
+    "image": "images/synpic100176.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_1395",
+    "image": "images/synpic100176.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [
+      "hemidiaphragm_elevated"
+    ],
+    "xraydar_id": "img0016"
+  },
+  {
+    "qid": "vqarad_1477",
+    "image": "images/synpic31962.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [
+      "hemidiaphragm_elevated"
+    ],
+    "xraydar_id": "img0017"
+  },
+  {
+    "qid": "vqarad_1478",
+    "image": "images/synpic31962.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [
+      "hemidiaphragm_elevated"
+    ],
+    "xraydar_id": "img0017"
+  },
+  {
+    "qid": "vqarad_1504",
+    "image": "images/synpic47783.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [
+      "hemidiaphragm_elevated"
+    ],
+    "xraydar_id": "img0018"
+  },
+  {
+    "qid": "vqarad_1505",
+    "image": "images/synpic47783.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [
+      "hemidiaphragm_elevated"
+    ],
+    "xraydar_id": "img0018"
+  },
+  {
+    "qid": "vqarad_1533",
+    "image": "images/synpic19477.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_1547",
+    "image": "images/synpic19782.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_1591",
+    "image": "images/synpic27646.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_1593",
+    "image": "images/synpic23989.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_1606",
+    "image": "images/synpic12210.jpg",
+    "view": "frontal",
+    "phrases": [
+      "nodule"
+    ],
+    "maps": [
+      "map0009"
+    ],
+    "xraydar_labels": [
+      "parenchymal_lesion"
+    ],
+    "xraydar_id": "img0019"
+  },
+  {
+    "qid": "vqarad_1615",
+    "image": "images/synpic29263.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_1628",
+    "image": "images/synpic16174.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_1632",
+    "image": "images/synpic17848.jpg",
+    "view": "frontal",
+    "phrases": [
+      "nodule"
+    ],
+    "maps": [
+      "map0010"
+    ],
+    "xraydar_labels": [
+      "parenchymal_lesion"
+    ],
+    "xraydar_id": "img0020"
+  },
+  {
+    "qid": "vqarad_1641",
+    "image": "images/synpic32970.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [
+      "hemidiaphragm_elevated"
+    ],
+    "xraydar_id": "img0021"
+  },
+  {
+    "qid": "vqarad_1677",
+    "image": "images/synpic16810.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_1690",
+    "image": "images/synpic59126.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_1714",
+    "image": "images/synpic26764.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_1717",
+    "image": "images/synpic25587.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [
+      "hemidiaphragm_elevated"
+    ],
+    "xraydar_id": "img0022"
+  },
+  {
+    "qid": "vqarad_1722",
+    "image": "images/synpic53228.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_1724",
+    "image": "images/synpic25821.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_1729",
+    "image": "images/synpic32084.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_1747",
+    "image": "images/synpic38531.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_1748",
+    "image": "images/synpic38531.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_1873",
+    "image": "images/synpic26764.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_1874",
+    "image": "images/synpic26764.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_1875",
+    "image": "images/synpic38531.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [
+      "hemidiaphragm_elevated"
+    ],
+    "xraydar_id": "img0023"
+  },
+  {
+    "qid": "vqarad_1876",
+    "image": "images/synpic38531.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [
+      "hemidiaphragm_elevated"
+    ],
+    "xraydar_id": "img0023"
+  },
+  {
+    "qid": "vqarad_1947",
+    "image": "images/synpic25587.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_1948",
+    "image": "images/synpic25587.jpg",
+    "view": "frontal",
+    "phrases": [],
+    "maps": [],
+    "xraydar_labels": [],
+    "xraydar_id": null
+  },
+  {
+    "qid": "vqarad_1997",
+    "image": "images/synpic676.jpg",
+    "view": "frontal",
+    "phrases": [
+      "cardiomegaly"
+    ],
+    "maps": [
+      "map0011"
+    ],
+    "xraydar_labels": [
+      "cardiomegaly"
+    ],
+    "xraydar_id": "img0024"
+  },
+  {
+    "qid": "vqarad_1998",
+    "image": "images/synpic676.jpg",
+    "view": "frontal",
+    "phrases": [
+      "cardiomegaly"
+    ],
+    "maps": [
+      "map0011"
+    ],
+    "xraydar_labels": [
+      "cardiomegaly"
+    ],
+    "xraydar_id": "img0024"
+  }
+]

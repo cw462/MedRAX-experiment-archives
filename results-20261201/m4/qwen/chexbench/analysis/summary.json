@@ -1,0 +1,55 @@
+{
+  "dataset": "chexbench",
+  "arm": "R55-M4",
+  "questions": 618,
+  "correct": 453,
+  "accuracy_pct": 73.30097087378641,
+  "main_calls": 2142,
+  "tool_calls": 1787,
+  "tools_by_name": {
+    "chest_xray_expert": 606,
+    "verify": 362,
+    "maira2_grounded_report": 177,
+    "roi_crop": 249,
+    "xray_phrase_grounding": 176,
+    "llava_med_qa": 125,
+    "llava_rad": 66,
+    "medvlm_r1": 26
+  },
+  "failed_tool_calls": 40,
+  "model_usage_by_role": {
+    "R49-AGENT": {
+      "requests": 2142,
+      "returned_models": [
+        "qwen3.7-plus"
+      ],
+      "prompt_tokens": 11630980,
+      "completion_tokens": 175508,
+      "cached_tokens": 5772672,
+      "usage_cost_cny_proxy_known": "48.630016",
+      "cost_unknown_count": 0,
+      "elapsed_seconds_known": 6473.114776425064,
+      "elapsed_unknown_count": 0,
+      "provider_invoice": false,
+      "received": 2142,
+      "failed": 0
+    },
+    "R55-VERIFY": {
+      "requests": 362,
+      "returned_models": [
+        "deepseek-v4.1-flash-1017"
+      ],
+      "prompt_tokens": 355467,
+      "completion_tokens": 1190897,
+      "cached_tokens": 95616,
+      "usage_cost_cny_proxy_known": "0",
+      "cost_unknown_count": 362,
+      "elapsed_seconds_known": 9781.908549956977,
+      "elapsed_unknown_count": 0,
+      "provider_invoice": false,
+      "received": 354,
+      "failed": 26
+    }
+  },
+  "saved_prefix_questions": 0
+}

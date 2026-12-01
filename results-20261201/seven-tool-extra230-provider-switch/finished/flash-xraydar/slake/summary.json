@@ -1,0 +1,34 @@
+{
+  "dataset": "slake",
+  "arm": "R55-M5",
+  "questions": 114,
+  "correct": 108,
+  "accuracy_pct": 94.73684210526316,
+  "main_calls": 300,
+  "tool_calls": 101,
+  "tools_by_name": {
+    "maira2_grounded_report": 79,
+    "xray_phrase_grounding": 20,
+    "chest_xray_expert": 2
+  },
+  "failed_tool_calls": 1,
+  "model_usage_by_role": {
+    "R49-AGENT": {
+      "requests": 300,
+      "returned_models": [
+        "qwen3.6-flash"
+      ],
+      "prompt_tokens": 1422867,
+      "completion_tokens": 32265,
+      "cached_tokens": 0,
+      "usage_cost_cny_proxy_known": "1.9397484",
+      "cost_unknown_count": 0,
+      "elapsed_seconds_known": 595.5842196056619,
+      "elapsed_unknown_count": 0,
+      "provider_invoice": false,
+      "received": 300,
+      "failed": 0
+    }
+  },
+  "saved_prefix_questions": 0
+}

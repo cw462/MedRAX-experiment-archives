@@ -1,0 +1,1018 @@
+[
+  {
+    "question_id": "chexbench_openi_0002",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        320,
+        282,
+        423,
+        325
+      ]
+    ],
+    "raw_bins": "<bin_624> <bin_550> <bin_825> <bin_634>",
+    "raw_text": "",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0004",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        286,
+        302,
+        416,
+        375
+      ]
+    ],
+    "raw_bins": "<bin_558> <bin_590> <bin_811> <bin_731>",
+    "raw_text": "",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0007",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        57,
+        209,
+        215,
+        386
+      ]
+    ],
+    "raw_bins": "<bin_111> <bin_420> <bin_420> <bin_774>",
+    "raw_text": "",
+    "size": [
+      512,
+      498
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0027",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        58,
+        296,
+        90,
+        344
+      ]
+    ],
+    "raw_bins": "<bin_114> <bin_704> <bin_176> <bin_819>",
+    "raw_text": "",
+    "size": [
+      512,
+      420
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0031",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        214,
+        96,
+        423,
+        374
+      ]
+    ],
+    "raw_bins": "<bin_417> <bin_170> <bin_825> <bin_660>",
+    "raw_text": "",
+    "size": [
+      512,
+      566
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0034",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        282,
+        254,
+        399,
+        356
+      ]
+    ],
+    "raw_bins": "<bin_551> <bin_495> <bin_778> <bin_695>",
+    "raw_text": "",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0040",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        274,
+        255,
+        433,
+        382
+      ]
+    ],
+    "raw_bins": "<bin_535> <bin_495> <bin_845> <bin_741>",
+    "raw_text": "",
+    "size": [
+      512,
+      515
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0043",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        417,
+        317,
+        462,
+        375
+      ]
+    ],
+    "raw_bins": "<bin_813> <bin_619> <bin_901> <bin_731>",
+    "raw_text": "",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0045",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        293,
+        128,
+        468,
+        440
+      ]
+    ],
+    "raw_bins": "<bin_572> <bin_241> <bin_914> <bin_827>",
+    "raw_text": "",
+    "size": [
+      512,
+      532
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0054",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        293,
+        129,
+        433,
+        321
+      ]
+    ],
+    "raw_bins": "<bin_571> <bin_251> <bin_845> <bin_627>",
+    "raw_text": "",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0055",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        282,
+        69,
+        367,
+        155
+      ]
+    ],
+    "raw_bins": "<bin_550> <bin_162> <bin_717> <bin_365>",
+    "raw_text": "",
+    "size": [
+      512,
+      423
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0056",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        274,
+        102,
+        360,
+        288
+      ]
+    ],
+    "raw_bins": "<bin_534> <bin_241> <bin_702> <bin_679>",
+    "raw_text": "",
+    "size": [
+      512,
+      423
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0063",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        266,
+        106,
+        462,
+        309
+      ]
+    ],
+    "raw_bins": "<bin_519> <bin_170> <bin_901> <bin_495>",
+    "raw_text": "",
+    "size": [
+      512,
+      624
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0070",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        274,
+        153,
+        363,
+        210
+      ]
+    ],
+    "raw_bins": "<bin_534> <bin_365> <bin_709> <bin_500>",
+    "raw_text": "",
+    "size": [
+      512,
+      420
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0071",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        162,
+        106,
+        220,
+        186
+      ]
+    ],
+    "raw_bins": "<bin_316> <bin_170> <bin_429> <bin_297>",
+    "raw_text": "",
+    "size": [
+      512,
+      624
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0076",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        241,
+        92,
+        401,
+        218
+      ]
+    ],
+    "raw_bins": "<bin_471> <bin_154> <bin_783> <bin_365>",
+    "raw_text": "",
+    "size": [
+      512,
+      597
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0093",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        387,
+        342,
+        448,
+        365
+      ]
+    ],
+    "raw_bins": "<bin_756> <bin_667> <bin_874> <bin_713>",
+    "raw_text": "",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0097",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        343,
+        268,
+        399,
+        328
+      ]
+    ],
+    "raw_bins": "<bin_670> <bin_637> <bin_778> <bin_779>",
+    "raw_text": "",
+    "size": [
+      512,
+      420
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0100",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        304,
+        59,
+        399,
+        112
+      ]
+    ],
+    "raw_bins": "<bin_593> <bin_140> <bin_778> <bin_267>",
+    "raw_text": "",
+    "size": [
+      512,
+      420
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0111",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        310,
+        59,
+        350,
+        112
+      ]
+    ],
+    "raw_bins": "<bin_604> <bin_140> <bin_682> <bin_267>",
+    "raw_text": "",
+    "size": [
+      512,
+      420
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0112",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        253,
+        262,
+        453,
+        398
+      ]
+    ],
+    "raw_bins": "<bin_494> <bin_420> <bin_883> <bin_637>",
+    "raw_text": "",
+    "size": [
+      512,
+      624
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0117",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        375,
+        350,
+        439,
+        375
+      ]
+    ],
+    "raw_bins": "<bin_731> <bin_682> <bin_857> <bin_731>",
+    "raw_text": "",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0120",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        94,
+        307,
+        149,
+        341
+      ]
+    ],
+    "raw_bins": "<bin_184> <bin_731> <bin_291> <bin_810>",
+    "raw_text": "",
+    "size": [
+      512,
+      420
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0122",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        120,
+        317,
+        216,
+        399
+      ]
+    ],
+    "raw_bins": "<bin_235> <bin_619> <bin_422> <bin_779>",
+    "raw_text": "",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0128",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [],
+    "raw_bins": "",
+    "raw_text": "llower inspiratory effort is seen on the current exam . increased interstitial markings are seen at the lung bases, more conspicuous on the left than on the right . superiorly, the lungs are clear . the cardiomediastinal silhouette is within normal limits . no acute osseous abnormality detected . no acute cardiopulmonary process .",
+    "size": [
+      512,
+      420
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0129",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        282,
+        69,
+        458,
+        440
+      ]
+    ],
+    "raw_bins": "<bin_550> <bin_111> <bin_893> <bin_704>",
+    "raw_text": "",
+    "size": [
+      512,
+      624
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0133",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        133,
+        90,
+        220,
+        159
+      ]
+    ],
+    "raw_bins": "<bin_260> <bin_215> <bin_429> <bin_378>",
+    "raw_text": "",
+    "size": [
+      512,
+      420
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0135",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        375,
+        320,
+        428,
+        356
+      ]
+    ],
+    "raw_bins": "<bin_731> <bin_624> <bin_836> <bin_695>",
+    "raw_text": "",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0144",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        214,
+        284,
+        399,
+        398
+      ]
+    ],
+    "raw_bins": "<bin_417> <bin_454> <bin_778> <bin_637>",
+    "raw_text": "",
+    "size": [
+      512,
+      624
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0146",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        94,
+        306,
+        133,
+        365
+      ]
+    ],
+    "raw_bins": "<bin_184> <bin_598> <bin_260> <bin_713>",
+    "raw_text": "",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0149",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        57,
+        306,
+        116,
+        359
+      ]
+    ],
+    "raw_bins": "<bin_111> <bin_729> <bin_226> <bin_854>",
+    "raw_text": "",
+    "size": [
+      512,
+      420
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0153",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        286,
+        256,
+        379,
+        308
+      ]
+    ],
+    "raw_bins": "<bin_558> <bin_500> <bin_740> <bin_600>",
+    "raw_text": "",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0155",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        48,
+        260,
+        109,
+        325
+      ]
+    ],
+    "raw_bins": "<bin_94> <bin_619> <bin_213> <bin_774>",
+    "raw_text": "",
+    "size": [
+      512,
+      420
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0161",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        104,
+        177,
+        187,
+        252
+      ]
+    ],
+    "raw_bins": "<bin_202> <bin_420> <bin_365> <bin_600>",
+    "raw_text": "",
+    "size": [
+      512,
+      420
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0165",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        274,
+        119,
+        363,
+        300
+      ]
+    ],
+    "raw_bins": "<bin_534> <bin_283> <bin_709> <bin_713>",
+    "raw_text": "",
+    "size": [
+      512,
+      420
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0171",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        54,
+        240,
+        157,
+        342
+      ]
+    ],
+    "raw_bins": "<bin_106> <bin_572> <bin_307> <bin_814>",
+    "raw_text": "",
+    "size": [
+      512,
+      420
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0172",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        256,
+        260,
+        416,
+        335
+      ]
+    ],
+    "raw_bins": "<bin_500> <bin_619> <bin_811> <bin_798>",
+    "raw_text": "",
+    "size": [
+      512,
+      420
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0179",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        79,
+        360,
+        133,
+        437
+      ]
+    ],
+    "raw_bins": "<bin_154> <bin_704> <bin_260> <bin_854>",
+    "raw_text": "",
+    "size": [
+      512,
+      511
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0192",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        194,
+        145,
+        425,
+        363
+      ]
+    ],
+    "raw_bins": "<bin_378> <bin_283> <bin_830> <bin_709>",
+    "raw_text": "",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0194",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        207,
+        268,
+        360,
+        309
+      ]
+    ],
+    "raw_bins": "<bin_403> <bin_637> <bin_702> <bin_736>",
+    "raw_text": "",
+    "size": [
+      512,
+      420
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0201",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        72,
+        253,
+        116,
+        282
+      ]
+    ],
+    "raw_bins": "<bin_140> <bin_598> <bin_227> <bin_667>",
+    "raw_text": "",
+    "size": [
+      512,
+      423
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0202",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        256,
+        83,
+        423,
+        395
+      ]
+    ],
+    "raw_bins": "<bin_500> <bin_168> <bin_825> <bin_800>",
+    "raw_text": "",
+    "size": [
+      512,
+      493
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0206",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        255,
+        63,
+        433,
+        349
+      ]
+    ],
+    "raw_bins": "<bin_497> <bin_149> <bin_845> <bin_829>",
+    "raw_text": "",
+    "size": [
+      512,
+      420
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0207",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        243,
+        245,
+        379,
+        353
+      ]
+    ],
+    "raw_bins": "<bin_474> <bin_495> <bin_740> <bin_713>",
+    "raw_text": "",
+    "size": [
+      512,
+      495
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0208",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        391,
+        289,
+        432,
+        339
+      ]
+    ],
+    "raw_bins": "<bin_763> <bin_682> <bin_843> <bin_800>",
+    "raw_text": "",
+    "size": [
+      512,
+      423
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0211",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        79,
+        274,
+        199,
+        320
+      ]
+    ],
+    "raw_bins": "<bin_154> <bin_535> <bin_388> <bin_624>",
+    "raw_text": "",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0217",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        33,
+        353,
+        76,
+        389
+      ]
+    ],
+    "raw_bins": "<bin_64> <bin_840> <bin_149> <bin_926>",
+    "raw_text": "",
+    "size": [
+      512,
+      420
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0218",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        113,
+        256,
+        190,
+        308
+      ]
+    ],
+    "raw_bins": "<bin_221> <bin_500> <bin_370> <bin_600>",
+    "raw_text": "",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0224",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [],
+    "raw_bins": "",
+    "raw_text": "partially imaged is cervical spine fusion hardware . the heart is at the upper limits of normal size . the mediastinal and hilar contours appear within normal limits . there is no pleural effusion or pneumothorax . the lungs appear clear . bony structures are unremarkable . no evidence of acute cardiopulmonary disease .",
+    "size": [
+      512,
+      420
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0231",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        343,
+        356,
+        433,
+        420
+      ]
+    ],
+    "raw_bins": "<bin_670> <bin_695> <bin_845> <bin_820>",
+    "raw_text": "",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0236",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [],
+    "raw_bins": "",
+    "raw_text": "Atelectasis, Cardiomegaly, Lung Opacity, Pleural Effusion, Support Devices",
+    "size": [
+      512,
+      420
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0243",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        253,
+        206,
+        453,
+        393
+      ]
+    ],
+    "raw_bins": "<bin_494> <bin_420> <bin_883> <bin_800>",
+    "raw_text": "",
+    "size": [
+      512,
+      491
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0248",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        282,
+        210,
+        415,
+        268
+      ]
+    ],
+    "raw_bins": "<bin_551> <bin_500> <bin_810> <bin_637>",
+    "raw_text": "",
+    "size": [
+      512,
+      420
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0253",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        315,
+        282,
+        393,
+        326
+      ]
+    ],
+    "raw_bins": "<bin_614> <bin_550> <bin_766> <bin_637>",
+    "raw_text": "",
+    "size": [
+      512,
+      512
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0254",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [],
+    "raw_bins": "",
+    "raw_text": "ap upright and lateral views of the chest provided . midline sternotomy wires and mediastinal clips are again noted . overlying ekg leads are present . lung volumes are low limiting assessment . overlying ekg leads somewhat limit the assessment . allowing for this, there is no convincing evidence for pneumonia or edema . no large effusion or pneumothorax is seen . the heart size cannot be assessed . mediastinal contour appears grossly unremarkable . bony structures are intact . no free air below the right hemidiaphragm . limited exam without convincing evidence for pneumonia or edema .",
+    "size": [
+      512,
+      420
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0264",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        97,
+        279,
+        148,
+        338
+      ]
+    ],
+    "raw_bins": "<bin_189> <bin_664> <bin_289> <bin_805>",
+    "raw_text": "",
+    "size": [
+      512,
+      420
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0278",
+    "prompt": "give the accurate bbox of atelectasis",
+    "boxes": [
+      [
+        320,
+        265,
+        433,
+        315
+      ]
+    ],
+    "raw_bins": "<bin_624> <bin_504> <bin_845> <bin_600>",
+    "raw_text": "",
+    "size": [
+      512,
+      525
+    ]
+  },
+  {
+    "question_id": "chexbench_openi_0289",
+    "prompt": "give the accurate bbox of pleural effusion",
+    "boxes": [
+      [
+        256,
+        230,
+        423,
+        378
+      ]
+    ],
+    "raw_bins": "<bin_500> <bin_495> <bin_825> <bin_814>",
+    "raw_text": "",
+    "size": [
+      512,
+      464
+    ]
+  }
+]

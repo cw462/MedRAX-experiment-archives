@@ -1,0 +1,30 @@
+{
+  "dataset": "slake",
+  "arm": "R55-M10",
+  "questions": 114,
+  "correct": 101,
+  "accuracy_pct": 88.59649122807018,
+  "main_calls": 114,
+  "tool_calls": 0,
+  "tools_by_name": {},
+  "failed_tool_calls": 0,
+  "model_usage_by_role": {
+    "R49-AGENT": {
+      "requests": 114,
+      "returned_models": [
+        "deepseek-v4-1-flash-261017"
+      ],
+      "prompt_tokens": 391081,
+      "completion_tokens": 3897,
+      "cached_tokens": 102400,
+      "usage_cost_cny_proxy_known": "0",
+      "cost_unknown_count": 114,
+      "elapsed_seconds_known": 254.4872267525643,
+      "elapsed_unknown_count": 0,
+      "provider_invoice": false,
+      "received": 114,
+      "failed": 0
+    }
+  },
+  "saved_prefix_questions": 0
+}

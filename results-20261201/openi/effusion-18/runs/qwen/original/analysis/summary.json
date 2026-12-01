@@ -1,0 +1,34 @@
+{
+  "dataset": "chexbench",
+  "arm": "R55-M5",
+  "questions": 18,
+  "correct": 13,
+  "accuracy_pct": 72.22222222222223,
+  "main_calls": 53,
+  "tool_calls": 27,
+  "tools_by_name": {
+    "maira2_grounded_report": 15,
+    "xray_phrase_grounding": 10,
+    "chest_xray_expert": 2
+  },
+  "failed_tool_calls": 1,
+  "model_usage_by_role": {
+    "R49-AGENT": {
+      "requests": 53,
+      "returned_models": [
+        "qwen3.6-flash"
+      ],
+      "prompt_tokens": 176126,
+      "completion_tokens": 6952,
+      "cached_tokens": 0,
+      "usage_cost_cny_proxy_known": "0.2614056",
+      "cost_unknown_count": 0,
+      "elapsed_seconds_known": 95.5769884120673,
+      "elapsed_unknown_count": 0,
+      "provider_invoice": false,
+      "received": 53,
+      "failed": 0
+    }
+  },
+  "saved_prefix_questions": 0
+}

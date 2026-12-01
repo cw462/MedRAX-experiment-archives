@@ -1,0 +1,241 @@
+﻿model,question_id,view,finding,phrase,reference,original_choice,heatmap_choice,original_correct,heatmap_correct,corrected,regressed,original_tool_calls,heatmap_tool_calls,original_failed_tools,heatmap_failed_tools
+qwen,chexbench_openi_0002,frontal,atelectasis,base pulmonary atelectasis,B,A,B,False,True,1,0,3,1,0,0
+qwen,chexbench_openi_0004,frontal,atelectasis,base pulmonary atelectasis,B,A,B,False,True,1,0,3,1,0,0
+qwen,chexbench_openi_0007,frontal,effusion,pleural effusion,A,A,A,True,True,0,0,1,0,0,0
+qwen,chexbench_openi_0008,lateral,opacity,lung opacity,B,B,B,True,True,0,0,2,2,0,0
+qwen,chexbench_openi_0010,lateral,opacity,lung opacity,B,B,A,True,False,0,1,2,2,0,0
+qwen,chexbench_openi_0011,lateral,effusion,large pleural effusion,A,B,A,False,True,1,0,1,1,0,0
+qwen,chexbench_openi_0012,lateral,effusion,small pleural effusion,B,A,A,False,False,0,0,1,2,0,0
+qwen,chexbench_openi_0015,lateral,atelectasis,base pulmonary atelectasis,B,B,B,True,True,0,0,4,2,0,0
+qwen,chexbench_openi_0019,frontal,opacity,lung opacity,A,B,B,False,False,0,0,3,1,0,0
+qwen,chexbench_openi_0021,lateral,effusion,small pleural effusion,B,A,A,False,False,0,0,2,1,0,0
+qwen,chexbench_openi_0023,lateral,atelectasis,base pulmonary atelectasis,A,B,B,False,False,0,0,4,2,0,0
+qwen,chexbench_openi_0026,lateral,atelectasis,base pulmonary atelectasis,A,A,A,True,True,0,0,2,2,0,0
+qwen,chexbench_openi_0027,frontal,effusion,pleural effusion,A,B,A,False,True,1,0,1,0,0,0
+qwen,chexbench_openi_0031,frontal,atelectasis,mild lung pulmonary atelectasis,A,A,B,True,False,0,1,2,2,0,0
+qwen,chexbench_openi_0032,lateral,atelectasis,base pulmonary atelectasis,B,B,B,True,True,0,0,2,3,0,0
+qwen,chexbench_openi_0034,frontal,atelectasis,base pulmonary atelectasis,B,B,B,True,True,0,0,2,0,0,0
+qwen,chexbench_openi_0040,frontal,atelectasis,lower lobe pulmonary atelectasis,A,A,A,True,True,0,0,1,0,0,0
+qwen,chexbench_openi_0041,lateral,atelectasis,lower lobe pulmonary atelectasis,A,A,A,True,True,0,0,1,3,0,0
+qwen,chexbench_openi_0042,lateral,atelectasis,base pulmonary atelectasis,B,A,B,False,True,1,0,2,1,0,0
+qwen,chexbench_openi_0043,frontal,effusion,small pleural effusion,A,A,A,True,True,0,0,3,0,0,0
+qwen,chexbench_openi_0044,lateral,effusion,small pleural effusion,A,B,B,False,False,0,0,1,2,0,0
+qwen,chexbench_openi_0045,frontal,atelectasis,base pulmonary atelectasis,A,A,A,True,True,0,0,3,0,0,0
+qwen,chexbench_openi_0051,lateral,atelectasis,base pulmonary atelectasis,A,A,A,True,True,0,0,2,2,0,0
+qwen,chexbench_openi_0053,lateral,atelectasis,base pulmonary atelectasis,B,B,B,True,True,0,0,1,1,0,0
+qwen,chexbench_openi_0054,frontal,atelectasis,base pulmonary atelectasis,A,A,B,True,False,0,1,1,0,0,0
+qwen,chexbench_openi_0055,frontal,atelectasis,upper lobe pulmonary atelectasis,B,A,B,False,True,1,0,3,1,0,0
+qwen,chexbench_openi_0056,frontal,atelectasis,upper lobe pulmonary atelectasis,A,A,A,True,True,0,0,1,0,0,0
+qwen,chexbench_openi_0058,lateral,atelectasis,lower lobe pulmonary atelectasis,B,B,B,True,True,0,0,1,1,0,0
+qwen,chexbench_openi_0062,lateral,atelectasis,base pulmonary atelectasis,B,B,B,True,True,0,0,1,2,0,0
+qwen,chexbench_openi_0063,frontal,atelectasis,upper lobe pulmonary atelectasis,A,A,A,True,True,0,0,1,2,0,0
+qwen,chexbench_openi_0064,lateral,atelectasis,base pulmonary atelectasis,A,B,A,False,True,1,0,1,1,0,0
+qwen,chexbench_openi_0065,lateral,atelectasis,pulmonary atelectasis in the lung,A,A,A,True,True,0,0,1,3,0,0
+qwen,chexbench_openi_0067,lateral,atelectasis,base pulmonary atelectasis,B,B,B,True,True,0,0,1,1,0,0
+qwen,chexbench_openi_0068,lateral,atelectasis,base pulmonary atelectasis,A,B,A,False,True,1,0,1,1,0,0
+qwen,chexbench_openi_0070,frontal,atelectasis,upper lobe pulmonary atelectasis,A,A,B,True,False,0,1,3,0,0,0
+qwen,chexbench_openi_0071,frontal,atelectasis,pulmonary atelectasis in the lung,A,A,A,True,True,0,0,1,0,0,0
+qwen,chexbench_openi_0073,lateral,atelectasis,lower lobe pulmonary atelectasis,B,B,B,True,True,0,0,1,2,0,0
+qwen,chexbench_openi_0076,frontal,atelectasis,upper lobe pulmonary atelectasis,A,A,A,True,True,0,0,1,0,0,0
+qwen,chexbench_openi_0080,lateral,effusion,pleural effusion,B,A,A,False,False,0,0,1,2,0,0
+qwen,chexbench_openi_0092,lateral,opacity,lung opacity,A,A,B,True,False,0,1,3,2,0,0
+qwen,chexbench_openi_0093,frontal,atelectasis,base pulmonary atelectasis,A,B,A,False,True,1,0,3,0,0,0
+qwen,chexbench_openi_0095,lateral,opacity,lung opacity,B,A,B,False,True,1,0,2,2,0,0
+qwen,chexbench_openi_0096,lateral,atelectasis,upper lobe pulmonary atelectasis,A,A,B,True,False,0,1,4,2,0,0
+qwen,chexbench_openi_0097,frontal,atelectasis,mild lung pulmonary atelectasis,B,B,B,True,True,0,0,2,1,0,0
+qwen,chexbench_openi_0100,frontal,atelectasis,lower lobe pulmonary atelectasis,B,A,B,False,True,1,0,2,0,0,0
+qwen,chexbench_openi_0104,frontal,opacity,lung opacity,B,B,B,True,True,0,0,1,0,0,0
+qwen,chexbench_openi_0109,lateral,effusion,small pleural effusion,A,B,B,False,False,0,0,3,3,0,0
+qwen,chexbench_openi_0111,frontal,atelectasis,base pulmonary atelectasis,A,A,B,True,False,0,1,3,1,0,0
+qwen,chexbench_openi_0112,frontal,atelectasis,lower lobe pulmonary atelectasis,A,A,A,True,True,0,0,3,2,0,0
+qwen,chexbench_openi_0117,frontal,atelectasis,base pulmonary atelectasis,A,B,A,False,True,1,0,2,0,0,0
+qwen,chexbench_openi_0120,frontal,effusion,small pleural effusion,A,B,B,False,False,0,0,2,0,0,0
+qwen,chexbench_openi_0122,frontal,atelectasis,base pulmonary atelectasis,A,A,A,True,True,0,0,2,0,0,0
+qwen,chexbench_openi_0128,frontal,atelectasis,base pulmonary atelectasis,B,B,B,True,True,0,0,2,2,1,0
+qwen,chexbench_openi_0129,frontal,atelectasis,lower lobe pulmonary atelectasis,B,B,B,True,True,0,0,1,0,0,0
+qwen,chexbench_openi_0133,frontal,atelectasis,base pulmonary atelectasis,A,B,A,False,True,1,0,1,0,0,0
+qwen,chexbench_openi_0135,frontal,atelectasis,lower lobe pulmonary atelectasis,A,A,A,True,True,0,0,1,0,0,0
+qwen,chexbench_openi_0140,lateral,atelectasis,upper lobe pulmonary atelectasis,B,B,B,True,True,0,0,1,2,0,0
+qwen,chexbench_openi_0142,lateral,atelectasis,base pulmonary atelectasis,B,B,B,True,True,0,0,4,0,0,0
+qwen,chexbench_openi_0144,frontal,atelectasis,base pulmonary atelectasis,A,A,B,True,False,0,1,3,0,0,0
+qwen,chexbench_openi_0146,frontal,effusion,pleural effusion,A,A,A,True,True,0,0,2,0,0,0
+qwen,chexbench_openi_0149,frontal,effusion,pleural effusion,B,B,A,True,False,0,1,1,0,0,0
+qwen,chexbench_openi_0151,lateral,atelectasis,base pulmonary atelectasis,B,A,A,False,False,0,0,4,1,0,0
+qwen,chexbench_openi_0153,frontal,atelectasis,base pulmonary atelectasis,A,A,B,True,False,0,1,2,1,0,0
+qwen,chexbench_openi_0155,frontal,effusion,small pleural effusion,B,B,B,True,True,0,0,2,1,0,0
+qwen,chexbench_openi_0157,lateral,effusion,small pleural effusion,B,B,A,True,False,0,1,1,0,0,0
+qwen,chexbench_openi_0158,lateral,effusion,large pleural effusion,A,B,B,False,False,0,0,1,1,0,0
+qwen,chexbench_openi_0159,lateral,effusion,small pleural effusion,A,A,A,True,True,0,0,2,1,0,0
+qwen,chexbench_openi_0160,lateral,atelectasis,base pulmonary atelectasis,A,B,B,False,False,0,0,2,1,0,0
+qwen,chexbench_openi_0161,frontal,atelectasis,base pulmonary atelectasis,B,A,A,False,False,0,0,3,1,0,0
+qwen,chexbench_openi_0162,frontal,opacity,lung opacity,B,B,B,True,True,0,0,3,0,0,0
+qwen,chexbench_openi_0165,frontal,atelectasis,base pulmonary atelectasis,A,A,B,True,False,0,1,2,1,0,0
+qwen,chexbench_openi_0166,lateral,atelectasis,base pulmonary atelectasis,A,A,B,True,False,0,1,1,3,0,0
+qwen,chexbench_openi_0169,lateral,effusion,pleural effusion,A,B,B,False,False,0,0,1,1,0,0
+qwen,chexbench_openi_0171,frontal,effusion,moderate pleural effusion,B,B,B,True,True,0,0,1,0,0,0
+qwen,chexbench_openi_0172,frontal,atelectasis,base pulmonary atelectasis,A,A,A,True,True,0,0,3,0,1,0
+qwen,chexbench_openi_0174,lateral,atelectasis,pulmonary atelectasis in the lung,B,B,B,True,True,0,0,1,1,0,0
+qwen,chexbench_openi_0177,lateral,atelectasis,lower lobe pulmonary atelectasis,B,A,A,False,False,0,0,1,4,0,0
+qwen,chexbench_openi_0178,lateral,atelectasis,upper lobe pulmonary atelectasis,B,A,B,False,True,1,0,1,1,0,0
+qwen,chexbench_openi_0179,frontal,effusion,small pleural effusion,B,B,B,True,True,0,0,0,2,0,0
+qwen,chexbench_openi_0183,lateral,atelectasis,base pulmonary atelectasis,A,B,B,False,False,0,0,1,2,0,0
+qwen,chexbench_openi_0187,lateral,effusion,pleural effusion,A,B,B,False,False,0,0,1,2,0,0
+qwen,chexbench_openi_0188,lateral,atelectasis,base pulmonary atelectasis,B,B,B,True,True,0,0,1,2,0,0
+qwen,chexbench_openi_0191,lateral,atelectasis,lower lobe pulmonary atelectasis,A,B,B,False,False,0,0,3,2,0,0
+qwen,chexbench_openi_0192,frontal,atelectasis,base pulmonary atelectasis,A,A,B,True,False,0,1,2,2,0,0
+qwen,chexbench_openi_0194,frontal,atelectasis,base pulmonary atelectasis,B,A,B,False,True,1,0,2,1,0,0
+qwen,chexbench_openi_0201,frontal,effusion,small pleural effusion,A,A,A,True,True,0,0,2,1,0,0
+qwen,chexbench_openi_0202,frontal,effusion,large pleural effusion,B,B,B,True,True,0,0,1,0,0,0
+qwen,chexbench_openi_0206,frontal,effusion,base pleural effusion,A,A,A,True,True,0,0,2,1,0,0
+qwen,chexbench_openi_0207,frontal,atelectasis,base pulmonary atelectasis,B,B,B,True,True,0,0,1,2,0,0
+qwen,chexbench_openi_0208,frontal,effusion,small pleural effusion,A,A,B,True,False,0,1,0,1,0,0
+qwen,chexbench_openi_0210,lateral,effusion,moderate pleural effusion,A,A,B,True,False,0,1,1,1,0,0
+qwen,chexbench_openi_0211,frontal,atelectasis,base pulmonary atelectasis,A,A,A,True,True,0,0,1,0,0,0
+qwen,chexbench_openi_0215,lateral,effusion,pleural effusion,B,A,B,False,True,1,0,1,0,0,0
+qwen,chexbench_openi_0217,frontal,effusion,pleural effusion,B,B,B,True,True,0,0,2,2,0,0
+qwen,chexbench_openi_0218,frontal,atelectasis,lower lobe pulmonary atelectasis,A,A,A,True,True,0,0,3,1,0,0
+qwen,chexbench_openi_0219,lateral,effusion,small pleural effusion,B,B,B,True,True,0,0,1,0,0,0
+qwen,chexbench_openi_0222,lateral,effusion,small pleural effusion,A,A,A,True,True,0,0,1,2,0,0
+qwen,chexbench_openi_0223,lateral,atelectasis,base pulmonary atelectasis,A,B,B,False,False,0,0,2,2,0,0
+qwen,chexbench_openi_0224,frontal,atelectasis,base pulmonary atelectasis,A,A,A,True,True,0,0,2,1,0,0
+qwen,chexbench_openi_0226,lateral,atelectasis,base pulmonary atelectasis,B,B,B,True,True,0,0,2,2,0,0
+qwen,chexbench_openi_0231,frontal,atelectasis,base pulmonary atelectasis,A,A,B,True,False,0,1,1,0,0,0
+qwen,chexbench_openi_0233,lateral,effusion,pleural effusion,B,B,B,True,True,0,0,1,1,0,0
+qwen,chexbench_openi_0235,lateral,effusion,small pleural effusion,A,B,B,False,False,0,0,2,0,0,0
+qwen,chexbench_openi_0236,frontal,atelectasis,base pulmonary atelectasis,B,B,B,True,True,0,0,3,1,0,0
+qwen,chexbench_openi_0240,lateral,effusion,pleural effusion,A,A,B,True,False,0,1,1,1,0,0
+qwen,chexbench_openi_0241,lateral,effusion,small pleural effusion,A,B,B,False,False,0,0,1,1,0,0
+qwen,chexbench_openi_0243,frontal,effusion,large pleural effusion,B,B,B,True,True,0,0,2,0,0,0
+qwen,chexbench_openi_0245,lateral,atelectasis,base pulmonary atelectasis,A,B,B,False,False,0,0,1,2,0,0
+qwen,chexbench_openi_0247,lateral,effusion,small pleural effusion,B,A,B,False,True,1,0,1,2,0,0
+qwen,chexbench_openi_0248,frontal,atelectasis,lower lobe pulmonary atelectasis,B,A,B,False,True,1,0,2,1,0,0
+qwen,chexbench_openi_0250,lateral,atelectasis,base pulmonary atelectasis,A,B,B,False,False,0,0,1,2,0,0
+qwen,chexbench_openi_0253,frontal,atelectasis,base pulmonary atelectasis,B,B,B,True,True,0,0,3,0,0,0
+qwen,chexbench_openi_0254,frontal,effusion,small pleural effusion,B,B,B,True,True,0,0,2,0,0,0
+qwen,chexbench_openi_0261,lateral,atelectasis,lower lobe pulmonary atelectasis,B,B,B,True,True,0,0,2,1,0,0
+qwen,chexbench_openi_0264,frontal,effusion,small pleural effusion,A,A,B,True,False,0,1,2,1,0,0
+qwen,chexbench_openi_0269,lateral,atelectasis,lower lobe pulmonary atelectasis,B,B,B,True,True,0,0,4,3,0,0
+qwen,chexbench_openi_0274,lateral,atelectasis,base pulmonary atelectasis,A,B,B,False,False,0,0,1,2,0,0
+qwen,chexbench_openi_0278,frontal,atelectasis,base pulmonary atelectasis,B,A,A,False,False,0,0,3,2,0,0
+qwen,chexbench_openi_0289,frontal,effusion,small pleural effusion,B,A,B,False,True,1,0,1,1,0,0
+qwen,chexbench_openi_0290,lateral,atelectasis,base pulmonary atelectasis,A,B,B,False,False,0,0,1,2,0,0
+deepseek,chexbench_openi_0002,frontal,atelectasis,base pulmonary atelectasis,B,B,B,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0004,frontal,atelectasis,base pulmonary atelectasis,B,B,B,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0007,frontal,effusion,pleural effusion,A,B,A,False,True,1,0,0,0,0,0
+deepseek,chexbench_openi_0008,lateral,opacity,lung opacity,B,A,A,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0010,lateral,opacity,lung opacity,B,A,A,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0011,lateral,effusion,large pleural effusion,A,B,B,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0012,lateral,effusion,small pleural effusion,B,B,A,True,False,0,1,0,0,0,0
+deepseek,chexbench_openi_0015,lateral,atelectasis,base pulmonary atelectasis,B,B,A,True,False,0,1,0,0,0,0
+deepseek,chexbench_openi_0019,frontal,opacity,lung opacity,A,A,B,True,False,0,1,0,0,0,0
+deepseek,chexbench_openi_0021,lateral,effusion,small pleural effusion,B,B,A,True,False,0,1,0,0,0,0
+deepseek,chexbench_openi_0023,lateral,atelectasis,base pulmonary atelectasis,A,A,A,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0026,lateral,atelectasis,base pulmonary atelectasis,A,B,A,False,True,1,0,0,0,0,0
+deepseek,chexbench_openi_0027,frontal,effusion,pleural effusion,A,B,B,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0031,frontal,atelectasis,mild lung pulmonary atelectasis,A,A,A,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0032,lateral,atelectasis,base pulmonary atelectasis,B,A,A,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0034,frontal,atelectasis,base pulmonary atelectasis,B,B,A,True,False,0,1,0,0,0,0
+deepseek,chexbench_openi_0040,frontal,atelectasis,lower lobe pulmonary atelectasis,A,A,A,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0041,lateral,atelectasis,lower lobe pulmonary atelectasis,A,A,A,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0042,lateral,atelectasis,base pulmonary atelectasis,B,B,B,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0043,frontal,effusion,small pleural effusion,A,B,A,False,True,1,0,0,0,0,0
+deepseek,chexbench_openi_0044,lateral,effusion,small pleural effusion,A,A,A,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0045,frontal,atelectasis,base pulmonary atelectasis,A,B,A,False,True,1,0,0,0,0,0
+deepseek,chexbench_openi_0051,lateral,atelectasis,base pulmonary atelectasis,A,B,B,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0053,lateral,atelectasis,base pulmonary atelectasis,B,A,A,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0054,frontal,atelectasis,base pulmonary atelectasis,A,A,B,True,False,0,1,0,0,0,0
+deepseek,chexbench_openi_0055,frontal,atelectasis,upper lobe pulmonary atelectasis,B,B,B,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0056,frontal,atelectasis,upper lobe pulmonary atelectasis,A,A,A,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0058,lateral,atelectasis,lower lobe pulmonary atelectasis,B,A,A,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0062,lateral,atelectasis,base pulmonary atelectasis,B,A,A,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0063,frontal,atelectasis,upper lobe pulmonary atelectasis,A,B,A,False,True,1,0,0,0,0,0
+deepseek,chexbench_openi_0064,lateral,atelectasis,base pulmonary atelectasis,A,B,A,False,True,1,0,0,0,0,0
+deepseek,chexbench_openi_0065,lateral,atelectasis,pulmonary atelectasis in the lung,A,B,B,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0067,lateral,atelectasis,base pulmonary atelectasis,B,B,A,True,False,0,1,0,0,0,0
+deepseek,chexbench_openi_0068,lateral,atelectasis,base pulmonary atelectasis,A,A,B,True,False,0,1,0,0,0,0
+deepseek,chexbench_openi_0070,frontal,atelectasis,upper lobe pulmonary atelectasis,A,B,B,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0071,frontal,atelectasis,pulmonary atelectasis in the lung,A,B,B,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0073,lateral,atelectasis,lower lobe pulmonary atelectasis,B,B,B,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0076,frontal,atelectasis,upper lobe pulmonary atelectasis,A,A,A,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0080,lateral,effusion,pleural effusion,B,A,A,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0092,lateral,opacity,lung opacity,A,A,A,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0093,frontal,atelectasis,base pulmonary atelectasis,A,A,B,True,False,0,1,0,0,0,0
+deepseek,chexbench_openi_0095,lateral,opacity,lung opacity,B,A,A,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0096,lateral,atelectasis,upper lobe pulmonary atelectasis,A,B,B,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0097,frontal,atelectasis,mild lung pulmonary atelectasis,B,B,B,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0100,frontal,atelectasis,lower lobe pulmonary atelectasis,B,A,A,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0104,frontal,opacity,lung opacity,B,A,A,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0109,lateral,effusion,small pleural effusion,A,B,A,False,True,1,0,0,0,0,0
+deepseek,chexbench_openi_0111,frontal,atelectasis,base pulmonary atelectasis,A,A,A,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0112,frontal,atelectasis,lower lobe pulmonary atelectasis,A,A,B,True,False,0,1,0,0,0,0
+deepseek,chexbench_openi_0117,frontal,atelectasis,base pulmonary atelectasis,A,B,B,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0120,frontal,effusion,small pleural effusion,A,B,B,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0122,frontal,atelectasis,base pulmonary atelectasis,A,B,A,False,True,1,0,0,0,0,0
+deepseek,chexbench_openi_0128,frontal,atelectasis,base pulmonary atelectasis,B,B,A,True,False,0,1,0,0,0,0
+deepseek,chexbench_openi_0129,frontal,atelectasis,lower lobe pulmonary atelectasis,B,A,B,False,True,1,0,0,0,0,0
+deepseek,chexbench_openi_0133,frontal,atelectasis,base pulmonary atelectasis,A,A,B,True,False,0,1,0,0,0,0
+deepseek,chexbench_openi_0135,frontal,atelectasis,lower lobe pulmonary atelectasis,A,B,A,False,True,1,0,0,0,0,0
+deepseek,chexbench_openi_0140,lateral,atelectasis,upper lobe pulmonary atelectasis,B,A,A,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0142,lateral,atelectasis,base pulmonary atelectasis,B,A,A,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0144,frontal,atelectasis,base pulmonary atelectasis,A,B,B,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0146,frontal,effusion,pleural effusion,A,B,A,False,True,1,0,0,0,0,0
+deepseek,chexbench_openi_0149,frontal,effusion,pleural effusion,B,A,A,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0151,lateral,atelectasis,base pulmonary atelectasis,B,B,B,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0153,frontal,atelectasis,base pulmonary atelectasis,A,B,A,False,True,1,0,0,0,0,0
+deepseek,chexbench_openi_0155,frontal,effusion,small pleural effusion,B,B,B,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0157,lateral,effusion,small pleural effusion,B,B,B,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0158,lateral,effusion,large pleural effusion,A,B,B,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0159,lateral,effusion,small pleural effusion,A,B,A,False,True,1,0,0,0,0,0
+deepseek,chexbench_openi_0160,lateral,atelectasis,base pulmonary atelectasis,A,A,B,True,False,0,1,0,0,0,0
+deepseek,chexbench_openi_0161,frontal,atelectasis,base pulmonary atelectasis,B,A,A,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0162,frontal,opacity,lung opacity,B,A,B,False,True,1,0,0,0,0,0
+deepseek,chexbench_openi_0165,frontal,atelectasis,base pulmonary atelectasis,A,A,B,True,False,0,1,0,0,0,0
+deepseek,chexbench_openi_0166,lateral,atelectasis,base pulmonary atelectasis,A,A,A,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0169,lateral,effusion,pleural effusion,A,B,B,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0171,frontal,effusion,moderate pleural effusion,B,B,B,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0172,frontal,atelectasis,base pulmonary atelectasis,A,A,A,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0174,lateral,atelectasis,pulmonary atelectasis in the lung,B,B,A,True,False,0,1,0,0,0,0
+deepseek,chexbench_openi_0177,lateral,atelectasis,lower lobe pulmonary atelectasis,B,A,A,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0178,lateral,atelectasis,upper lobe pulmonary atelectasis,B,A,B,False,True,1,0,0,0,0,0
+deepseek,chexbench_openi_0179,frontal,effusion,small pleural effusion,B,B,B,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0183,lateral,atelectasis,base pulmonary atelectasis,A,A,A,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0187,lateral,effusion,pleural effusion,A,B,B,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0188,lateral,atelectasis,base pulmonary atelectasis,B,B,B,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0191,lateral,atelectasis,lower lobe pulmonary atelectasis,A,B,B,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0192,frontal,atelectasis,base pulmonary atelectasis,A,B,B,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0194,frontal,atelectasis,base pulmonary atelectasis,B,B,B,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0201,frontal,effusion,small pleural effusion,A,B,B,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0202,frontal,effusion,large pleural effusion,B,B,B,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0206,frontal,effusion,base pleural effusion,A,A,A,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0207,frontal,atelectasis,base pulmonary atelectasis,B,B,B,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0208,frontal,effusion,small pleural effusion,A,B,A,False,True,1,0,0,0,0,0
+deepseek,chexbench_openi_0210,lateral,effusion,moderate pleural effusion,A,B,B,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0211,frontal,atelectasis,base pulmonary atelectasis,A,A,A,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0215,lateral,effusion,pleural effusion,B,A,A,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0217,frontal,effusion,pleural effusion,B,B,B,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0218,frontal,atelectasis,lower lobe pulmonary atelectasis,A,B,A,False,True,1,0,0,0,0,0
+deepseek,chexbench_openi_0219,lateral,effusion,small pleural effusion,B,B,B,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0222,lateral,effusion,small pleural effusion,A,B,A,False,True,1,0,0,0,0,0
+deepseek,chexbench_openi_0223,lateral,atelectasis,base pulmonary atelectasis,A,B,A,False,True,1,0,0,0,0,0
+deepseek,chexbench_openi_0224,frontal,atelectasis,base pulmonary atelectasis,A,B,A,False,True,1,0,0,0,0,0
+deepseek,chexbench_openi_0226,lateral,atelectasis,base pulmonary atelectasis,B,B,B,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0231,frontal,atelectasis,base pulmonary atelectasis,A,A,A,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0233,lateral,effusion,pleural effusion,B,B,B,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0235,lateral,effusion,small pleural effusion,A,A,B,True,False,0,1,0,0,0,0
+deepseek,chexbench_openi_0236,frontal,atelectasis,base pulmonary atelectasis,B,B,A,True,False,0,1,0,0,0,0
+deepseek,chexbench_openi_0240,lateral,effusion,pleural effusion,A,A,A,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0241,lateral,effusion,small pleural effusion,A,B,B,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0243,frontal,effusion,large pleural effusion,B,B,B,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0245,lateral,atelectasis,base pulmonary atelectasis,A,B,A,False,True,1,0,0,0,0,0
+deepseek,chexbench_openi_0247,lateral,effusion,small pleural effusion,B,A,A,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0248,frontal,atelectasis,lower lobe pulmonary atelectasis,B,A,A,False,False,0,0,0,0,0,0
+deepseek,chexbench_openi_0250,lateral,atelectasis,base pulmonary atelectasis,A,A,A,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0253,frontal,atelectasis,base pulmonary atelectasis,B,B,A,True,False,0,1,0,0,0,0
+deepseek,chexbench_openi_0254,frontal,effusion,small pleural effusion,B,B,B,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0261,lateral,atelectasis,lower lobe pulmonary atelectasis,B,B,B,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0264,frontal,effusion,small pleural effusion,A,B,A,False,True,1,0,0,0,0,0
+deepseek,chexbench_openi_0269,lateral,atelectasis,lower lobe pulmonary atelectasis,B,B,B,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0274,lateral,atelectasis,base pulmonary atelectasis,A,A,A,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0278,frontal,atelectasis,base pulmonary atelectasis,B,A,B,False,True,1,0,0,0,0,0
+deepseek,chexbench_openi_0289,frontal,effusion,small pleural effusion,B,B,B,True,True,0,0,0,0,0,0
+deepseek,chexbench_openi_0290,lateral,atelectasis,base pulmonary atelectasis,A,B,B,False,False,0,0,0,0,0,0

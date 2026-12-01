@@ -1,0 +1,1082 @@
+[
+  {
+    "question_id": "chexbench_openi_0002",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR53_IM-2138-1001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 241
+  },
+  {
+    "question_id": "chexbench_openi_0004",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR73_IM-2289-1001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 243
+  },
+  {
+    "question_id": "chexbench_openi_0007",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR111_IM-0076-1001.png"
+    ],
+    "phrase": "pleural effusion",
+    "original_ordinal": 246
+  },
+  {
+    "question_id": "chexbench_openi_0008",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR113_IM-0086-2001.png"
+    ],
+    "phrase": "lung opacity",
+    "original_ordinal": 247
+  },
+  {
+    "question_id": "chexbench_openi_0010",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR137_IM-0238-2002.png"
+    ],
+    "phrase": "lung opacity",
+    "original_ordinal": 249
+  },
+  {
+    "question_id": "chexbench_openi_0011",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR145_IM-0290-2001.png"
+    ],
+    "phrase": "large pleural effusion",
+    "original_ordinal": 250
+  },
+  {
+    "question_id": "chexbench_openi_0012",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR153_IM-0343-2001.png"
+    ],
+    "phrase": "small pleural effusion",
+    "original_ordinal": 251
+  },
+  {
+    "question_id": "chexbench_openi_0015",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR194_IM-0609-1001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 254
+  },
+  {
+    "question_id": "chexbench_openi_0019",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR321_IM-1516-0001-0002.png"
+    ],
+    "phrase": "lung opacity",
+    "original_ordinal": 258
+  },
+  {
+    "question_id": "chexbench_openi_0021",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR353_IM-1726-2001.png"
+    ],
+    "phrase": "small pleural effusion",
+    "original_ordinal": 260
+  },
+  {
+    "question_id": "chexbench_openi_0023",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR411_IM-2056-4001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 262
+  },
+  {
+    "question_id": "chexbench_openi_0026",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR504_IM-2122-2001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 265
+  },
+  {
+    "question_id": "chexbench_openi_0027",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR509_IM-2125-1001.png"
+    ],
+    "phrase": "pleural effusion",
+    "original_ordinal": 266
+  },
+  {
+    "question_id": "chexbench_openi_0031",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR534_IM-2141-1001.png"
+    ],
+    "phrase": "mild lung pulmonary atelectasis",
+    "original_ordinal": 270
+  },
+  {
+    "question_id": "chexbench_openi_0032",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR535_IM-2142-2001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 271
+  },
+  {
+    "question_id": "chexbench_openi_0034",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR586_IM-2182-1001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 273
+  },
+  {
+    "question_id": "chexbench_openi_0040",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR635_IM-2215-1001.png"
+    ],
+    "phrase": "lower lobe pulmonary atelectasis",
+    "original_ordinal": 279
+  },
+  {
+    "question_id": "chexbench_openi_0041",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR636_IM-2215-2001.png"
+    ],
+    "phrase": "lower lobe pulmonary atelectasis",
+    "original_ordinal": 280
+  },
+  {
+    "question_id": "chexbench_openi_0042",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR647_IM-2225-2001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 281
+  },
+  {
+    "question_id": "chexbench_openi_0043",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR649_IM-2227-1001.png"
+    ],
+    "phrase": "small pleural effusion",
+    "original_ordinal": 282
+  },
+  {
+    "question_id": "chexbench_openi_0044",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR651_IM-2229-2001.png"
+    ],
+    "phrase": "small pleural effusion",
+    "original_ordinal": 283
+  },
+  {
+    "question_id": "chexbench_openi_0045",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR666_IM-2241-1001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 284
+  },
+  {
+    "question_id": "chexbench_openi_0051",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR715_IM-2277-3001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 290
+  },
+  {
+    "question_id": "chexbench_openi_0053",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR808_IM-2341-1001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 292
+  },
+  {
+    "question_id": "chexbench_openi_0054",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR813_IM-2344-1001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 293
+  },
+  {
+    "question_id": "chexbench_openi_0055",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR817_IM-2348-0001-0002.png"
+    ],
+    "phrase": "upper lobe pulmonary atelectasis",
+    "original_ordinal": 294
+  },
+  {
+    "question_id": "chexbench_openi_0056",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR840_IM-2364-0001-0002.png"
+    ],
+    "phrase": "upper lobe pulmonary atelectasis",
+    "original_ordinal": 295
+  },
+  {
+    "question_id": "chexbench_openi_0058",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR859_IM-2380-2001.png"
+    ],
+    "phrase": "lower lobe pulmonary atelectasis",
+    "original_ordinal": 297
+  },
+  {
+    "question_id": "chexbench_openi_0062",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR972_IM-2461-1001-0002.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 301
+  },
+  {
+    "question_id": "chexbench_openi_0063",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR1000_IM-0003-1001.png"
+    ],
+    "phrase": "upper lobe pulmonary atelectasis",
+    "original_ordinal": 302
+  },
+  {
+    "question_id": "chexbench_openi_0064",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR1016_IM-0013-2001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 303
+  },
+  {
+    "question_id": "chexbench_openi_0065",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR1021_IM-0017-1001-0002.png"
+    ],
+    "phrase": "pulmonary atelectasis in the lung",
+    "original_ordinal": 304
+  },
+  {
+    "question_id": "chexbench_openi_0067",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR1043_IM-0035-0001-0001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 306
+  },
+  {
+    "question_id": "chexbench_openi_0068",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR1063_IM-0044-84654002.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 307
+  },
+  {
+    "question_id": "chexbench_openi_0070",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR1085_IM-0059-1001.png"
+    ],
+    "phrase": "upper lobe pulmonary atelectasis",
+    "original_ordinal": 309
+  },
+  {
+    "question_id": "chexbench_openi_0071",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR1088_IM-0061-1001.png"
+    ],
+    "phrase": "pulmonary atelectasis in the lung",
+    "original_ordinal": 310
+  },
+  {
+    "question_id": "chexbench_openi_0073",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR1094_IM-0065-2001.png"
+    ],
+    "phrase": "lower lobe pulmonary atelectasis",
+    "original_ordinal": 312
+  },
+  {
+    "question_id": "chexbench_openi_0076",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR1160_IM-0107-1001.png"
+    ],
+    "phrase": "upper lobe pulmonary atelectasis",
+    "original_ordinal": 315
+  },
+  {
+    "question_id": "chexbench_openi_0080",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR1230_IM-0154-0001.png"
+    ],
+    "phrase": "pleural effusion",
+    "original_ordinal": 319
+  },
+  {
+    "question_id": "chexbench_openi_0092",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR1370_IM-0239-2001.png"
+    ],
+    "phrase": "lung opacity",
+    "original_ordinal": 331
+  },
+  {
+    "question_id": "chexbench_openi_0093",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR1393_IM-0251-1001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 332
+  },
+  {
+    "question_id": "chexbench_openi_0095",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR1416_IM-0265-2001.png"
+    ],
+    "phrase": "lung opacity",
+    "original_ordinal": 334
+  },
+  {
+    "question_id": "chexbench_openi_0096",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR1446_IM-0288-1002.png"
+    ],
+    "phrase": "upper lobe pulmonary atelectasis",
+    "original_ordinal": 335
+  },
+  {
+    "question_id": "chexbench_openi_0097",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR1451_IM-0291-1001.png"
+    ],
+    "phrase": "mild lung pulmonary atelectasis",
+    "original_ordinal": 336
+  },
+  {
+    "question_id": "chexbench_openi_0100",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR1513_IM-0333-1001.png"
+    ],
+    "phrase": "lower lobe pulmonary atelectasis",
+    "original_ordinal": 339
+  },
+  {
+    "question_id": "chexbench_openi_0104",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR1564_IM-0368-1001.png"
+    ],
+    "phrase": "lung opacity",
+    "original_ordinal": 343
+  },
+  {
+    "question_id": "chexbench_openi_0109",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR1699_IM-0459-2001.png"
+    ],
+    "phrase": "small pleural effusion",
+    "original_ordinal": 348
+  },
+  {
+    "question_id": "chexbench_openi_0111",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR1739_IM-0487-1001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 350
+  },
+  {
+    "question_id": "chexbench_openi_0112",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR1769_IM-0503-1001.png"
+    ],
+    "phrase": "lower lobe pulmonary atelectasis",
+    "original_ordinal": 351
+  },
+  {
+    "question_id": "chexbench_openi_0117",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR1833_IM-0539-1001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 356
+  },
+  {
+    "question_id": "chexbench_openi_0120",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR1867_IM-0560-4004.png"
+    ],
+    "phrase": "small pleural effusion",
+    "original_ordinal": 359
+  },
+  {
+    "question_id": "chexbench_openi_0122",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR1874_IM-0565-1001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 361
+  },
+  {
+    "question_id": "chexbench_openi_0128",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR1991_IM-0648-1001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 367
+  },
+  {
+    "question_id": "chexbench_openi_0129",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR2034_IM-0679-2001.png"
+    ],
+    "phrase": "lower lobe pulmonary atelectasis",
+    "original_ordinal": 368
+  },
+  {
+    "question_id": "chexbench_openi_0133",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR2050_IM-0690-1001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 372
+  },
+  {
+    "question_id": "chexbench_openi_0135",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR2066_IM-0701-1001.png"
+    ],
+    "phrase": "lower lobe pulmonary atelectasis",
+    "original_ordinal": 374
+  },
+  {
+    "question_id": "chexbench_openi_0140",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR2118_IM-0745-2001.png"
+    ],
+    "phrase": "upper lobe pulmonary atelectasis",
+    "original_ordinal": 379
+  },
+  {
+    "question_id": "chexbench_openi_0142",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR2165_IM-0781-0001-0002.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 381
+  },
+  {
+    "question_id": "chexbench_openi_0144",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR2184_IM-0795-1001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 383
+  },
+  {
+    "question_id": "chexbench_openi_0146",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR2193_IM-0803-1001.png"
+    ],
+    "phrase": "pleural effusion",
+    "original_ordinal": 385
+  },
+  {
+    "question_id": "chexbench_openi_0149",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR2220_IM-0824-4004.png"
+    ],
+    "phrase": "pleural effusion",
+    "original_ordinal": 388
+  },
+  {
+    "question_id": "chexbench_openi_0151",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR2246_IM-0843-2001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 390
+  },
+  {
+    "question_id": "chexbench_openi_0153",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR2263_IM-0853-1001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 392
+  },
+  {
+    "question_id": "chexbench_openi_0155",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR2271_IM-0860-1001.png"
+    ],
+    "phrase": "small pleural effusion",
+    "original_ordinal": 394
+  },
+  {
+    "question_id": "chexbench_openi_0157",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR2289_IM-0873-2001.png"
+    ],
+    "phrase": "small pleural effusion",
+    "original_ordinal": 396
+  },
+  {
+    "question_id": "chexbench_openi_0158",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR2327_IM-0898-2001.png"
+    ],
+    "phrase": "large pleural effusion",
+    "original_ordinal": 397
+  },
+  {
+    "question_id": "chexbench_openi_0159",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR2359_IM-0923-2001.png"
+    ],
+    "phrase": "small pleural effusion",
+    "original_ordinal": 398
+  },
+  {
+    "question_id": "chexbench_openi_0160",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR2369_IM-0929-2001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 399
+  },
+  {
+    "question_id": "chexbench_openi_0161",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR2371_IM-0932-1001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 400
+  },
+  {
+    "question_id": "chexbench_openi_0162",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR2372_IM-0933-0001-0001.png"
+    ],
+    "phrase": "lung opacity",
+    "original_ordinal": 401
+  },
+  {
+    "question_id": "chexbench_openi_0165",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR2402_IM-0951-1001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 404
+  },
+  {
+    "question_id": "chexbench_openi_0166",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR2403_IM-0951-2001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 405
+  },
+  {
+    "question_id": "chexbench_openi_0169",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR2448_IM-0983-2001.png"
+    ],
+    "phrase": "pleural effusion",
+    "original_ordinal": 408
+  },
+  {
+    "question_id": "chexbench_openi_0171",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR2512_IM-1034-1001.png"
+    ],
+    "phrase": "moderate pleural effusion",
+    "original_ordinal": 410
+  },
+  {
+    "question_id": "chexbench_openi_0172",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR2513_IM-1035-1001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 411
+  },
+  {
+    "question_id": "chexbench_openi_0174",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR2554_IM-1059-2001.png"
+    ],
+    "phrase": "pulmonary atelectasis in the lung",
+    "original_ordinal": 413
+  },
+  {
+    "question_id": "chexbench_openi_0177",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR2594_IM-1085-3001.png"
+    ],
+    "phrase": "lower lobe pulmonary atelectasis",
+    "original_ordinal": 416
+  },
+  {
+    "question_id": "chexbench_openi_0178",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR2610_IM-1101-1002.png"
+    ],
+    "phrase": "upper lobe pulmonary atelectasis",
+    "original_ordinal": 417
+  },
+  {
+    "question_id": "chexbench_openi_0179",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR2616_IM-1106-1001.png"
+    ],
+    "phrase": "small pleural effusion",
+    "original_ordinal": 418
+  },
+  {
+    "question_id": "chexbench_openi_0183",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR2664_IM-1145-2001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 422
+  },
+  {
+    "question_id": "chexbench_openi_0187",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR2702_IM-1170-2001.png"
+    ],
+    "phrase": "pleural effusion",
+    "original_ordinal": 426
+  },
+  {
+    "question_id": "chexbench_openi_0188",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR2704_IM-1171-2001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 427
+  },
+  {
+    "question_id": "chexbench_openi_0191",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR2716_IM-1181-2001.png"
+    ],
+    "phrase": "lower lobe pulmonary atelectasis",
+    "original_ordinal": 430
+  },
+  {
+    "question_id": "chexbench_openi_0192",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR2723_IM-1185-1001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 431
+  },
+  {
+    "question_id": "chexbench_openi_0194",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR2737_IM-1191-4004.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 433
+  },
+  {
+    "question_id": "chexbench_openi_0201",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR2886_IM-1288-0001-0002.png"
+    ],
+    "phrase": "small pleural effusion",
+    "original_ordinal": 440
+  },
+  {
+    "question_id": "chexbench_openi_0202",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR2905_IM-1309-1001.png"
+    ],
+    "phrase": "large pleural effusion",
+    "original_ordinal": 441
+  },
+  {
+    "question_id": "chexbench_openi_0206",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR2943_IM-1343-4004.png"
+    ],
+    "phrase": "base pleural effusion",
+    "original_ordinal": 445
+  },
+  {
+    "question_id": "chexbench_openi_0207",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR2957_IM-1354-1003.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 446
+  },
+  {
+    "question_id": "chexbench_openi_0208",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR2999_IM-1383-0001-0001.png"
+    ],
+    "phrase": "small pleural effusion",
+    "original_ordinal": 447
+  },
+  {
+    "question_id": "chexbench_openi_0210",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR3056_IM-1423-2001.png"
+    ],
+    "phrase": "moderate pleural effusion",
+    "original_ordinal": 449
+  },
+  {
+    "question_id": "chexbench_openi_0211",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR3061_IM-1427-2001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 450
+  },
+  {
+    "question_id": "chexbench_openi_0215",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR3090_IM-1445-2001.png"
+    ],
+    "phrase": "pleural effusion",
+    "original_ordinal": 454
+  },
+  {
+    "question_id": "chexbench_openi_0217",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR3123_IM-1468-1001.png"
+    ],
+    "phrase": "pleural effusion",
+    "original_ordinal": 456
+  },
+  {
+    "question_id": "chexbench_openi_0218",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR3140_IM-1477-1001.png"
+    ],
+    "phrase": "lower lobe pulmonary atelectasis",
+    "original_ordinal": 457
+  },
+  {
+    "question_id": "chexbench_openi_0219",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR3148_IM-1480-2001.png"
+    ],
+    "phrase": "small pleural effusion",
+    "original_ordinal": 458
+  },
+  {
+    "question_id": "chexbench_openi_0222",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR3214_IM-1519-2001.png"
+    ],
+    "phrase": "small pleural effusion",
+    "original_ordinal": 461
+  },
+  {
+    "question_id": "chexbench_openi_0223",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR3230_IM-1527-1001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 462
+  },
+  {
+    "question_id": "chexbench_openi_0224",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR3241_IM-1534-1001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 463
+  },
+  {
+    "question_id": "chexbench_openi_0226",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR3256_IM-1543-2001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 465
+  },
+  {
+    "question_id": "chexbench_openi_0231",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR3360_IM-1613-1001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 470
+  },
+  {
+    "question_id": "chexbench_openi_0233",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR3396_IM-1640-3001.png"
+    ],
+    "phrase": "pleural effusion",
+    "original_ordinal": 472
+  },
+  {
+    "question_id": "chexbench_openi_0235",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR3451_IM-1674-3001.png"
+    ],
+    "phrase": "small pleural effusion",
+    "original_ordinal": 474
+  },
+  {
+    "question_id": "chexbench_openi_0236",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR3455_IM-1677-1001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 475
+  },
+  {
+    "question_id": "chexbench_openi_0240",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR3508_IM-1710-2001.png"
+    ],
+    "phrase": "pleural effusion",
+    "original_ordinal": 479
+  },
+  {
+    "question_id": "chexbench_openi_0241",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR3509_IM-1711-0001-0002.png"
+    ],
+    "phrase": "small pleural effusion",
+    "original_ordinal": 480
+  },
+  {
+    "question_id": "chexbench_openi_0243",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR3519_IM-1717-1001.png"
+    ],
+    "phrase": "large pleural effusion",
+    "original_ordinal": 482
+  },
+  {
+    "question_id": "chexbench_openi_0245",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR3544_IM-1736-2001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 484
+  },
+  {
+    "question_id": "chexbench_openi_0247",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR3567_IM-1752-1001.png"
+    ],
+    "phrase": "small pleural effusion",
+    "original_ordinal": 486
+  },
+  {
+    "question_id": "chexbench_openi_0248",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR3570_IM-1754-1001.png"
+    ],
+    "phrase": "lower lobe pulmonary atelectasis",
+    "original_ordinal": 487
+  },
+  {
+    "question_id": "chexbench_openi_0250",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR3584_IM-1763-1001-0002.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 489
+  },
+  {
+    "question_id": "chexbench_openi_0253",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR3607_IM-1781-1001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 492
+  },
+  {
+    "question_id": "chexbench_openi_0254",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR3614_IM-1787-4001.png"
+    ],
+    "phrase": "small pleural effusion",
+    "original_ordinal": 493
+  },
+  {
+    "question_id": "chexbench_openi_0261",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR3721_IM-1859-2001.png"
+    ],
+    "phrase": "lower lobe pulmonary atelectasis",
+    "original_ordinal": 500
+  },
+  {
+    "question_id": "chexbench_openi_0264",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR3750_IM-1874-1001.png"
+    ],
+    "phrase": "small pleural effusion",
+    "original_ordinal": 503
+  },
+  {
+    "question_id": "chexbench_openi_0269",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR3797_IM-1910-0001-0001.png"
+    ],
+    "phrase": "lower lobe pulmonary atelectasis",
+    "original_ordinal": 508
+  },
+  {
+    "question_id": "chexbench_openi_0274",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR3829_IM-1932-2001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 513
+  },
+  {
+    "question_id": "chexbench_openi_0278",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR3891_IM-1973-1001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 517
+  },
+  {
+    "question_id": "chexbench_openi_0289",
+    "view": "frontal",
+    "images": [
+      "images/openi/images/CXR3980_IM-2039-1001.png"
+    ],
+    "phrase": "small pleural effusion",
+    "original_ordinal": 528
+  },
+  {
+    "question_id": "chexbench_openi_0290",
+    "view": "lateral",
+    "images": [
+      "images/openi/images/CXR3983_IM-2039-2001.png"
+    ],
+    "phrase": "base pulmonary atelectasis",
+    "original_ordinal": 529
+  }
+]
