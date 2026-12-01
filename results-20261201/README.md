@@ -20,7 +20,7 @@ Qwen3.7-Plus 使用原七个影像工具、Verify、BioViL-T 热图、IMT-CXR �
 
 [Qwen 逐题配对 CSV](m4/qwen/Qwen37_M4_848_paired_results.csv) · [Qwen 各题预测和工具观察](m4/qwen)
 
-DeepSeek V4.1 Flash 的 M4 扩展组已保存 346/848 题。CheXBench 完成 116/618，独立 SLAKE 答对 100/114，VQA-RAD 答对 93/116。CheXBench 尚无全量分数。[逐题断点](m4/deepseek-checkpoint) · [分数据集状态](m4/status.json)
+DeepSeek V4.1 Flash 的 M4 扩展组已保存 355/848 题（北京时间 23:02 断点）。CheXBench 完成 125/618，独立 SLAKE 答对 100/114，VQA-RAD 答对 93/116。CheXBench 尚无全量分数。[逐题断点](m4/deepseek-checkpoint) · [分数据集状态](m4/status.json)
 
 ## 其他实验结果
 
